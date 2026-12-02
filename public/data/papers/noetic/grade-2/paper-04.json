@@ -1,0 +1,328 @@
+{
+  "id": "noetic-grade-2-paper-04",
+  "olympiadId": "noetic",
+  "gradeId": "grade-2",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grade 2",
+  "gradeLabel": "Grade 2",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 1,
+  "seed": "NOETIC-G2-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-2-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $3,\\ 9,\\ 15,\\ 21,\\ 27, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "33",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $27 + 6 = 33$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}3 & 2 & 1 & 2 \\\\ 4 & 4 & 2 & 1 \\\\ 1 & 4 & 7 & 6 \\\\ 9 & 7 & 8 & 4\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $2$: $4 + 4 + 2 + 1 = 11$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Hugo has some stickers. After adding $8$ more, Hugo has $27$. How many did Hugo start with?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "unitLabel": "stickers",
+      "solutionLatex": "Work backwards: $27 - 8 = 19$. Hugo started with $19$ stickers."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Ravi starts with $17$ pencils and gives $5$ away. How many pencils are left?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "pencils",
+      "solutionLatex": "Subtract the number given away: $17 - 5 = 12$. There are $12$ left."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Ivan is taller than Tessa. Tessa is taller than Elif. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Ivan",
+      "solutionLatex": "Order the heights: Ivan > Tessa > Elif. Therefore Ivan is the tallest."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Simple deduction",
+      "stemLatex": "Amara has a dog. Mia does not have a cat. Amara, Mia, and Nina have one pet each: a dog, a cat, and a bird. What pet does Nina have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Amara has the dog. The remaining pets are the cat and the bird. Mia does not have the cat, so Mia has the bird and Nina has the cat."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "stickers",
+      "solutionLatex": "For each of the $6$ colors there are $5$ shapes: $6\\times 5 = 30$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $825$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "The digit in the tens place is $2$. Its value is $2 \\times 10 = 20$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $5$ identical apples balance $15$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "apples",
+      "solutionLatex": "If $5$ apples balance $15$ stars, one apple balances $15\\div 5 = 3$ stars."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Zara is $10$ years old. How old will Zara be in $3$ years?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Add the years that pass: $10 + 3 = 13$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $769$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "700",
+      "solutionLatex": "The digit in the hundreds place is $7$. Its value is $7 \\times 100 = 700$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Tessa has $14$ pencils and finds $3$ more. How many pencils does Tessa have now?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "pencils",
+      "solutionLatex": "Add the two groups: $14 + 3 = 17$. Tessa now has $17$ pencils."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $2$. If the input is $10$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "First multiply: $3\\times 10 = 30$. Then add: $30 + 2 = 32$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $4$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 4\\times 3 = 60$."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: square or hexagon?",
+      "answerType": "text",
+      "correctAnswer": "hexagon",
+      "solutionLatex": "A square has $4$ sides and a hexagon has $6$ sides. The hexagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a equilateral triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "Fold the shape so that the two halves match. A equilateral triangle has $3$ such fold lines."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Amara has $4$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Amara make?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $4$ shirts there are $5$ choices of trousers: $4\\times 5 = 20$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 6,
+          "shaded": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $6$ of them, so the area is $6$ square units."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "stickers",
+      "solutionLatex": "For each of the $3$ colors there are $5$ shapes: $3\\times 5 = 15$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "noetic-grade-2-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a triangle has $3$ sides."
+    }
+  ]
+}

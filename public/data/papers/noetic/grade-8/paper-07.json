@@ -1,0 +1,354 @@
+{
+  "id": "noetic-grade-8-paper-07",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $4$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "unitLabel": "integers",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{4}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{28}\\right\\rfloor = 20 + 11 - 2 = 29$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $6$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "white",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $80^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              21.989568888694805
+            ]
+          ],
+          "angleLabels": [
+            "80°",
+            "50°",
+            "50°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "50",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-80}{2} = 50^\\circ$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $1 < 5n - 3 < 16$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "integers",
+      "solutionLatex": "Solve the inequality: $1 + 3 < 5n < 16 + 3$. Dividing by $5$ gives an interval of length $\\frac{15}{5}$; counting the integers in it gives $3$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $11$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "77",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $11\\times 7 = 77$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $40\\%$ of a number is $120$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "300",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{40}{100}N = 120$, so $N = 120\\cdot\\frac{100}{40} = 300$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "The units digits of powers of $3$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $6$ cm and $13$ cm, and height $16$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "152",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{6+13}{2}\\cdot 16 = 152$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $324$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "144",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $324 - \\frac{324}{3} = 216$ remain. After the second, $216 - \\frac{216}{3} = 144$ remain. Equivalently, $324\\cdot\\frac{2}{3}\\cdot\\frac{2}{3} = 144$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, -3)$ and $(6, 1)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            7
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": -3,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 1,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                -3
+              ],
+              "to": [
+                6,
+                1
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Ivan, Jonas, and Omar — sit in a row of three seats. Ivan sits at an end. Jonas does not sit next to Ivan. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Omar",
+      "solutionLatex": "Ivan occupies one end. Jonas cannot be next to Ivan, so Jonas must occupy the other end. The middle seat therefore belongs to Omar."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $9$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $9 = 3^{2}$. Their greatest common divisor is $3$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $7$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "43",
+      "unitLabel": "sum",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=7$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=4$, $b=3$, and the number is $43$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$200$ is invested at a simple annual interest rate of $7\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Simple interest is $I=Prt$: $200\\cdot 7\\%\\cdot 4 = 200\\cdot 0.07\\cdot 4 = 56$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & ? & 6 \\\\ 3 & 5 & 7 \\\\ 4 & 9 & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $1$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $30$ to $53$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "primes",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $31, 37, 41, 43, 47, 53$, for a total of $6$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $4$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{4} = 70$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-8-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $45\\cdot 33$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "Reduce each factor first: $45\\equiv 6 \\pmod{13}$ and $33\\equiv 7 \\pmod{13}$. Then $45\\cdot 33 \\equiv 6\\cdot 7 = 42 \\equiv 3 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "imc-grade-5-paper-03",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $22$ to $204$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The smallest square at least $22$ is $5^2 = 25$, and the largest at most $204$ is $14^2 = 196$. The square roots run from $5$ to $14$, giving $10$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Kenji says: “Both Felix and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Felix",
+      "solutionLatex": "If Kenji were truthful, then Kenji would be a liar, a contradiction. So Kenji is a liar. The statement “both Felix and I are liars” is therefore false. Since Kenji is a liar, Felix must not be a liar, so Felix is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1011_2$?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 11$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $28$ years old and his son is $5$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Let $x$ be the number of years. Then $28+x = 2(5+x)$. Solving gives $x = 28 - 2\\cdot 5 = 18$. Check: $46$ and $23$, and $23\\cdot 2 = 46$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $64$ km at an average speed of $32$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Use $t=d/r$: $64\\div 32 = 2$ hours."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $4$ red marbles and $6$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "2/5",
+      "solutionLatex": "There are $4$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{4}{10} = 2/5$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "8/13",
+      "solutionLatex": "There are $8$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{8}{13} = 8/13$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $10100_2$?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 20$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $45^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "135",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 45 = 135^\\circ$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $20$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{2}{3} + \\frac{1}{5}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "13/15",
+      "solutionLatex": "Use the common denominator $3\\cdot 5 = 15$: $\\frac{10}{15} + \\frac{3}{15} = \\frac{13}{15} = 13/15$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111100_2$?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 60$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Mateo, Zara, and Jonas each have a different pet: a dog, a cat, or a rabbit. Mateo has the dog. Zara does not have the cat. Jonas does not have the dog. What pet does Jonas have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Mateo has the dog. The cat and rabbit remain for Zara and Jonas. Since Zara does not have the cat, Zara has the rabbit and Jonas has the cat."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $3^2 = 9$. Remaining area: $64 - 9 = 55$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $9$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Each of the $9$ people shakes $8$ hands, but every handshake is counted twice. The total is $\\frac{9\\cdot 8}{2} = 36$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Nina has $24$ erasers. Nina gives $\\frac{2}{3}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Divide the collection into $3$ equal groups: $24\\div 3 = 8$. Take $2$ of those groups: $2\\times 8 = 16$."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 3,
+          "both": 8
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "solutionLatex": "Add the three regions: $11 + 3 + 8 = 22$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $80$ cm² and width $8$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $80\\div 8 = 10$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $8$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 8\\cdot 8 = 32$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "imc-grade-5-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $20$. Three of the numbers are $19$, $27$, and $30$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The four numbers must have total $4\\cdot 20 = 80$. The three known numbers sum to $76$, so the fourth is $80 - 76 = 4$.",
+      "olympiadTrick": "Average × count gives the total."
+    }
+  ]
+}

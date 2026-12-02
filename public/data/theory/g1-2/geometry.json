@@ -1,0 +1,86 @@
+{
+  "id": "g1-2-geometry",
+  "gradeBand": "g1-2",
+  "topic": "geometry",
+  "title": "Shapes, Symmetry & Measurement",
+  "tagline": "See the structure before you measure it.",
+  "readingMinutes": 6,
+  "overview": "Geometry begins with noticing: how many sides a shape has, where its fold lines lie, and how many unit squares fit inside. Measurement then attaches numbers to those observations.",
+  "sections": [
+    {
+      "heading": "Names and attributes",
+      "body": [
+        "A triangle has 3 sides and 3 corners; a square has 4 equal sides and 4 right angles; a rectangle has 4 right angles but not necessarily equal sides; a pentagon has 5 sides and a hexagon has 6.",
+        "A shape’s name is a promise about its attributes. A square is also a rectangle, because it has four right angles, but a rectangle is not always a square."
+      ]
+    },
+    {
+      "heading": "Symmetry",
+      "body": [
+        "A line of symmetry folds a shape onto itself. A square has 4 lines of symmetry; a non-square rectangle has 2; an equilateral triangle has 3; a circle has infinitely many.",
+        "Symmetry is useful for checking work: if a picture is symmetric, the two halves must have equal measurements."
+      ]
+    },
+    {
+      "heading": "Perimeter and area",
+      "body": [
+        "Perimeter is the distance around a shape, measured in units. Area is the amount of surface covered, measured in square units. A rectangle $5$ cm by $3$ cm has perimeter $2(5+3)=16$ cm and area $5\times 3=15$ cm².",
+        "On a grid, count boundary unit segments for perimeter and unit squares for area. Do not mix the two units."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Rectangle perimeter",
+      "latex": "P = 2(\\ell+w)"
+    },
+    {
+      "label": "Rectangle area",
+      "latex": "A = \\ell w"
+    },
+    {
+      "label": "Square perimeter",
+      "latex": "P=4s"
+    },
+    {
+      "label": "Square area",
+      "latex": "A=s^2"
+    },
+    {
+      "label": "Sides of common shapes",
+      "latex": "\\text{triangle }3,\\ \\text{square }4,\\ \\text{pentagon }5,\\ \\text{hexagon }6"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A rectangle is $6$ cm long and $4$ cm wide. What is its perimeter?",
+      "hints": [
+        "Perimeter goes all the way around.",
+        "Add one length and one width, then double."
+      ],
+      "solutionLatex": "$P=2(6+4)=2\\times 10=20$ cm."
+    },
+    {
+      "promptLatex": "How many lines of symmetry does a square have?",
+      "hints": [
+        "Try folding through the middle of opposite sides.",
+        "Also try folding corner to corner."
+      ],
+      "solutionLatex": "A square has $4$ lines of symmetry: two through the midpoints of opposite sides and two through opposite corners."
+    },
+    {
+      "promptLatex": "A square has perimeter $20$ cm. What is its area?",
+      "hints": [
+        "All four sides of a square are equal.",
+        "Find the side length first."
+      ],
+      "solutionLatex": "Each side is $20\\div 4=5$ cm, so the area is $5^2=25$ cm².",
+      "trick": "Perimeter gives the side; square the side for the area."
+    }
+  ],
+  "pitfalls": [
+    "Perimeter is measured in centimetres; area is measured in square centimetres.",
+    "A rectangle with four equal sides is a square, but a square is still a rectangle.",
+    "Counting only the top and bottom edges gives half the perimeter, not the whole distance around."
+  ]
+}

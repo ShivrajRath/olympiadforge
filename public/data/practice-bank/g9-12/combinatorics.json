@@ -1,0 +1,519 @@
+{
+  "gradeBand": "g9-12",
+  "topic": "combinatorics",
+  "problems": [
+    {
+      "id": "practice-g9-12-combinatorics-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $2$ fair six-sided dice are rolled?",
+      "answerType": "decimal",
+      "correctAnswer": "7",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $2$ dice have expected sum $2\\cdot 3.5 = 7$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 3,
+            "bOnly": 5,
+            "cOnly": 2,
+            "abOnly": 2,
+            "acOnly": 1,
+            "bcOnly": 1,
+            "abc": 2
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Add all seven regions exactly once: $3 + 5 + 2 + 2 + 1 + 1 + 2 = 16$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "Each of the $3$ positions has $4$ independent choices, so the number of codes is $4^{3} = 64$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $7$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "1440",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $5$ people give $6$ objects, arranged in $(6)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 6! = 1440$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $7$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $6$ people can be arranged in $(6)! = 720$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 4$?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Use stars and bars: distribute $4$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{4+2}{2} = 15$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $6$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Choose the offices in order: $6$ choices for president, $5$ for vice-president, and $4$ for treasurer. The total is $6\\cdot 5\\cdot 4 = 120$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "15/16",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $12$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $11$ people: $\\binom{11}{3} = 165$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{4} = 210$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/6",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $8$ people: $\\binom{8}{3} = 56$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $11$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "990",
+      "solutionLatex": "Choose the offices in order: $11$ choices for president, $10$ for vice-president, and $9$ for treasurer. The total is $11\\cdot 10\\cdot 9 = 990$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $8$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "10081",
+        "10078",
+        "10079",
+        "10080",
+        "5040"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $6$ people give $7$ objects, arranged in $(7)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 7! = 10080$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "22",
+        "23",
+        "31",
+        "21"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $5$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{2} = 21$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/9",
+        "1/8",
+        "14/8",
+        "7/8",
+        "3/8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "36"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use stars and bars: distribute $7$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{7+1}{1} = 8$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "25",
+        "8",
+        "15",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $2$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{4} = 15$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "56",
+        "27",
+        "14",
+        "26"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $8$ people: $\\binom{8}{2} = 28$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $6$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "720",
+        "120",
+        "480",
+        "240",
+        "250"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $4$ people give $5$ objects, arranged in $(5)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 5! = 240$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $8$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "34",
+        "33",
+        "70",
+        "35"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $7$ people: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $8$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "5050",
+        "5038",
+        "5040",
+        "2520",
+        "28"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $7$ people can be arranged in $(7)! = 5040$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "125",
+        "252",
+        "630",
+        "127",
+        "126"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/3",
+        "11/36",
+        "22/36",
+        "10/36",
+        "11/35"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $12$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "1330",
+        "1318",
+        "1320",
+        "1319",
+        "660"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose the offices in order: $12$ choices for president, $11$ for vice-president, and $10$ for treasurer. The total is $12\\cdot 11\\cdot 10 = 1320$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "623",
+        "627",
+        "625",
+        "1250",
+        "626"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each of the $4$ positions has $5$ independent choices, so the number of codes is $5^{4} = 625$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "216",
+        "214",
+        "432",
+        "20",
+        "108"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g9-12-combinatorics-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "252",
+        "253",
+        "504",
+        "262",
+        "126"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $5$ up moves, for $10$ moves total. Choose the positions of the right moves: $\\binom{10}{5} = 252$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    }
+  ]
+}

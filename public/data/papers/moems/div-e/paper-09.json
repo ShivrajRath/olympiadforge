@@ -1,0 +1,89 @@
+{
+  "id": "moems-div-e-paper-09",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-09-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "moems-div-e-paper-09-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $10\\%$ of $600$?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "Translate to a product: $10\\%$ of $600$ is $\\frac{10}{100}\\cdot 600 = 60$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "moems-div-e-paper-09-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a octagon have?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a octagon has $8$ sides."
+    },
+    {
+      "id": "moems-div-e-paper-09-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $82$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "$6\\times 13 = 78$, and $82 - 78 = 4$. So the quotient is $13$ with remainder $4$."
+    },
+    {
+      "id": "moems-div-e-paper-09-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{MOON} \\\\ + \\text{MEN} \\\\ + \\text{CAN} \\\\ \\hline \\text{REACH}\\end{array}$$ What is the value of $\\text{MOON}$?",
+      "answerType": "integer",
+      "correctAnswer": "9552",
+      "solutionLatex": "The consistent assignment is $\\text{A}=8,\\ \\text{C}=3,\\ \\text{E}=0,\\ \\text{H}=6,\\ \\text{M}=9,\\ \\text{N}=2,\\ \\text{O}=5,\\ \\text{R}=1$. The addition is $9552 + 902 + 382=10836$, so the value of MOON is $9552$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

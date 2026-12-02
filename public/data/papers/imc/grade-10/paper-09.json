@@ -1,0 +1,321 @@
+{
+  "id": "imc-grade-10-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-10",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 10",
+  "gradeLabel": "Grade 10",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G10-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-10-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Ava and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Ava and I are liars” is therefore false. Since Tessa is a liar, Ava must not be a liar, so Ava is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $25$. Three of the numbers are $26$, $21$, and $26$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The four numbers must have total $4\\cdot 25 = 100$. The three known numbers sum to $73$, so the fourth is $100 - 73 = 27$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $5, 11, 17, \\ldots$ with common difference $6$. What is the $13th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "77",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $5 + 12\\cdot 6 = 77$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "15/16",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-1, 2)$ and $(2, 6)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -2,
+            7
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 2,
+              "y": 6,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -1,
+                2
+              ],
+              "to": [
+                2,
+                6
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $12$ and $32$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Factor both numbers and take the shared factors: $12 = 2^{2} \\cdot 3^{1}$ and $32 = 2^{5}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $6$ cm and height $7$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "252π",
+      "acceptedAliases": [
+        "252 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 6^2\\cdot 7 = 252\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $47$ tickets. Adult tickets cost $\\$10$ each and child tickets cost $\\$8$ each. The total revenue is $\\$424$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "solutionLatex": "Let $c$ be the number of child tickets and $47-c$ the number of adult tickets. Then $8c + 10(47-c) = 424$. Solving gives $c = 23$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 4$?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Use stars and bars: distribute $4$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{4+3}{3} = 35$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $10\\%$ of a number is $20$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "200",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{10}{100}N = 20$, so $N = 20\\cdot\\frac{100}{10} = 200$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $15125$ have?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Factor: $15125 = 5^{3}\\cdot 11^{2}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $5$ and $2+1=3$ choices for $11$, so the number of divisors is $4\\cdot 3 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Amara says: “Both Hugo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Hugo",
+      "solutionLatex": "If Amara were truthful, then Amara would be a liar, a contradiction. So Amara is a liar. The statement “both Hugo and I are liars” is therefore false. Since Amara is a liar, Hugo must not be a liar, so Hugo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $16$ and $30$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 16^2 + 30^2 = 256 + 900 = 1156$, so $c = 34$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $36\\cdot 41$ is divided by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Reduce each factor first: $36\\equiv 0 \\pmod{9}$ and $41\\equiv 5 \\pmod{9}$. Then $36\\cdot 41 \\equiv 0\\cdot 5 = 0 \\equiv 0 \\pmod{9}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "112",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $7\\cdot 16 = 112$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $6$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "240",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $4$ people give $5$ objects, arranged in $(5)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 5! = 240$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $176$ have?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Factor: $176 = 2^{4}\\cdot 11^{1}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $2$ and $1+1=2$ choices for $11$, so the number of divisors is $5\\cdot 2 = 10$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "imc-grade-10-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $30$, inclusive, are divisible by $2$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{30}{2}\\right\\rfloor + \\left\\lfloor\\frac{30}{7}\\right\\rfloor - \\left\\lfloor\\frac{30}{14}\\right\\rfloor = 15 + 4 - 2 = 17$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    }
+  ]
+}

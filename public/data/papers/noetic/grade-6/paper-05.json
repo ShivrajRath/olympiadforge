@@ -1,0 +1,376 @@
+{
+  "id": "noetic-grade-6-paper-05",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{21}$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $21 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $49$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "remainder",
+      "solutionLatex": "$9\\times 5 = 45$, and $49 - 45 = 4$. So the quotient is $5$ with remainder $4$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $8$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{8}{2} = 28$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $731\\square$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $7311$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $57^\\circ$ and $53^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              141.09200533862423,
+              -6.066686780850091
+            ]
+          ],
+          "angleLabels": [
+            "57°",
+            "53°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 57 - 53 = 70^\\circ$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $32$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $32 - \\frac{32}{2} = 16$ remain. After the second, $16 - \\frac{16}{2} = 8$ remain. Equivalently, $32\\cdot\\frac{1}{2}\\cdot\\frac{1}{2} = 8$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $6.6 + 3$.",
+      "answerType": "decimal",
+      "correctAnswer": "9.6",
+      "solutionLatex": "Line up the decimal points and add: $6.6 + 3 = 9.6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $3$. The result is $27$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $27\\div 3 = 9$. Then subtract $6$: $9 - 6 = 3$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $33$ km/h for $6$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "198",
+      "unitLabel": "km",
+      "solutionLatex": "Distance is rate times time: $33\\times 6 = 198$ km."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $20^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -515.5538183541248
+            ]
+          ],
+          "angleLabels": [
+            "20°",
+            "80°",
+            "80°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-20}{2} = 80^\\circ$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:10$ and arrives at $9:10$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:10$ to $9:10$ is $60$ minutes."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Friday. What day of the week will it be $34$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $34\\equiv 6 \\pmod 7$. Moving $6$ days forward from Friday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 1 & ? \\\\ 3 & 5 & 7 \\\\ 4 & 9 & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $6$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $76^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              11.407004136830551
+            ]
+          ],
+          "angleLabels": [
+            "76°",
+            "52°",
+            "52°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "52",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-76}{2} = 52^\\circ$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $84$ and its reversal is $48$. Their difference is $84 - 48 = 36$, which also equals $9(8 - 4) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "8/15",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $8$ favorable outcomes out of $15$ equally likely marbles, so the probability is $\\frac{8}{15} = 8/15$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $6, 12, 18, \\ldots$ with common difference $6$. What is the $8th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $6 + 7\\cdot 6 = 48$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-6-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 0
+        },
+        "caption": "The clock reads 6:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "180",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 0\\cdot 0.5 = 180^\\circ$. The smaller difference is $180^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

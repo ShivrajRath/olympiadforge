@@ -1,0 +1,729 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-05",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-05",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $30$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "5.5",
+        "10",
+        "11",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The middle integer is the average: $30\\div 3 = 10$. The three integers are $9, 10, 11$, so the largest is $11$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{10}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "-1",
+        "3",
+        "0",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $10 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 11 = 59$.",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "48",
+        "22",
+        "14.75",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Subtract $11$ from both sides: $4x = 48$. Divide by $4$: $x = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "12",
+        "6",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $63^\\circ$ and $48^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              116.73207306966222,
+              -5.2212777707594
+            ]
+          ],
+          "angleLabels": [
+            "63°",
+            "48°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "138",
+        "69",
+        "67",
+        "117"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 63 - 48 = 69^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $100$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "30",
+        "50",
+        "20",
+        "42"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "After the first removal, $100 - \\frac{100}{2} = 50$ remain. After the second, $50 - \\frac{50}{5} = 40$ remain. Equivalently, $100\\cdot\\frac{1}{2}\\cdot\\frac{4}{5} = 40$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "27",
+        "1",
+        "4.5",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "4/3",
+        "2/3",
+        "2/2",
+        "1/3",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $8$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{8}{12} = 2/3$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "18",
+        "8",
+        "45",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{8+1}{1} = 9$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $78^\\circ$ and $55^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              85.88911177326871,
+              -97.93759804052655
+            ]
+          ],
+          "angleLabels": [
+            "78°",
+            "55°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "57",
+        "48",
+        "49",
+        "47",
+        "90"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 78 - 55 = 47^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Omar, Mateo, and Ravi each have a different pet: a dog, a cat, or a rabbit. Omar has the dog. Mateo does not have the cat. Ravi does not have the dog. What pet does Ravi have?",
+      "answerType": "mcq5",
+      "choices": [
+        "rabbit",
+        "dog",
+        "cat",
+        "Cannot be determined",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Omar has the dog. The cat and rabbit remain for Mateo and Ravi. Since Mateo does not have the cat, Mateo has the rabbit and Ravi has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $14$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "83",
+        "84",
+        "86",
+        "94"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $14\\times 6 = 84$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-2, -5)$ and $(2, -6)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1/4",
+        "0/4",
+        "-1/5",
+        "0",
+        "1/4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Slope is rise over run: $\\frac{-6 - (-5)}{2 - (-2)} = \\frac{-1}{4} = -1/4$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "36",
+        "26",
+        "27",
+        "37"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $3^2 = 9$. Remaining area: $36 - 9 = 27$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $5$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "26π",
+        "27π",
+        "25π",
+        "25",
+        "5π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 5^2 = 25π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "121",
+        "60",
+        "120",
+        "30",
+        "130"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{3} = 120$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "167",
+        "495",
+        "56",
+        "165",
+        "82.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{8+3}{3} = 165$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $30$ to $52$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "4",
+        "5",
+        "15",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $31, 37, 41, 43, 47$, for a total of $5$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "15",
+        "5",
+        "4",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $6$ cm and $11$ cm, and height $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "136",
+        "134",
+        "96",
+        "138",
+        "272"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{6+11}{2}\\cdot 16 = 136$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $4$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "48",
+        "98",
+        "96",
+        "94"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The net has $6$ squares, each of area $4^2 = 16$. The cube’s surface area is $6\\cdot 16 = 96$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Elif says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are truth-tellers",
+        "Both are liars",
+        "Kenji",
+        "Elif",
+        "Neither is a truth-teller"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If Elif were truthful, then Elif would be a liar, a contradiction. So Elif is a liar. The statement “both Kenji and I are liars” is therefore false. Since Elif is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 2x^2 + 3x + 1$, what is $f(2)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "11",
+        "25",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Substitute $x=2$: $2(2)^2 + 3(2) + 1 = 8 + 6 + 1 = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $63$ and $42$?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "21",
+        "22",
+        "20",
+        "105"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Factor both numbers and take the shared factors: $63 = 3^{2} \\cdot 7^{1}$ and $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $21$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $40\\%$ of a number is $120$, what is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "300",
+        "298",
+        "301",
+        "120",
+        "420"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{40}{100}N = 120$, so $N = 120\\cdot\\frac{100}{40} = 300$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $40$ tickets. Adult tickets cost $\\$13$ each and child tickets cost $\\$11$ each. The total revenue is $\\$466$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "28",
+        "13",
+        "27",
+        "54"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let $c$ be the number of child tickets and $40-c$ the number of adult tickets. Then $11c + 13(40-c) = 466$. Solving gives $c = 27$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "21",
+        "6",
+        "16",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{5+1}{1} = 6$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $6$ heads and $18$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "5",
+        "1.5",
+        "9",
+        "3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If all $6$ animals were chickens, there would be $2\\cdot 6 = 12$ legs. The extra $6$ legs come in pairs from rabbits, so there are $3$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{5} + 2^{15}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "-1",
+        "10",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{5}$ ends in $2$ and $2^{15}$ ends in $8$. Their sum ends in $(2 + 8) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-05-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $3$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "360",
+        "119",
+        "121",
+        "240"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $3$-gon, each is $360\\div 3 = 120^\\circ$."
+    }
+  ]
+}

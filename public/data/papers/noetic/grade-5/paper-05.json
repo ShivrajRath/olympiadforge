@@ -1,0 +1,335 @@
+{
+  "id": "noetic-grade-5-paper-05",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $16$ cm and height $7$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 16\\cdot 7 = 56$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $5x + 12 = 47$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Subtract $12$ from both sides: $5x = 35$. Divide by $5$: $x = 7$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $9x = 90$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Divide both sides by $9$: $x = 90\\div 9 = 10$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $49^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "131",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 49 = 131^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $84$ and its reversal is $48$. Their difference is $84 - 48 = 36$, which also equals $9(8 - 4) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $12$ and $10$?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "List multiples of the larger number, $12$, and stop at the first one divisible by $10$. That value is $60$. Equivalently, $\\operatorname{lcm}(12,10) = \\frac{12\\cdot 10}{\\gcd(12,10)} = 60$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $58^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -51.485730632570835
+            ]
+          ],
+          "angleLabels": [
+            "58°",
+            "61°",
+            "61°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "61",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-58}{2} = 61^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $21$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "21"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $21\\div 3 = 7$ weights."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{7}{10} + \\frac{3}{4}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "29/20",
+      "solutionLatex": "Use the common denominator $10\\cdot 4 = 40$: $\\frac{28}{40} + \\frac{30}{40} = \\frac{58}{40} = 29/20$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $42$ years old and his son is $12$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $42+x = 2(12+x)$. Solving gives $x = 42 - 2\\cdot 12 = 18$. Check: $60$ and $30$, and $30\\cdot 2 = 60$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $15$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(15+2) = 34$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "8/13",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $8$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{8}{13} = 8/13$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $6$ and $15$?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $6$. That value is $30$. Equivalently, $\\operatorname{lcm}(6,15) = \\frac{6\\cdot 15}{\\gcd(6,15)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 12,
+          "rightOnly": 9,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "unitLabel": "students",
+      "solutionLatex": "Add the three regions: $12 + 9 + 5 = 26$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Nina, Mia, and Zara each have a different pet: a dog, a cat, or a rabbit. Nina has the dog. Mia does not have the cat. Zara does not have the dog. What pet does Zara have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Nina has the dog. The cat and rabbit remain for Mia and Zara. Since Mia does not have the cat, Mia has the rabbit and Zara has the cat."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $20$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Wednesday",
+      "solutionLatex": "Reduce the offset modulo $7$: $20\\equiv 6 \\pmod 7$. Moving $6$ days forward from Thursday lands on Wednesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-5-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $10, 15, 20, \\ldots$ with common difference $5$. What is the $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $10 + 5\\cdot 5 = 35$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    }
+  ]
+}

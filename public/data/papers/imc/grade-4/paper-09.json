@@ -1,0 +1,307 @@
+{
+  "id": "imc-grade-4-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $9$. If the input is $4$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "solutionLatex": "First multiply: $5\\times 4 = 20$. Then add: $20 + 9 = 29$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $54$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $12$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $75$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If all $12$ coins were $5$-cent coins, the value would be $60$ cents. The extra $15$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $3$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $5$ identical apples balance $15$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If $5$ apples balance $15$ stars, one apple balances $15\\div 5 = 3$ stars."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $3$. If the output is $39$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Reverse the operations. Subtract first: $39 - 3 = 36$. Then divide by $6$: $36\\div 6 = 6$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $9$. If the output is $21$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Reverse the operations. Subtract first: $21 - 9 = 12$. Then divide by $3$: $12\\div 3 = 4$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $12:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 12,
+          "minute": 30
+        },
+        "caption": "The clock reads 12:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $12\\cdot 30 + 30\\cdot 0.5 = 15^\\circ$. The smaller difference is $165^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 30
+        },
+        "caption": "The clock reads 10:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "135",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 30\\cdot 0.5 = 315^\\circ$. The smaller difference is $135^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $2$. If the input is $12$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "38",
+      "solutionLatex": "First multiply: $3\\times 12 = 36$. Then add: $36 + 2 = 38$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $55$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$9\\times 6 = 54$, and $55 - 54 = 1$. So the quotient is $6$ with remainder $1$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Sofia has $6$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Sofia make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "For each of the $6$ shirts there are $5$ choices of trousers: $6\\times 5 = 30$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $64$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $64 = 2^{6}$. Their greatest common divisor is $8$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $5$ odd numbers is added to the even number $24$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 2 = 8$."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $66$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "The middle integer is the average: $66\\div 3 = 22$. The three integers are $21, 22, 23$, so the smallest is $21$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $5$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $35$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "If all $5$ coins were $5$-cent coins, the value would be $25$ cents. The extra $10$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $2$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a equilateral triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Fold the shape so that the two halves match. A equilateral triangle has $3$ such fold lines."
+    },
+    {
+      "id": "imc-grade-4-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $11$ cm long and $7$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(11+7) = 36$ cm."
+    }
+  ]
+}

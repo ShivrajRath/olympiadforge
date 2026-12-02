@@ -1,0 +1,333 @@
+{
+  "id": "imc-grade-11-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-11",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 11",
+  "gradeLabel": "Grade 11",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G11-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-11-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $112$. If one of the integers is $16$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 112}{16} = 56$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $9$ terms of the arithmetic sequence with first term $10$ and common difference $2$?",
+      "answerType": "integer",
+      "correctAnswer": "162",
+      "solutionLatex": "The $9th$ term is $10 + 8\\cdot 2 = 26$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{9}{2}(10+26) = 162$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $27$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 27$. The smallest such $w$ is $4$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $3$ fair six-sided dice are rolled?",
+      "answerType": "decimal",
+      "correctAnswer": "10.5",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $3$ dice have expected sum $3\\cdot 3.5 = 10.5$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{9} \\frac{1}{k(k+1)}$.",
+      "answerType": "fraction",
+      "correctAnswer": "9/10",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{10} = \\frac{9}{10}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-3, 2)$ and $(3, 10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            11
+          ],
+          "points": [
+            {
+              "x": -3,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 10,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -3,
+                2
+              ],
+              "to": [
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $21$. Three of the numbers are $24$, $13$, and $20$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The four numbers must have total $4\\cdot 21 = 84$. The three known numbers sum to $57$, so the fourth is $84 - 57 = 27$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{8} + 9^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{8}$ ends in $1$ and $9^{8}$ ends in $1$. Their sum ends in $(1 + 1) \\bmod 10 = 2$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $3$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "9π",
+      "acceptedAliases": [
+        "9 pi"
+      ],
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 3^2 = 9π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $14$ and $6$?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "solutionLatex": "List multiples of the larger number, $14$, and stop at the first one divisible by $6$. That value is $42$. Equivalently, $\\operatorname{lcm}(14,6) = \\frac{14\\cdot 6}{\\gcd(14,6)} = 42$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "1296",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $10$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "160",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $10\\cdot 16 = 160$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $3$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+3) = 7$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $20$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 20$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $5$ cm and $7$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 5,
+          "r2": 7
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "text",
+      "correctAnswer": "24π",
+      "acceptedAliases": [
+        "24 pi"
+      ],
+      "solutionLatex": "The circumferences are $2\\pi(5)$ and $2\\pi(7)$. Their sum is $2\\pi(5+7) = 24\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{5}\\right\\rfloor + \\left\\lfloor\\frac{60}{7}\\right\\rfloor - \\left\\lfloor\\frac{60}{35}\\right\\rfloor = 12 + 8 - 1 = 19$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 11$ such that $8x \\equiv 1 \\pmod{11}$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $8\\cdot 7 = 56 = 5\\cdot 11 + 1$, the inverse is $x=7$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $8$ hours; a second painter can finish the same wall in $8$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Their combined rate is $\\frac{1}{8} + \\frac{1}{8} = \\frac{16}{64}$ of the wall per hour. The time is the reciprocal, $\\frac{64}{16} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "imc-grade-11-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $8$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "37",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+8) = 37$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "id": "imc-grade-5-paper-07",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $85^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "95",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 85 = 95^\\circ$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{10} + 9^{5}$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{10}$ ends in $1$ and $9^{5}$ ends in $9$. Their sum ends in $(1 + 9) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $24$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $40$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 40$. Thus $s = 8$ and the brother is $32$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $39$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "The middle integer is the average: $39\\div 3 = 13$. The three integers are $12, 13, 14$, so the largest is $14$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $77^\\circ$ and $31^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              59.236964826337285,
+              38.36079221742554
+            ]
+          ],
+          "angleLabels": [
+            "77°",
+            "31°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 77 - 31 = 72^\\circ$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $6$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Each of the $6$ people shakes $5$ hands, but every handshake is counted twice. The total is $\\frac{6\\cdot 5}{2} = 15$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Zara, Mateo, and Mia each have a different pet: a dog, a cat, or a rabbit. Zara has the dog. Mateo does not have the cat. Mia does not have the dog. What pet does Mia have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Zara has the dog. The cat and rabbit remain for Mateo and Mia. Since Mateo does not have the cat, Mateo has the rabbit and Mia has the cat."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{8} + 7^{9}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{8}$ ends in $1$ and $7^{9}$ ends in $7$. Their sum ends in $(1 + 7) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/12",
+      "solutionLatex": "There are $7$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{7}{12} = 7/12$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $11$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(11+5) = 32$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $34$ km/h for $6$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "204",
+      "solutionLatex": "Distance is rate times time: $34\\times 6 = 204$ km."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $5x = 15$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Divide both sides by $5$: $x = 15\\div 5 = 3$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}2 & 7 & 6 \\\\ 9 & 5 & ? \\\\ 4 & 3 & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $1$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:30$ and arrives at $9:20$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "50",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:30$ to $9:20$ is $50$ minutes."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $7x + 2 = 51$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Subtract $2$ from both sides: $7x = 49$. Divide by $7$: $x = 7$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 30
+        },
+        "caption": "The clock reads 6:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 30\\cdot 0.5 = 195^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-5-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $25$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "25"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $25\\div 5 = 5$ weights."
+    }
+  ]
+}

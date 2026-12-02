@@ -1,0 +1,357 @@
+{
+  "id": "imc-grade-8-paper-01",
+  "olympiadId": "imc",
+  "gradeId": "grade-8",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G8-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-8-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $7$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "solutionLatex": "Choose the offices in order: $7$ choices for president, $6$ for vice-president, and $5$ for treasurer. The total is $7\\cdot 6\\cdot 5 = 210$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "15/16",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $140\\square$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $1401$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $75$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "The middle integer is the average: $75\\div 3 = 25$. The three integers are $24, 25, 26$, so the smallest is $24$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $8$ cm, width $6$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "288",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $8\\cdot 6\\cdot 6 = 288$ cm³."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(0, -3)$ and $(3, 1)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            4
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": -3,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 1,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                -3
+              ],
+              "to": [
+                3,
+                1
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $8$. Reversing its digits decreases the number by $54$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "71",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=8$ and $9(a-b)=54$, so $a-b=6$. Solving gives $a=7$, $b=1$, and the number is $71$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $35$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "35"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $35\\div 5 = 7$ weights."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$500$ is invested at a simple annual interest rate of $7\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "140",
+      "solutionLatex": "Simple interest is $I=Prt$: $500\\cdot 7\\%\\cdot 4 = 500\\cdot 0.07\\cdot 4 = 140$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-1, -1)$ and $(4, 4)$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Slope is rise over run: $\\frac{4 - (-1)}{4 - (-1)} = \\frac{5}{5} = 1$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}4 & 3 & 8 \\\\ 9 & ? & 1 \\\\ 2 & 7 & 6\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $5$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $2, 7, 12, \\ldots$ with common difference $5$. What is the $11th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "52",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $2 + 10\\cdot 5 = 52$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $4$ to $186$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The smallest square at least $4$ is $2^2 = 4$, and the largest at most $186$ is $13^2 = 169$. The square roots run from $2$ to $13$, giving $12$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $4$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $4$-gon, each is $360\\div 4 = 90^\\circ$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{6}{36} = \\frac{24}{x}$, what is $x$?",
+      "answerType": "integer",
+      "correctAnswer": "144",
+      "solutionLatex": "Cross-multiply: $6x = 36\\cdot 24 = 864$, so $x = 864\\div 6 = 144$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(2, -8)$ and $(4, -4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            5
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": 4,
+              "y": -4,
+              "label": "B"
+            },
+            {
+              "x": 3,
+              "y": -6,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(3,-6)",
+      "acceptedAliases": [
+        "3, -6",
+        "3,-6"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{2+4}{2}, \\frac{-8+-4}{2}\\right) = (3, -6)$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $11$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{11}{2} = 55$."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $25$ years old and his son is $8$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Let $x$ be the number of years. Then $25+x = 2(8+x)$. Solving gives $x = 25 - 2\\cdot 8 = 9$. Check: $34$ and $17$, and $17\\cdot 2 = 34$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-8-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "31/32",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    }
+  ]
+}

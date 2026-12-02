@@ -1,0 +1,657 @@
+{
+  "id": "math-kangaroo-grade-11-12-paper-03",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-11-12",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grades 11–12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G1112-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $6$ hours; a second painter can finish the same wall in $12$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "3",
+        "2",
+        "9",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Their combined rate is $\\frac{1}{6} + \\frac{1}{12} = \\frac{18}{72}$ of the wall per hour. The time is the reciprocal, $\\frac{72}{18} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $8$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "mcq5",
+      "choices": [
+        "18.5",
+        "36",
+        "47",
+        "38",
+        "37"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+8) = 37$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Amara, Tessa, and Elif — sit in a row of three seats. Amara sits at an end. Tessa does not sit next to Amara. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "Tessa",
+        "Amara",
+        "None of these",
+        "Elif"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Amara occupies one end. Tessa cannot be next to Amara, so Tessa must occupy the other end. The middle seat therefore belongs to Elif."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mateo says: “Both Noah and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Mateo",
+        "Neither is a truth-teller",
+        "Both are liars",
+        "Noah",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If Mateo were truthful, then Mateo would be a liar, a contradiction. So Mateo is a liar. The statement “both Noah and I are liars” is therefore false. Since Mateo is a liar, Noah must not be a liar, so Noah is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $10$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "13",
+        "1.5",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 10$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(2, 0)$ and $(5, -3)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "1",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Slope is rise over run: $\\frac{-3 - (0)}{5 - (2)} = \\frac{-3}{3} = -1$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{6} \\frac{1}{k(k+1)}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6/6",
+        "6/7",
+        "6/8",
+        "1/7",
+        "7/8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{7} = \\frac{6}{7}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $10$ and $24$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "14",
+        "28",
+        "26",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $c = 26$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $9$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "9π",
+        "17π",
+        "19π",
+        "18π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 9 = 18π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $25!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "12",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 25/5\\right\\rfloor + \\left\\lfloor 25/25\\right\\rfloor + \\left\\lfloor 25/125\\right\\rfloor = 5 + 1 + 0 = 6$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $8$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8π",
+        "128π",
+        "65π",
+        "32π",
+        "64π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 8^2 = 64π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $3$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "36π",
+        "53π",
+        "108π",
+        "54π",
+        "56π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 3^2\\cdot 6 = 54\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $15$ and $36$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "39",
+        "38",
+        "41",
+        "49"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 15^2 + 36^2 = 225 + 1296 = 1521$, so $c = 39$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $2$ hours; a second painter can finish the same wall in $2$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "0.5",
+        "1",
+        "11",
+        "-1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Their combined rate is $\\frac{1}{2} + \\frac{1}{2} = \\frac{4}{4}$ of the wall per hour. The time is the reciprocal, $\\frac{4}{4} = 1$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $2$ cm and $4$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 2,
+          "r2": 4
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "6π",
+        "11π",
+        "13π",
+        "12π",
+        "24π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The circumferences are $2\\pi(2)$ and $2\\pi(4)$. Their sum is $2\\pi(2+4) = 12\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $33\\cdot 40$ is divided by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "6",
+        "5",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $33\\equiv 6 \\pmod{9}$ and $40\\equiv 4 \\pmod{9}$. Then $33\\cdot 40 \\equiv 6\\cdot 4 = 24 \\equiv 6 \\pmod{9}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "84",
+        "94",
+        "82",
+        "42",
+        "85"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{6+3}{3} = 84$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $2$ cm and $6$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 2,
+          "r2": 6
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16π",
+        "17π",
+        "32π",
+        "16",
+        "12π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The circumferences are $2\\pi(2)$ and $2\\pi(6)$. Their sum is $2\\pi(2+6) = 16\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $142805$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "20",
+        "4",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $142805 = 13^{4}\\cdot 5^{1}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $13$ and $1+1=2$ choices for $5$, so the number of divisors is $5\\cdot 2 = 10$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $12!$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "11",
+        "14",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8\\cdot 9\\cdot 10\\cdot 11\\cdot 12 \\bmod 13 = 12$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $4$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "39",
+        "32",
+        "51",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{4}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{28}\\right\\rfloor = 20 + 11 - 2 = 29$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $8$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "10090",
+        "10080",
+        "10082",
+        "5040",
+        "10078"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $6$ people give $7$ objects, arranged in $(7)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 7! = 10080$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 4,
+            "bOnly": 1,
+            "cOnly": 4,
+            "abOnly": 4,
+            "acOnly": 1,
+            "bcOnly": 1,
+            "abc": 3
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "17",
+        "15",
+        "9",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add all seven regions exactly once: $4 + 1 + 4 + 4 + 1 + 1 + 3 = 18$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "126",
+        "63",
+        "127",
+        "124",
+        "128"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $4$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $11$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "45",
+        "22.5",
+        "120",
+        "55"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $10$ people: $\\binom{10}{2} = 45$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 + 4x - 32 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "2",
+        "8",
+        "-8",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $(x + 8)(x - 4) = 0$. The roots are $-8$ and $4$; the larger is $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "63",
+        "126",
+        "73",
+        "21",
+        "64"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $7\\cdot 9 = 63$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $55$ tickets. Adult tickets cost $\\$15$ each and child tickets cost $\\$11$ each. The total revenue is $\\$713$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "14",
+        "30",
+        "26",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $c$ be the number of child tickets and $55-c$ the number of adult tickets. Then $11c + 15(55-c) = 713$. Solving gives $c = 28$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $3455881$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "30",
+        "25",
+        "16",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor: $3455881 = 13^{4}\\cdot 11^{2}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $13$ and $2+1=3$ choices for $11$, so the number of divisors is $5\\cdot 3 = 15$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-03-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $20\\cdot 32$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-2",
+        "0",
+        "2",
+        "-1",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $20\\equiv 0 \\pmod{5}$ and $32\\equiv 2 \\pmod{5}$. Then $20\\cdot 32 \\equiv 0\\cdot 2 = 0 \\equiv 0 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    }
+  ]
+}

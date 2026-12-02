@@ -1,0 +1,471 @@
+{
+  "gradeBand": "g1-2",
+  "topic": "algebra",
+  "problems": [
+    {
+      "id": "practice-g1-2-algebra-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ivan is $10$ years old. How old will Ivan be in $2$ years?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Add the years that pass: $10 + 2 = 12$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Priya has $24$ cards and gives half of them away. How many does Priya give away?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Split $24$ into 2 equal groups: $24\\div 2 = 12$. Priya gives away $12$ cards."
+    },
+    {
+      "id": "practice-g1-2-algebra-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $3,\\ 8,\\ 13,\\ 18,\\ 23, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "The pattern grows by $5$ each time. The next term is $23 + 5 = 28$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $3$. If the input is $9$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "First multiply: $5\\times 9 = 45$. Then add: $45 + 3 = 48$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Noah is $12$ years old. How old will Noah be in $2$ years?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the years that pass: $12 + 2 = 14$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Ivan has some erasers. After adding $3$ more, Ivan has $12$. How many did Ivan start with?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Work backwards: $12 - 3 = 9$. Ivan started with $9$ erasers."
+    },
+    {
+      "id": "practice-g1-2-algebra-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Leo is $11$ years old. How old will Leo be in $3$ years?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the years that pass: $11 + 3 = 14$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $6,\\ 9,\\ 12,\\ 15,\\ 18, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $18 + 3 = 21$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $3,\\ 7,\\ 11,\\ 15,\\ 19, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $19 + 4 = 23$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Nina has $64$ marbles and gives one quarter of them away. How many does Nina give away?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Split $64$ into 4 equal groups: $64\\div 4 = 16$. Nina gives away $16$ marbles."
+    },
+    {
+      "id": "practice-g1-2-algebra-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 9,\\ 11,\\ 13,\\ 15, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "The pattern grows by $2$ each time. The next term is $15 + 2 = 17$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $2$, then adds $8$. If the input is $11$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "First multiply: $2\\times 11 = 22$. Then add: $22 + 8 = 30$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Sofia has some buttons. After adding $6$ more, Sofia has $15$. How many did Sofia start with?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Work backwards: $15 - 6 = 9$. Sofia started with $9$ buttons."
+    },
+    {
+      "id": "practice-g1-2-algebra-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Noah is $10$ years old. How old will Noah be in $3$ years?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Add the years that pass: $10 + 3 = 13$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Priya has $160$ marbles and gives one quarter of them away. How many does Priya give away?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "Split $160$ into 4 equal groups: $160\\div 4 = 40$. Priya gives away $40$ marbles."
+    },
+    {
+      "id": "practice-g1-2-algebra-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Mia is $9$ years old. How old will Mia be in $7$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "17",
+        "8",
+        "16",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the years that pass: $9 + 7 = 16$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Felix has $20$ cards and gives half of them away. How many does Felix give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "5",
+        "10",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Split $20$ into 2 equal groups: $20\\div 2 = 10$. Felix gives away $10$ cards."
+    },
+    {
+      "id": "practice-g1-2-algebra-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ivan is $9$ years old. How old will Ivan be in $4$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "12",
+        "4",
+        "13",
+        "6.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the years that pass: $9 + 4 = 13$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Noah has some coins. After adding $10$ more, Noah has $29$. How many did Noah start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "17",
+        "19",
+        "39",
+        "20"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Work backwards: $29 - 10 = 19$. Noah started with $19$ coins."
+    },
+    {
+      "id": "practice-g1-2-algebra-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $4,\\ 10,\\ 16,\\ 22,\\ 28, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "35",
+        "17",
+        "34",
+        "44"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $28 + 6 = 34$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $4$, then adds $2$. If the input is $12$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "14",
+        "48",
+        "50",
+        "52"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "First multiply: $4\\times 12 = 48$. Then add: $48 + 2 = 50$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $1$. If the input is $9$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "28",
+        "10",
+        "14",
+        "30"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "First multiply: $3\\times 9 = 27$. Then add: $27 + 1 = 28$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Mia is $11$ years old. How old will Mia be in $6$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "8.5",
+        "5",
+        "11",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the years that pass: $11 + 6 = 17$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 12,\\ 17,\\ 22,\\ 27, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "34",
+        "33",
+        "32",
+        "64"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The pattern grows by $5$ each time. The next term is $27 + 5 = 32$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ava is $7$ years old. How old will Ava be in $2$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "2",
+        "19",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the years that pass: $7 + 2 = 9$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $4$, then adds $1$. If the input is $11$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "22.5",
+        "45",
+        "55",
+        "12",
+        "90"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "First multiply: $4\\times 11 = 44$. Then add: $44 + 1 = 45$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $5,\\ 9,\\ 13,\\ 17,\\ 21, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "12.5",
+        "24",
+        "50",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $21 + 4 = 25$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $2$. If the input is $12$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "76",
+        "36",
+        "39",
+        "40"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "First multiply: $3\\times 12 = 36$. Then add: $36 + 2 = 38$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Zara is $12$ years old. How old will Zara be in $7$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "9.5",
+        "18",
+        "21",
+        "19",
+        "20"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the years that pass: $12 + 7 = 19$."
+    },
+    {
+      "id": "practice-g1-2-algebra-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Nina has $12$ stickers and gives half of them away. How many does Nina give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "5",
+        "12",
+        "16"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Split $12$ into 2 equal groups: $12\\div 2 = 6$. Nina gives away $6$ stickers."
+    }
+  ]
+}

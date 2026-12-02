@@ -1,0 +1,349 @@
+{
+  "id": "imc-grade-6-paper-08",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "128",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $2, 4, 6, \\ldots$ with common difference $2$. What is the $9th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $2 + 8\\cdot 2 = 18$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{5} + 3^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Find each units digit using the cycle of powers of $3$: $3^{5}$ ends in $3$ and $3^{8}$ ends in $1$. Their sum ends in $(3 + 1) \\bmod 10 = 4$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $60\\%$ of $500$?",
+      "answerType": "integer",
+      "correctAnswer": "300",
+      "solutionLatex": "Translate to a product: $60\\%$ of $500$ is $\\frac{60}{100}\\cdot 500 = 300$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $12:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 12,
+          "minute": 30
+        },
+        "caption": "The clock reads 12:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $12\\cdot 30 + 30\\cdot 0.5 = 15^\\circ$. The smaller difference is $165^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $18$ cm and height $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "108",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 18\\cdot 12 = 108$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $33$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The middle integer is the average: $33\\div 3 = 11$. The three integers are $10, 11, 12$, so the largest is $12$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 3,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $3$ units by $4$ units. Its perimeter is $2(3+4) = 14$ units."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $1.7 + 4.4$.",
+      "answerType": "decimal",
+      "correctAnswer": "6.1",
+      "solutionLatex": "Line up the decimal points and add: $1.7 + 4.4 = 6.1$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Leo, Ivan, and Jonas each have a different pet: a dog, a cat, or a rabbit. Leo has the dog. Ivan does not have the cat. Jonas does not have the dog. What pet does Jonas have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Leo has the dog. The cat and rabbit remain for Ivan and Jonas. Since Ivan does not have the cat, Ivan has the rabbit and Jonas has the cat."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111_2$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 7$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $14$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $90$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "If all $14$ coins were $5$-cent coins, the value would be $70$ cents. The extra $20$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $4$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "3/10",
+      "solutionLatex": "There are $3$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{3}{10} = 3/10$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $72^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "108",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 72 = 108^\\circ$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $6$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}2 & 7 & 6 \\\\ 9 & 5 & 1 \\\\ 4 & ? & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $3$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $36$ and $36$?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Factor both numbers and take the shared factors: $36 = 2^{2} \\cdot 3^{2}$ and $36 = 2^{2} \\cdot 3^{2}$. Their greatest common divisor is $36$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $14$ heads and $38$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "If all $14$ animals were chickens, there would be $2\\cdot 14 = 28$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $9$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "imc-grade-6-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $30$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 30$. Thus $s = 10$ and the brother is $20$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    }
+  ]
+}

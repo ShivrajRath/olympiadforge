@@ -1,0 +1,325 @@
+{
+  "id": "noetic-grade-5-paper-03",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1001_2$?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 9$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1110_2$?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 14$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $54\\square1$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $8$, giving $5481$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $8$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(8+2) = 20$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $5$ cm and $9$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|5-9| < c < 5+9$, so $4 < c < 14$. The integer values are $5$ through $13$, giving $9$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $10$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $10$ people shakes $9$ hands, but every handshake is counted twice. The total is $\\frac{10\\cdot 9}{2} = 45$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $7$. If the output is $28$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Reverse the operations. Subtract first: $28 - 7 = 21$. Then divide by $3$: $21\\div 3 = 7$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $48$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "144",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $48\\div 4 = 12$ cm. The area is $12^2 = 144$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $16$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "16"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $16\\div 2 = 8$ weights."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $45$ and $30$?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $45 = 3^{2} \\cdot 5^{1}$ and $30 = 2^{1} \\cdot 3^{1} \\cdot 5^{1}$. Their greatest common divisor is $15$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "2/3",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $8$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{8}{12} = 2/3$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $3$. The result is $30$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $30\\div 3 = 10$. Then subtract $6$: $10 - 6 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $7x + 12 = 68$.",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Subtract $12$ from both sides: $7x = 56$. Divide by $7$: $x = 8$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $22^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -452.3464819164369
+            ]
+          ],
+          "angleLabels": [
+            "22°",
+            "79°",
+            "79°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "79",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-22}{2} = 79^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Omar and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Omar",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Omar and I are liars” is therefore false. Since Tessa is a liar, Omar must not be a liar, so Omar is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $3$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $200$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $200 - \\frac{200}{2} = 100$ remain. After the second, $100 - \\frac{100}{5} = 80$ remain. Equivalently, $200\\cdot\\frac{1}{2}\\cdot\\frac{4}{5} = 80$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:45$ and arrives at $9:05$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:45$ to $9:05$ is $20$ minutes."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $8$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{8}{2} = 28$."
+    },
+    {
+      "id": "noetic-grade-5-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $5$, then adds $2$. If the output is $42$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Reverse the operations. Subtract first: $42 - 2 = 40$. Then divide by $5$: $40\\div 5 = 8$."
+    }
+  ]
+}

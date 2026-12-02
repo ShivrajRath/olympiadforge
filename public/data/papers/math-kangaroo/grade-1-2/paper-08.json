@@ -1,0 +1,629 @@
+{
+  "id": "math-kangaroo-grade-1-2-paper-08",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-1-2",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grades 1–2",
+  "gradeLabel": "Grades 1–2",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G12-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $2$ rows, with $7$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "7",
+        "24",
+        "13",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $2$ rows of $7$ squares: $2\\times 7 = 14$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $2$ identical apples balance $6$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "6"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "3",
+        "1.5",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If $2$ apples balance $6$ stars, one apple balances $6\\div 2 = 3$ stars."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $9$. If the input is $11$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "33",
+        "42",
+        "41",
+        "40"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "First multiply: $3\\times 11 = 33$. Then add: $33 + 9 = 42$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $3$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "16",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 3\\times 1 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Hugo starts with $10$ marbles and gives $3$ away. How many marbles are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "17",
+        "3.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Subtract the number given away: $10 - 3 = 7$. There are $7$ left."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $15,\\ 20,\\ 25,\\ 30$. If the pattern continues by adding $5$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "17.5",
+        "40",
+        "70",
+        "30",
+        "35"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each term is $5$ more than the one before. The last term is $30$, so the next is $30 + 5 = 35$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $8,\\ 15,\\ 22,\\ 29,\\ 36, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "53",
+        "41",
+        "72",
+        "36"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The pattern grows by $7$ each time. The next term is $36 + 7 = 43$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}6 & 2 & 2 & 9 \\\\ 9 & 2 & 3 & 6 \\\\ 5 & 3 & 4 & 1 \\\\ 6 & 8 & 2 & 1\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "40",
+        "10",
+        "19",
+        "21"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the entries of row $2$: $9 + 2 + 3 + 6 = 20$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $3$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 6,
+          "shaded": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "7.5",
+        "14",
+        "16",
+        "15",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Count the shaded unit squares. There are $15$ of them, so the area is $15$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: triangle or pentagon?",
+      "answerType": "mcq5",
+      "choices": [
+        "square",
+        "They have the same number of sides",
+        "pentagon",
+        "hexagon",
+        "triangle"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A triangle has $3$ sides and a pentagon has $5$ sides. The pentagon has more sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Sofia has $10$ cards and finds $5$ more. How many cards does Sofia have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "16",
+        "7.5",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the two groups: $10 + 5 = 15$. Sofia now has $15$ cards."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $4$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "25",
+        "30",
+        "20",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $5$ colors there are $4$ shapes: $5\\times 4 = 20$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $6$ rows, with $8$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "40",
+        "14",
+        "50",
+        "96"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $6$ rows of $8$ squares: $6\\times 8 = 48$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Mia has $6$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Mia make?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "10",
+        "24",
+        "12",
+        "23"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $6$ shirts there are $4$ choices of trousers: $6\\times 4 = 24$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Hugo has $13$ pencils and finds $5$ more. How many pencils does Hugo have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "8",
+        "36",
+        "17",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the two groups: $13 + 5 = 18$. Hugo now has $18$ pencils."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 6,
+          "shaded": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "8",
+        "30",
+        "16",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Count the shaded unit squares. There are $8$ of them, so the area is $8$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "11",
+        "10",
+        "5",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $5$ colors there are $2$ shapes: $5\\times 2 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Comparing numbers",
+      "stemLatex": "Which of these numbers is the greatest? $78,\\ 42,\\ 43,\\ 58$.",
+      "answerType": "mcq5",
+      "choices": [
+        "78",
+        "88",
+        "80",
+        "79",
+        "42"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Compare the tens digits first. The greatest number in the list is $78$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $2$ identical apples balance $4$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "4"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "0",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If $2$ apples balance $4$ stars, one apple balances $4\\div 2 = 2$ stars."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Elif has $2$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Elif make?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "16",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $2$ shirts there are $4$ choices of trousers: $2\\times 4 = 8$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $6$ rows, with $3$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "18",
+        "16",
+        "36",
+        "15"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $6$ rows of $3$ squares: $6\\times 3 = 18$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Mia is $8$ years old. How old will Mia be in $6$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "2",
+        "14",
+        "24",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the years that pass: $8 + 6 = 14$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Leo is $12$ years old. How old will Leo be in $4$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "18",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the years that pass: $12 + 4 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-08-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $8$. If the input is $4$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "20",
+        "28",
+        "38",
+        "36"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "First multiply: $5\\times 4 = 20$. Then add: $20 + 8 = 28$."
+    }
+  ]
+}

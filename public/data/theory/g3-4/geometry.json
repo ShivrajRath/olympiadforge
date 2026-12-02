@@ -1,0 +1,86 @@
+{
+  "id": "g3-4-geometry",
+  "gradeBand": "g3-4",
+  "topic": "geometry",
+  "title": "Perimeter, Area & Angles",
+  "tagline": "Measure the boundary and the surface.",
+  "readingMinutes": 7,
+  "overview": "Perimeter and area are different measurements of the same shape. Angles describe turning, and the right angle is the benchmark against which other angles are classified.",
+  "sections": [
+    {
+      "heading": "Perimeter",
+      "body": [
+        "Perimeter is the total length of the boundary. For a rectangle, opposite sides are equal, so $P=2(\\ell+w)$. A square has four equal sides, so $P=4s$.",
+        "For an L-shaped figure, add every outer edge, including the two short inner edges that form the notch."
+      ]
+    },
+    {
+      "heading": "Area",
+      "body": [
+        "Area counts square units. A rectangle $7$ cm by $4$ cm contains $7\times4=28$ unit squares, so its area is $28$ cm².",
+        "A square’s area is $s^2$. If a shape can be split into rectangles without overlap, add the rectangles’ areas."
+      ]
+    },
+    {
+      "heading": "Angles and turns",
+      "body": [
+        "A right angle is $90^\\circ$, a straight angle is $180^\\circ$, and a full turn is $360^\\circ$. An acute angle is less than $90^\\circ$; an obtuse angle is between $90^\\circ$ and $180^\\circ$.",
+        "The clock face is a circle divided into 12 equal hours, so each hour represents $30^\\circ$. The minute hand moves $6^\\circ$ per minute."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Rectangle perimeter",
+      "latex": "P=2(\\ell+w)"
+    },
+    {
+      "label": "Rectangle area",
+      "latex": "A=\\ell w"
+    },
+    {
+      "label": "Square perimeter and area",
+      "latex": "P=4s,\\quad A=s^2"
+    },
+    {
+      "label": "Clock angles",
+      "latex": "30^\\circ\\text{ per hour},\\quad 6^\\circ\\text{ per minute}"
+    },
+    {
+      "label": "Right angle",
+      "latex": "90^\\circ"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A square has perimeter $28$ cm. What is its area?",
+      "hints": [
+        "Find the side length first.",
+        "Divide the perimeter by 4."
+      ],
+      "solutionLatex": "Side $=28\\div4=7$ cm, so area $=7^2=49$ cm²."
+    },
+    {
+      "promptLatex": "A rectangle has area $48$ cm² and width $6$ cm. What is its length?",
+      "hints": [
+        "Area is length times width.",
+        "Divide the area by the width."
+      ],
+      "solutionLatex": "Length $=48\\div6=8$ cm.",
+      "trick": "Area and one side determine the other side."
+    },
+    {
+      "promptLatex": "What is the smaller angle between the clock hands at $4{:}00$?",
+      "hints": [
+        "How many degrees does one hour mark represent?",
+        "The hour hand points at 4; the minute hand points at 12."
+      ],
+      "solutionLatex": "From 12 to 4 is $4$ hour marks, each $30^\\circ$, so the angle is $4\\times30=120^\\circ$."
+    }
+  ],
+  "pitfalls": [
+    "Perimeter and area use different units: cm versus cm².",
+    "For a rectangle, doubling both length and width multiplies the area by 4, not by 2.",
+    "The hour hand moves during the hour, so at 4:30 it is halfway between 4 and 5, not exactly on 4."
+  ]
+}

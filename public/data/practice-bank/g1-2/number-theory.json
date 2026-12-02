@@ -1,0 +1,471 @@
+{
+  "gradeBand": "g1-2",
+  "topic": "number-theory",
+  "problems": [
+    {
+      "id": "practice-g1-2-number-theory-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Amara starts with $16$ cards and gives $3$ away. How many cards are left?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Subtract the number given away: $16 - 3 = 13$. There are $13$ left."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $10$ to $20$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List the odd numbers from $10$ to $20$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Elif has $13$ stickers and finds $7$ more. How many stickers does Elif have now?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Add the two groups: $13 + 7 = 20$. Elif now has $20$ stickers."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Sofia has $17$ erasers and finds $6$ more. How many erasers does Sofia have now?",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "solutionLatex": "Add the two groups: $17 + 6 = 23$. Sofia now has $23$ erasers."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $4$ to $10$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List the even numbers from $4$ to $10$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Zara has $11$ pencils and finds $3$ more. How many pencils does Zara have now?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the two groups: $11 + 3 = 14$. Zara now has $14$ pencils."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $4$ to $11$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List the odd numbers from $4$ to $11$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $10,\\ 12,\\ 14,\\ 16$. If the pattern continues by adding $2$ each time, what is the next number?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Each term is $2$ more than the one before. The last term is $16$, so the next is $16 + 2 = 18$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $677$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "The digit in the hundreds place is $6$. Its value is $6 \\times 100 = 600$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Felix has $9$ stickers and finds $4$ more. How many stickers does Felix have now?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Add the two groups: $9 + 4 = 13$. Felix now has $13$ stickers."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $967$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "The digit in the tens place is $6$. Its value is $6 \\times 10 = 60$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Nina has $6$ buttons and finds $8$ more. How many buttons does Nina have now?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the two groups: $6 + 8 = 14$. Nina now has $14$ buttons."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $25,\\ 30,\\ 35,\\ 40$. If the pattern continues by adding $5$ each time, what is the next number?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "solutionLatex": "Each term is $5$ more than the one before. The last term is $40$, so the next is $40 + 5 = 45$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Comparing numbers",
+      "stemLatex": "Which of these numbers is the greatest? $70,\\ 12,\\ 47,\\ 34$.",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "solutionLatex": "Compare the tens digits first. The greatest number in the list is $70$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $9$ to $20$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "List the even numbers from $9$ to $20$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $390$, what is the value of the digit in the tens place?",
+      "answerType": "mcq5",
+      "choices": [
+        "89",
+        "92",
+        "9",
+        "90",
+        "180"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The digit in the tens place is $9$. Its value is $9 \\times 10 = 90$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Comparing numbers",
+      "stemLatex": "Which of these numbers is the greatest? $56,\\ 27,\\ 87,\\ 29$.",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "87",
+        "89",
+        "27",
+        "43.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Compare the tens digits first. The greatest number in the list is $87$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Noah starts with $20$ cards and gives $4$ away. How many cards are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "14",
+        "17",
+        "8",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract the number given away: $20 - 4 = 16$. There are $16$ left."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $60,\\ 70,\\ 80,\\ 90$. If the pattern continues by adding $10$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "98",
+        "100",
+        "50",
+        "200",
+        "102"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each term is $10$ more than the one before. The last term is $90$, so the next is $90 + 10 = 100$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Comparing numbers",
+      "stemLatex": "Which of these numbers is the greatest? $26,\\ 67,\\ 11,\\ 14$.",
+      "answerType": "mcq5",
+      "choices": [
+        "67",
+        "26",
+        "68",
+        "134",
+        "33.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Compare the tens digits first. The greatest number in the list is $67$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $3,\\ 6,\\ 9,\\ 12$. If the pattern continues by adding $3$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "7.5",
+        "17",
+        "25",
+        "15",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each term is $3$ more than the one before. The last term is $12$, so the next is $12 + 3 = 15$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Nina has $18$ shells and finds $6$ more. How many shells does Nina have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "48",
+        "12",
+        "22",
+        "34"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the two groups: $18 + 6 = 24$. Nina now has $24$ shells."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Hugo starts with $16$ erasers and gives $2$ away. How many erasers are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "14",
+        "18",
+        "28",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Subtract the number given away: $16 - 2 = 14$. There are $14$ left."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $4,\\ 6,\\ 8,\\ 10$. If the pattern continues by adding $2$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "10",
+        "22",
+        "24",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each term is $2$ more than the one before. The last term is $10$, so the next is $10 + 2 = 12$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $12,\\ 15,\\ 18,\\ 21$. If the pattern continues by adding $3$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "21",
+        "34",
+        "23",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each term is $3$ more than the one before. The last term is $21$, so the next is $21 + 3 = 24$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Lina starts with $16$ buttons and gives $2$ away. How many buttons are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "28",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Subtract the number given away: $16 - 2 = 14$. There are $14$ left."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $6,\\ 8,\\ 10,\\ 12$. If the pattern continues by adding $2$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "16",
+        "12",
+        "28",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each term is $2$ more than the one before. The last term is $12$, so the next is $12 + 2 = 14$."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Tessa has $7$ marbles and finds $9$ more. How many marbles does Tessa have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "32",
+        "15",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the two groups: $7 + 9 = 16$. Tessa now has $16$ marbles."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Amara has $10$ cards and finds $9$ more. How many cards does Amara have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "29",
+        "19",
+        "1",
+        "21"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the two groups: $10 + 9 = 19$. Amara now has $19$ cards."
+    },
+    {
+      "id": "practice-g1-2-number-theory-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Lina starts with $10$ coins and gives $2$ away. How many coins are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "12",
+        "2",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Subtract the number given away: $10 - 2 = 8$. There are $8$ left."
+    }
+  ]
+}

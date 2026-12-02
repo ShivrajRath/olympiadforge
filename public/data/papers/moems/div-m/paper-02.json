@@ -1,0 +1,116 @@
+{
+  "id": "moems-div-m-paper-02",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-02-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $64^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -27.040143484926062
+            ]
+          ],
+          "angleLabels": [
+            "64°",
+            "58°",
+            "58°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-64}{2} = 58^\\circ$."
+    },
+    {
+      "id": "moems-div-m-paper-02-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "moems-div-m-paper-02-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $11$ terms of the arithmetic sequence with first term $4$ and common difference $4$?",
+      "answerType": "integer",
+      "correctAnswer": "264",
+      "solutionLatex": "The $11th$ term is $4 + 10\\cdot 4 = 44$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{11}{2}(4+44) = 264$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "moems-div-m-paper-02-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "moems-div-m-paper-02-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{EARTH} \\\\ + \\text{AIR} \\\\ + \\text{FIRE} \\\\ + \\text{WATER} \\\\ \\hline \\text{NATURE}\\end{array}$$ What is the value of $\\text{NATURE}$?",
+      "answerType": "integer",
+      "correctAnswer": "173546",
+      "solutionLatex": "The consistent assignment is $\\text{A}=7,\\ \\text{E}=6,\\ \\text{F}=8,\\ \\text{H}=2,\\ \\text{I}=0,\\ \\text{N}=1,\\ \\text{R}=4,\\ \\text{T}=3,\\ \\text{U}=5,\\ \\text{W}=9$. The addition is $67432 + 704 + 8046 + 97364=173546$, so the value of NATURE is $173546$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-07",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a square have?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "14",
+        "5",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a square has $4$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "17",
+        "30",
+        "15",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $126$, what is the value of the digit in the tens place?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "2",
+        "20",
+        "30",
+        "126"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The digit in the tens place is $2$. Its value is $2 \\times 10 = 20$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a rectangle have?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "14",
+        "3",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every corner of a rectangle is a right angle. A rectangle has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $60$ and $48$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "24",
+        "22",
+        "108",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $60 = 2^{2} \\cdot 3^{1} \\cdot 5^{1}$ and $48 = 2^{4} \\cdot 3^{1}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $8$. If the output is $20$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "4",
+        "7",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reverse the operations. Subtract first: $20 - 8 = 12$. Then divide by $2$: $12\\div 2 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "4",
+        "16",
+        "9",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 1 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Kenji has $4$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Kenji make?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "20",
+        "18",
+        "14",
+        "16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $4$ shirts there are $4$ choices of trousers: $4\\times 4 = 16$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $3$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "37",
+        "11",
+        "36",
+        "72"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 3\\times 2 = 36$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $475$?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "25",
+        "17",
+        "16",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the digits: $4 + 7 + 5 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $53$ is divided by $6$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "8",
+        "10",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$6\\times 8 = 48$, and $53 - 48 = 5$. So the quotient is $8$ with remainder $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $1$. If the input is $3$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "17",
+        "16",
+        "4",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "First multiply: $5\\times 3 = 15$. Then add: $15 + 1 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "10",
+        "12",
+        "4",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $6$ colors there are $2$ shapes: $6\\times 2 = 12$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $8.4 + 7.6$.",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "14",
+        "8",
+        "26",
+        "16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Line up the decimal points and add: $8.4 + 7.6 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $16$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "144",
+        "145",
+        "146",
+        "154",
+        "50"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $16\\times 9 = 144$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $5$. If the output is $29$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "18",
+        "8",
+        "16",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reverse the operations. Subtract first: $29 - 5 = 24$. Then divide by $3$: $24\\div 3 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 4,
+          "shaded": [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "11",
+        "6.5",
+        "14",
+        "13"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Count the shaded unit squares. There are $13$ of them, so the area is $13$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $4:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 4,
+          "minute": 0
+        },
+        "caption": "The clock reads 4:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "119",
+        "118",
+        "240",
+        "121"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $4\\cdot 30 + 0\\cdot 0.5 = 120^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $16$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $115$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "mcq5",
+      "choices": [
+        "11.5",
+        "5",
+        "16",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If all $16$ coins were $5$-cent coins, the value would be $80$ cents. The extra $35$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $7$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Mateo is taller than Amara. Amara is taller than Noah. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Amara",
+        "Noah",
+        "None of these",
+        "Cannot be determined",
+        "Mateo"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Order the heights: Mateo > Amara > Noah. Therefore Mateo is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $4$ odd numbers is added to the even number $20$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "odd",
+        "Both",
+        "Neither",
+        "None of these",
+        "even"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $2$. If the input is $11$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "17.5",
+        "34",
+        "35",
+        "37",
+        "33"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "First multiply: $3\\times 11 = 33$. Then add: $33 + 2 = 35$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $10$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "90",
+        "91",
+        "100",
+        "88"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a rectangle is length times width: $10\\times 9 = 90$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-07-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $246$?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "24",
+        "14",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the digits: $2 + 4 + 6 = 12$."
+    }
+  ]
+}

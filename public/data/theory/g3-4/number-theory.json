@@ -1,0 +1,87 @@
+{
+  "id": "g3-4-number-theory",
+  "gradeBand": "g3-4",
+  "topic": "number-theory",
+  "title": "Factors, Multiples & Divisibility",
+  "tagline": "See the building blocks inside a number.",
+  "readingMinutes": 7,
+  "overview": "Multiplication facts are the doorway to number theory. Factors divide a number exactly; multiples are its times-table family; primes are the atoms from which every whole number is built.",
+  "sections": [
+    {
+      "heading": "Factors and multiples",
+      "body": [
+        "The factors of $24$ are the whole numbers that divide it without remainder: $1,2,3,4,6,8,12,24$. They pair up: $1\\cdot24$, $2\\cdot12$, $3\\cdot8$, $4\\cdot6$.",
+        "The multiples of $6$ are $6,12,18,24,\\ldots$. Every multiple of $6$ is also a multiple of $3$, because $6$ is a multiple of $3$."
+      ]
+    },
+    {
+      "heading": "Divisibility rules",
+      "body": [
+        "A number is divisible by 2 when its last digit is even; by 5 when it ends in 0 or 5; by 10 when it ends in 0.",
+        "A number is divisible by 3 when its digit sum is divisible by 3, and by 9 when its digit sum is divisible by 9. These rules work because 10 leaves remainder 1 when divided by 3 or 9.",
+        "A number is divisible by 4 when its last two digits form a multiple of 4."
+      ]
+    },
+    {
+      "heading": "Primes",
+      "body": [
+        "A prime has exactly two positive factors: 1 and itself. The primes begin $2,3,5,7,11,13,ldots$. The number 1 is not prime, and 2 is the only even prime.",
+        "To test whether a number is prime, check divisibility only by primes up to its square root. For 97, it is enough to test 2, 3, 5, and 7."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Divisibility by 3 or 9",
+      "latex": "n\\equiv \\text{digit sum of }n \\pmod 9"
+    },
+    {
+      "label": "Divisibility by 4",
+      "latex": "\\text{last two digits divisible by }4"
+    },
+    {
+      "label": "Factor pairs",
+      "latex": "n=a\\cdot b \\iff a,b\\text{ are factors of }n"
+    },
+    {
+      "label": "Prime test",
+      "latex": "\\text{test prime divisors }p\\le\\sqrt n"
+    },
+    {
+      "label": "Number of factors of a square",
+      "latex": "\\text{factors pair up except the square root}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "What is the smallest digit that can replace $\\square$ so that $4\\,7\\,\\square\\,2$ is divisible by $9$?",
+      "hints": [
+        "Add the known digits: $4+7+2=13$.",
+        "The digit sum must be a multiple of $9$."
+      ],
+      "solutionLatex": "The digit sum is $13+\\square$. The next multiple of $9$ after $13$ is $18$, so $\\square=5$. Indeed $4752$ has digit sum $18$ and is divisible by $9$.",
+      "trick": "For 9, test the digit sum, not the last digit."
+    },
+    {
+      "promptLatex": "List all factors of $36$.",
+      "hints": [
+        "Start with $1\times36$ and work upward.",
+        "Stop when the factor pairs meet at the square root."
+      ],
+      "solutionLatex": "The factor pairs are $1\\cdot36$, $2\\cdot18$, $3\\cdot12$, $4\\cdot9$, and $6\\cdot6$. The factors are $1,2,3,4,6,9,12,18,36$."
+    },
+    {
+      "promptLatex": "Is $91$ prime?",
+      "hints": [
+        "Which primes are at most $sqrt{91}$?",
+        "$\\sqrt{91}$ is between $9$ and $10$, so test $2,3,5,7$."
+      ],
+      "solutionLatex": "Testing $2,3,5,7$: $91$ is odd, its digit sum is $10$ (not divisible by 3), it does not end in 0 or 5, and $91=7\\times13$. Therefore $91$ is not prime."
+    }
+  ],
+  "pitfalls": [
+    "1 is not prime; a prime must have exactly two positive factors.",
+    "The digit-sum rule works for 3 and 9, not for 4 or 8.",
+    "A number can have an odd number of factors only when it is a perfect square, because all other factor pairs are distinct."
+  ]
+}

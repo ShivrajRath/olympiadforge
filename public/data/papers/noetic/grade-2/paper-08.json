@@ -1,0 +1,337 @@
+{
+  "id": "noetic-grade-2-paper-08",
+  "olympiadId": "noetic",
+  "gradeId": "grade-2",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 2",
+  "gradeLabel": "Grade 2",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 1,
+  "seed": "NOETIC-G2-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-2-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $2$, then adds $7$. If the input is $12$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "31",
+      "solutionLatex": "First multiply: $2\\times 12 = 24$. Then add: $24 + 7 = 31$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: octagon or hexagon?",
+      "answerType": "text",
+      "correctAnswer": "octagon",
+      "solutionLatex": "A octagon has $8$ sides and a hexagon has $6$ sides. The octagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Leo has some shells. After adding $15$ more, Leo has $21$. How many did Leo start with?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "shells",
+      "solutionLatex": "Work backwards: $21 - 15 = 6$. Leo started with $6$ shells."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $1$? $$\\begin{array}{cccc}8 & 4 & 8 & 4 \\\\ 7 & 8 & 9 & 8 \\\\ 6 & 8 & 3 & 3 \\\\ 1 & 1 & 7 & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $1$: $8 + 4 + 8 + 4 = 24$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: heptagon or triangle?",
+      "answerType": "text",
+      "correctAnswer": "heptagon",
+      "solutionLatex": "A heptagon has $7$ sides and a triangle has $3$ sides. The heptagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $3$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 3\\times 3 = 54$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are multiples of 5; one is not. Which number is the odd one out? $44,\\ 5,\\ 20,\\ 15$",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "solutionLatex": "The numbers $5, 20, 15$ are all multiples of 5. The number $44$ is not, so it is the odd one out."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Nina starts with $14$ buttons and gives $5$ away. How many buttons are left?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "buttons",
+      "solutionLatex": "Subtract the number given away: $14 - 5 = 9$. There are $9$ left."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Simple deduction",
+      "stemLatex": "Noah has a dog. Priya does not have a cat. Noah, Priya, and Nina have one pet each: a dog, a cat, and a bird. What pet does Nina have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Noah has the dog. The remaining pets are the cat and the bird. Priya does not have the cat, so Priya has the bird and Nina has the cat."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Priya has $4$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Priya make?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $4$ shirts there are $5$ choices of trousers: $4\\times 5 = 20$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $5,\\ 7,\\ 9,\\ 11,\\ 13, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "The pattern grows by $2$ each time. The next term is $13 + 2 = 15$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Comparing numbers",
+      "stemLatex": "Which of these numbers is the greatest? $24,\\ 18,\\ 34,\\ 85$.",
+      "answerType": "integer",
+      "correctAnswer": "85",
+      "solutionLatex": "Compare the tens digits first. The greatest number in the list is $85$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $2$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 2\\times 1 = 12$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $4$ rows, with $3$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "square units",
+      "solutionLatex": "There are $4$ rows of $3$ squares: $4\\times 3 = 12$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $3$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 3\\times 1 = 15$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $2,\\ 5,\\ 8,\\ 11,\\ 14, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $14 + 3 = 17$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Noah has $10$ cards and finds $9$ more. How many cards does Noah have now?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "unitLabel": "cards",
+      "solutionLatex": "Add the two groups: $10 + 9 = 19$. Noah now has $19$ cards."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Repeating patterns",
+      "stemLatex": "A pattern repeats \\text{circle}, \\text{triangle}, \\text{circle}, \\text{triangle}, \\text{circle}, \\text{triangle}, $\\ldots$ What shape comes next?",
+      "answerType": "text",
+      "correctAnswer": "circle",
+      "solutionLatex": "The repeating unit is “circle, triangle”. The shown sequence ends after circle, triangle, circle, triangle, circle, triangle, so the next shape is circle."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $6,\\ 8,\\ 10,\\ 12$. If the pattern continues by adding $2$ each time, what is the next number?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Each term is $2$ more than the one before. The last term is $12$, so the next is $12 + 2 = 14$."
+    },
+    {
+      "id": "noetic-grade-2-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $5$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 5,
+          "shaded": [
+            [
+              4,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $12$ of them, so the area is $12$ square units."
+    }
+  ]
+}

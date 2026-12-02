@@ -1,0 +1,540 @@
+{
+  "id": "amc-amc-8-paper-01",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-01",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-01-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $32$ and $20$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "14",
+        "52",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $32 = 2^{5}$ and $20 = 2^{2} \\cdot 5^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 0
+        },
+        "caption": "The clock reads 5:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "150",
+        "160",
+        "151",
+        "210",
+        "152"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 0\\cdot 0.5 = 150^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $27\\cdot 33$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce each factor first: $27\\equiv 1 \\pmod{13}$ and $33\\equiv 7 \\pmod{13}$. Then $27\\cdot 33 \\equiv 1\\cdot 7 = 7 \\equiv 7 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $450$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "241",
+        "240",
+        "480",
+        "300",
+        "238"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "After the first removal, $450 - \\frac{450}{3} = 300$ remain. After the second, $300 - \\frac{300}{5} = 240$ remain. Equivalently, $450\\cdot\\frac{2}{3}\\cdot\\frac{4}{5} = 240$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "9",
+        "8",
+        "10",
+        "1"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $9$ cm and $13$ cm, and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "66",
+        "68",
+        "64",
+        "132",
+        "33"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{9+13}{2}\\cdot 6 = 66$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $2$ hours; a second painter can finish the same wall in $2$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "11",
+        "0",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Their combined rate is $\\frac{1}{2} + \\frac{1}{2} = \\frac{4}{4}$ of the wall per hour. The time is the reciprocal, $\\frac{4}{4} = 1$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{2^{7}\\cdot 2^{4}}{2^{1}}$ in the form $2^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "11",
+        "10",
+        "20",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $7 + 4 - 1 = 10$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 3 & 4 \\\\ 1 & 5 & 9 \\\\ ? & 7 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "16",
+        "3",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $6$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "5039",
+        "49",
+        "5040",
+        "5042",
+        "5041"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $3$ cm, width $5$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "88",
+        "91",
+        "126",
+        "14",
+        "90"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $3\\cdot 5\\cdot 6 = 90$ cm³."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $3$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "110",
+        "38",
+        "4",
+        "36"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The number is $73$ and its reversal is $37$. Their difference is $73 - 37 = 36$, which also equals $9(7 - 3) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $8$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "768",
+        "386",
+        "384",
+        "383",
+        "64"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A cube has $6$ square faces, each of area $8^2 = 64$. Total surface area: $6\\cdot 64 = 384$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{13} + 7^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "10",
+        "8",
+        "0",
+        "18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{13}$ ends in $7$ and $7^{8}$ ends in $1$. Their sum ends in $(7 + 1) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $34$ years old and his son is $7$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "21",
+        "40",
+        "19",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let $x$ be the number of years. Then $34+x = 2(7+x)$. Solving gives $x = 34 - 2\\cdot 7 = 20$. Check: $54$ and $27$, and $27\\cdot 2 = 54$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $2$ of the $4$ positions show heads: $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "2",
+        "4",
+        "14",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $5.5 + 5.3$.",
+      "answerType": "mcq5",
+      "choices": [
+        "10.8",
+        "0.2",
+        "9.8",
+        "29.2",
+        "11.8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Line up the decimal points and add: $5.5 + 5.3 = 10.8$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "0/6",
+        "1/7",
+        "1/6",
+        "1/5",
+        "5/36"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{1}{8} + \\frac{3}{4}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/9",
+        "7/8",
+        "1",
+        "7/7",
+        "14/8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the common denominator $8\\cdot 4 = 32$: $\\frac{4}{32} + \\frac{24}{32} = \\frac{28}{32} = 7/8$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $7$ cm and width $3$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "28",
+        "22",
+        "23",
+        "31"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $7\\times 3 = 21$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $8$ cm and $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "22",
+        "112",
+        "55",
+        "58"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 8\\cdot 14 = 56$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $6$ odd numbers is added to the even number $10$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Neither",
+        "even",
+        "Both",
+        "odd"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 4,
+          "rightOnly": 6,
+          "both": 8
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "10",
+        "12",
+        "13",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $4 + 8 = 12$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "amc-amc-8-paper-01-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "82",
+        "94",
+        "84",
+        "336"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{6+3}{3} = 84$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    }
+  ]
+}

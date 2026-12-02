@@ -1,0 +1,316 @@
+{
+  "id": "noetic-grade-6-paper-08",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 17, 22, \\ldots$ with common difference $5$. What is the $12th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "67",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 11\\cdot 5 = 67$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 1 & 6 \\\\ 3 & 5 & 7 \\\\ 4 & ? & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $9$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $5, 9, 13, \\ldots$ with common difference $4$. What is the $12th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $5 + 11\\cdot 4 = 49$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $64^\\circ$ and $55^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              128.53680216487984,
+              -37.03038401559223
+            ]
+          ],
+          "angleLabels": [
+            "64°",
+            "55°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "61",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 64 - 55 = 61^\\circ$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $144$ km at an average speed of $48$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "hours",
+      "solutionLatex": "Use $t=d/r$: $144\\div 48 = 3$ hours."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $347\\square$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $3471$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $13$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "117",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $13\\times 9 = 117$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $24$. Three of the numbers are $12$, $22$, and $29$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "33",
+      "solutionLatex": "The four numbers must have total $4\\cdot 24 = 96$. The three known numbers sum to $63$, so the fourth is $96 - 63 = 33$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $4$. The result is $76$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $76\\div 4 = 19$. Then subtract $4$: $19 - 4 = 15$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{9} + 8^{14}$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{9}$ ends in $8$ and $8^{14}$ ends in $4$. Their sum ends in $(8 + 4) \\bmod 10 = 2$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $10$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $10\\times 8 = 80$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{13}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $13 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $4$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $4$. The result is $72$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $72\\div 4 = 18$. Then subtract $4$: $18 - 4 = 14$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $3$ cm and $5$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|3-5| < c < 3+5$, so $2 < c < 8$. The integer values are $3$ through $7$, giving $5$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $23$ to $155$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $23$ is $5^2 = 25$, and the largest at most $155$ is $12^2 = 144$. The square roots run from $5$ to $12$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "noetic-grade-6-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $4$. The result is $52$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $52\\div 4 = 13$. Then subtract $7$: $13 - 7 = 6$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    }
+  ]
+}

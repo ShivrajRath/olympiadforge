@@ -1,0 +1,90 @@
+{
+  "id": "moems-div-m-paper-08",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-08-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $3$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "°",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((3)-2)180 = 180^\\circ$. Each angle of the regular polygon is $180\\div 3 = 60^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "moems-div-m-paper-08-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $4$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{4}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{28}\\right\\rfloor = 20 + 11 - 2 = 29$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "moems-div-m-paper-08-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $82$ is divided by $7$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "$7\\times 11 = 77$, and $82 - 77 = 5$. So the quotient is $11$ with remainder $5$."
+    },
+    {
+      "id": "moems-div-m-paper-08-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{6} = \\frac{9}{x}$, what is $x$?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Cross-multiply: $3x = 6\\cdot 9 = 54$, so $x = 54\\div 3 = 18$."
+    },
+    {
+      "id": "moems-div-m-paper-08-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{DONALD} \\\\ + \\text{GERALD} \\\\ \\hline \\text{ROBERT}\\end{array}$$ What is the value of $\\text{ROBERT}$?",
+      "answerType": "integer",
+      "correctAnswer": "723970",
+      "solutionLatex": "The consistent assignment is $\\text{A}=4,\\ \\text{B}=3,\\ \\text{D}=5,\\ \\text{E}=9,\\ \\text{G}=1,\\ \\text{L}=8,\\ \\text{N}=6,\\ \\text{O}=2,\\ \\text{R}=7,\\ \\text{T}=0$. The addition is $526485 + 197485=723970$, so the value of ROBERT is $723970$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

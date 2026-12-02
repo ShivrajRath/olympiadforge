@@ -1,0 +1,685 @@
+{
+  "id": "amc-amc-8-paper-09",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-09-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "20",
+        "12",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $9$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "9"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "4",
+        "3",
+        "1",
+        "13"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $9\\div 3 = 3$ weights."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $336$. If one of the integers is $56$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "49",
+        "47",
+        "56",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 336}{56} = 48$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $25$ and one leg of length $7$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "26",
+        "25",
+        "22",
+        "23"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 25^2 - 7^2 = 625 - 49 = 576$, so $x = 24$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $7x + 4 = 46$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "7.14",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $4$ from both sides: $7x = 42$. Divide by $7$: $x = 6$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $5, 12, 19, \\ldots$ with common difference $7$. What is the $6th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "40",
+        "50",
+        "47",
+        "42"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $5 + 5\\cdot 7 = 40$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $7x = 35$.",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "3",
+        "6",
+        "35",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide both sides by $7$: $x = 35\\div 7 = 5$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $162$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "74",
+        "54",
+        "36",
+        "71",
+        "72"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "After the first removal, $162 - \\frac{162}{3} = 108$ remain. After the second, $108 - \\frac{108}{3} = 72$ remain. Equivalently, $162\\cdot\\frac{2}{3}\\cdot\\frac{2}{3} = 72$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/8",
+        "8/11",
+        "3/11",
+        "1/2",
+        "2/11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $3$ favorable outcomes out of $11$ equally likely marbles, so the probability is $\\frac{3}{11} = 3/11$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $4$ and $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "52",
+        "50",
+        "26",
+        "51"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List multiples of the larger number, $13$, and stop at the first one divisible by $4$. That value is $52$. Equivalently, $\\operatorname{lcm}(4,13) = \\frac{4\\cdot 13}{\\gcd(4,13)} = 52$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "32/32",
+        "1/32",
+        "31/32",
+        "1/2",
+        "31/33"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}6 & 7 & 2 \\\\ 1 & 5 & 9 \\\\ ? & 3 & 4\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "9",
+        "8",
+        "16",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $8$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $58$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Friday",
+        "None of these",
+        "Saturday",
+        "Monday",
+        "Wednesday"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce the offset modulo $7$: $58\\equiv 2 \\pmod 7$. Moving $2$ days forward from Monday lands on Wednesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "123",
+        "120",
+        "135",
+        "125",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $3$ positions has $5$ independent choices, so the number of codes is $5^{3} = 125$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "91",
+        "76",
+        "80",
+        "156",
+        "78"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $14$ cm and $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "55",
+        "22",
+        "56",
+        "54"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 14\\cdot 8 = 56$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $6$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "18π",
+        "38π",
+        "37π",
+        "36π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 6^2 = 36π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $11$ cm and $3$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "10",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|11-3| < c < 11+3$, so $8 < c < 14$. The integer values are $9$ through $13$, giving $5$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111110_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "60",
+        "62",
+        "64",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 62$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $12$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "60",
+        "30",
+        "360",
+        "31"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $12$-gon, each is $360\\div 12 = 30^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $22\\cdot 22$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "6",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $22\\equiv 2 \\pmod{5}$ and $22\\equiv 2 \\pmod{5}$. Then $22\\cdot 22 \\equiv 2\\cdot 2 = 4 \\equiv 4 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $6$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "64",
+        "2",
+        "38",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $6^2 = 36$. Remaining area: $64 - 36 = 28$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $53$ is divided by $4$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "-1",
+        "0.5",
+        "0",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$4\\times 13 = 52$, and $53 - 52 = 1$. So the quotient is $13$ with remainder $1$."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $15$ cm and width $3$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "36",
+        "55",
+        "45",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $15\\times 3 = 45$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-09-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$300$ is invested at a simple annual interest rate of $5\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "59",
+        "70",
+        "360",
+        "30"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Simple interest is $I=Prt$: $300\\cdot 5\\%\\cdot 4 = 300\\cdot 0.05\\cdot 4 = 60$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    }
+  ]
+}

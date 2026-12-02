@@ -1,0 +1,333 @@
+{
+  "id": "purple-comet-ms-paper-01",
+  "olympiadId": "purple-comet",
+  "gradeId": "ms",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Middle School",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 60,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "PURPLE-MS-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "This is a team paper. One answer sheet is submitted for the team.",
+    "Give exact answers: integers, reduced fractions, or simplified radical expressions.",
+    "Only the final answer is graded; no partial credit is awarded.",
+    "Calculators, computers, and internet access are not permitted."
+  ],
+  "questions": [
+    {
+      "id": "purple-comet-ms-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $3$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $3^3 = 27$ cm³."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $16$ and $56$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Factor both numbers and take the shared factors: $16 = 2^{4}$ and $56 = 2^{3} \\cdot 7^{1}$. Their greatest common divisor is $8$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 2x^2 - 3x - 2$, what is $f(3)$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Substitute $x=3$: $2(3)^2 - 3(3) - 2 = 18 - 9 - 2 = 7$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(4, 0)$ and $(10, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            11
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 10,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": 7,
+              "y": 1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(7,1)",
+      "acceptedAliases": [
+        "7, 1",
+        "7,1"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{4+10}{2}, \\frac{0+2}{2}\\right) = (7, 1)$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 11 = 59$.",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Subtract $11$ from both sides: $4x = 48$. Divide by $4$: $x = 12$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{16}$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "The units digits of powers of $3$ repeat in a cycle. Since $16 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}2 & 7 & 6 \\\\ 9 & 5 & 1 \\\\ 4 & ? & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $3$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $48$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "The middle even integer is the average, $48\\div 3 = 16$. The three are $14, 16, 18$, so the largest is $18$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{11} + 7^{5}$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{11}$ ends in $3$ and $7^{5}$ ends in $7$. Their sum ends in $(3 + 7) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $11$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "65",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=11$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=6$, $b=5$, and the number is $65$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements belong to exactly one of the sets?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 3,
+            "bOnly": 6,
+            "cOnly": 5,
+            "abOnly": 2,
+            "acOnly": 4,
+            "bcOnly": 1,
+            "abc": 2
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the three single-set regions: $3+6+5 = 14$. The numbered overlaps do not belong to exactly one set.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $13$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(13+2) = 30$ cm."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $5$, then multiply by $4$. The result is $48$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $48\\div 4 = 12$. Then subtract $5$: $12 - 5 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 4$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Use stars and bars: distribute $4$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{4+1}{1} = 5$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $9$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "5/18",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $9$ or more gives $10$ favorable pairs, so the probability is $\\frac{10}{36} = 5/18$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "31/32",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $15$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $15$-gon, each is $360\\div 15 = 24^\\circ$."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{7} + 9^{7}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{7}$ ends in $9$ and $9^{7}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "purple-comet-ms-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $42$ tickets. Adult tickets cost $\\$14$ each and child tickets cost $\\$10$ each. The total revenue is $\\$508$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Let $c$ be the number of child tickets and $42-c$ the number of adult tickets. Then $10c + 14(42-c) = 508$. Solving gives $c = 20$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    }
+  ]
+}

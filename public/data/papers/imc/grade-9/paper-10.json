@@ -1,0 +1,350 @@
+{
+  "id": "imc-grade-9-paper-10",
+  "olympiadId": "imc",
+  "gradeId": "grade-9",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 9",
+  "gradeLabel": "Grade 9",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G9-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-9-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 5$?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{5+3}{3} = 56$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $8$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "37",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+8) = 37$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $30$ and $18$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Factor both numbers and take the shared factors: $30 = 2^{1} \\cdot 3^{1} \\cdot 5^{1}$ and $18 = 2^{1} \\cdot 3^{2}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{12} \\frac{1}{k(k+1)}$.",
+      "answerType": "fraction",
+      "correctAnswer": "12/13",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{13} = \\frac{12}{13}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $3$ hours; a second painter can finish the same wall in $6$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Their combined rate is $\\frac{1}{3} + \\frac{1}{6} = \\frac{9}{18}$ of the wall per hour. The time is the reciprocal, $\\frac{18}{9} = 2$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{11} \\frac{1}{k(k+1)}$.",
+      "answerType": "fraction",
+      "correctAnswer": "11/12",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{12} = \\frac{11}{12}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $40\\%$ of a number is $80$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "200",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{40}{100}N = 80$, so $N = 80\\cdot\\frac{100}{40} = 200$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Hugo says: “Both Elif and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Elif",
+      "solutionLatex": "If Hugo were truthful, then Hugo would be a liar, a contradiction. So Hugo is a liar. The statement “both Elif and I are liars” is therefore false. Since Hugo is a liar, Elif must not be a liar, so Elif is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $8$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $8\\cdot 9 = 72$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Ravi, Tessa, and Amara — sit in a row of three seats. Ravi sits at an end. Tessa does not sit next to Ravi. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Amara",
+      "solutionLatex": "Ravi occupies one end. Tessa cannot be next to Ravi, so Tessa must occupy the other end. The middle seat therefore belongs to Amara."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $42$ and $42$?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "solutionLatex": "Factor both numbers and take the shared factors: $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$ and $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $42$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/12",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, -3)$ and $(6, 1)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            7
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": -3,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 1,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                -3
+              ],
+              "to": [
+                6,
+                1
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{4} = 210$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $9$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 9$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(2, -2)$ and $(8, 0)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            9
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": 8,
+              "y": 0,
+              "label": "B"
+            },
+            {
+              "x": 5,
+              "y": -1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(5,-1)",
+      "acceptedAliases": [
+        "5, -1",
+        "5,-1"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{2+8}{2}, \\frac{-2+0}{2}\\right) = (5, -1)$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $1521$ have?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Factor: $1521 = 3^{2}\\cdot 13^{2}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $3$ and $2+1=3$ choices for $13$, so the number of divisors is $3\\cdot 3 = 9$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $2$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "4π",
+      "acceptedAliases": [
+        "4 pi"
+      ],
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 2^2 = 4π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 11$ such that $10x \\equiv 1 \\pmod{11}$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $10\\cdot 10 = 100 = 9\\cdot 11 + 1$, the inverse is $x=10$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-9-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $40$, inclusive, are divisible by $3$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{40}{3}\\right\\rfloor + \\left\\lfloor\\frac{40}{7}\\right\\rfloor - \\left\\lfloor\\frac{40}{21}\\right\\rfloor = 13 + 5 - 1 = 17$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    }
+  ]
+}

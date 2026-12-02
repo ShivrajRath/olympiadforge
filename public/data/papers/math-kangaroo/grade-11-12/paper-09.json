@@ -1,0 +1,700 @@
+{
+  "id": "math-kangaroo-grade-11-12-paper-09",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-11-12",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grades 11–12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G1112-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $16$ and $30$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "44",
+        "33",
+        "34",
+        "46"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 16^2 + 30^2 = 256 + 900 = 1156$, so $c = 34$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $15$ and $10$?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "15",
+        "30",
+        "150",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $10$. That value is $30$. Equivalently, $\\operatorname{lcm}(15,10) = \\frac{15\\cdot 10}{\\gcd(15,10)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $10$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "720",
+        "120",
+        "721",
+        "722",
+        "719"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose the offices in order: $10$ choices for president, $9$ for vice-president, and $8$ for treasurer. The total is $10\\cdot 9\\cdot 8 = 720$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $21$. Three of the numbers are $17$, $29$, and $11$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "25",
+        "57",
+        "37",
+        "27"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The four numbers must have total $4\\cdot 21 = 84$. The three known numbers sum to $57$, so the fourth is $84 - 57 = 27$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $8$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "44",
+        "55",
+        "47",
+        "43"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $8$-gon, each is $360\\div 8 = 45^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 17$ such that $3x \\equiv 1 \\pmod{17}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "3",
+        "6",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $3\\cdot 6 = 18 = 1\\cdot 17 + 1$, the inverse is $x=6$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "84",
+        "252",
+        "83",
+        "94"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{3} = 84$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-6, -2)$ and $(-4, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -7,
+            9
+          ],
+          "points": [
+            {
+              "x": -6,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 8,
+              "label": "B"
+            },
+            {
+              "x": -5,
+              "y": 3,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-5,3)",
+        "(5,-3)",
+        "(2,10)",
+        "(-10,6)",
+        "(-4,2)"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-6+-4}{2}, \\frac{-2+8}{2}\\right) = (-5, 3)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $18$. Three of the numbers are $23$, $12$, and $24$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "59",
+        "11",
+        "6.5",
+        "13"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The four numbers must have total $4\\cdot 18 = 72$. The three known numbers sum to $59$, so the fourth is $72 - 59 = 13$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(0, 0)$ and $(6, 10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            11
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 10,
+              "label": "B"
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(3,5)",
+        "(6,10)",
+        "(-3,-5)",
+        "None of these",
+        "(4,4)"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{0+6}{2}, \\frac{0+10}{2}\\right) = (3, 5)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $18$ and $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3",
+        "16",
+        "12",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $18 = 2^{1} \\cdot 3^{2}$ and $6 = 2^{1} \\cdot 3^{1}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $15$ and $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "30",
+        "90",
+        "28",
+        "32"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $6$. That value is $30$. Equivalently, $\\operatorname{lcm}(15,6) = \\frac{15\\cdot 6}{\\gcd(15,6)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-12, -12)$ and $(-2, -10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -13,
+            -1
+          ],
+          "points": [
+            {
+              "x": -12,
+              "y": -12,
+              "label": "A"
+            },
+            {
+              "x": -2,
+              "y": -10,
+              "label": "B"
+            },
+            {
+              "x": -7,
+              "y": -11,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-6,-12)",
+        "(-14,-22)",
+        "(10,2)",
+        "(7,11)",
+        "(-7,-11)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-12+-2}{2}, \\frac{-12+-10}{2}\\right) = (-7, -11)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $18$ and $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "19",
+        "10",
+        "4.5",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $18 = 2^{1} \\cdot 3^{2}$ and $9 = 3^{2}$. Their greatest common divisor is $9$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Jonas says: “Both Amara and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Amara",
+        "Both are truth-tellers",
+        "Both are liars",
+        "Jonas",
+        "Neither is a truth-teller"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "If Jonas were truthful, then Jonas would be a liar, a contradiction. So Jonas is a liar. The statement “both Amara and I are liars” is therefore false. Since Jonas is a liar, Amara must not be a liar, so Amara is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $7$ terms of the arithmetic sequence with first term $3$ and common difference $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "169",
+        "84",
+        "48",
+        "175"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $7th$ term is $3 + 6\\cdot 7 = 45$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{7}{2}(3+45) = 168$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $11$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "130",
+        "119",
+        "120",
+        "480",
+        "122"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $10$ people: $\\binom{10}{3} = 120$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $8$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "35",
+        "36",
+        "37",
+        "33"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $7$ people: $\\binom{7}{4} = 35$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $2$ cm and height $2$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8π",
+        "7π",
+        "10π",
+        "8",
+        "4π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 2^2\\cdot 2 = 8\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "54",
+        "57",
+        "66",
+        "58"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $8$ people: $\\binom{8}{3} = 56$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-4 < 4n + 4 < 14$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "5",
+        "8",
+        "18",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Solve the inequality: $-4 - 4 < 4n < 14 - 4$. Dividing by $4$ gives an interval of length $\\frac{18}{4}$; counting the integers in it gives $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Priya",
+        "Tessa"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Priya and I are liars” is therefore false. Since Tessa is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $20$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "1",
+        "13",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 20$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $3 < 2n - 3 < 14$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "6",
+        "11",
+        "2.5",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Solve the inequality: $3 + 3 < 2n < 14 + 3$. Dividing by $2$ gives an interval of length $\\frac{11}{2}$; counting the integers in it gives $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "26",
+        "14",
+        "84",
+        "56"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $8$ people: $\\binom{8}{2} = 28$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $6!$ is divided by $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "1",
+        "3",
+        "6",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Compute the product modulo $7$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6 \\bmod 7 = 6$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (1)| < 5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "11",
+        "7",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The inequality means $-4 < x < 6$. The integers strictly between these bounds are $-3, \\ldots, 5$, a total of $9$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $8$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "256",
+        "12",
+        "126",
+        "128"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $8\\cdot 16 = 128$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Hugo says: “Both Nina and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Hugo",
+        "Nina",
+        "Both are truth-tellers",
+        "Neither is a truth-teller",
+        "Both are liars"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If Hugo were truthful, then Hugo would be a liar, a contradiction. So Hugo is a liar. The statement “both Nina and I are liars” is therefore false. Since Hugo is a liar, Nina must not be a liar, so Nina is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-09-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $8$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8π",
+        "33π",
+        "34π",
+        "64π",
+        "32π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 64\\pi$. A semicircle is half of that: $\\frac{64\\pi}{2} = 32\\pi$ cm²."
+    }
+  ]
+}

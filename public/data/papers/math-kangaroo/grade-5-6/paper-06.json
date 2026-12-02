@@ -1,0 +1,737 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-06",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-06",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $17$ and $10$?",
+      "answerType": "mcq5",
+      "choices": [
+        "180",
+        "171",
+        "169",
+        "170",
+        "85"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $10$. That value is $170$. Equivalently, $\\operatorname{lcm}(17,10) = \\frac{17\\cdot 10}{\\gcd(17,10)} = 170$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $7$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "10.5",
+        "22",
+        "21",
+        "19"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{7}{2} = 21$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $8$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "112",
+        "64",
+        "57",
+        "56",
+        "54"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $8\\times 7 = 56$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Omar has $24$ pencils. Omar gives $\\frac{1}{8}$ of them to a friend. How many pencils does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "1.5",
+        "5",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $24\\div 8 = 3$. Take $1$ of those groups: $1\\times 3 = 3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1010_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "10",
+        "20",
+        "11",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $3$. If the output is $39$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "42",
+        "11",
+        "13",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reverse the operations. Subtract first: $39 - 3 = 36$. Then divide by $3$: $36\\div 3 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "5041",
+        "5040",
+        "5038",
+        "5050",
+        "49"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $34$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "even",
+        "Neither",
+        "Both",
+        "odd"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $39$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "16",
+        "13",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The middle integer is the average: $39\\div 3 = 13$. The three integers are $12, 13, 14$, so the largest is $14$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{4}{4}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "0",
+        "-1",
+        "11",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the numerator by the denominator: $4\\div 4 = 1$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/4",
+        "1/4",
+        "0/4",
+        "1/2",
+        "2/4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $3$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{3}{12} = 1/4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $38^\\circ$ and $56^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              187.17258988566735,
+              42.20331464149302
+            ]
+          ],
+          "angleLabels": [
+            "38°",
+            "56°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "85",
+        "43",
+        "86",
+        "94"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 38 - 56 = 86^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "4/3",
+        "1/2",
+        "2/4",
+        "2/3",
+        "2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $6$ favorable outcomes out of $9$ equally likely marbles, so the probability is $\\frac{6}{9} = 2/3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{4}{6} + \\frac{3}{5}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "19/15",
+        "19/14",
+        "4/3",
+        "38/15",
+        "7/11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use the common denominator $6\\cdot 5 = 30$: $\\frac{20}{30} + \\frac{18}{30} = \\frac{38}{30} = 19/15$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "6",
+        "4",
+        "1.5",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=4$: $(1,3), (2,2), (3,1)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $16$ cm and height $4$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "42",
+        "30",
+        "34",
+        "64"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 16\\cdot 4 = 32$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $13$ cm and height $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "45.5",
+        "89",
+        "91",
+        "20",
+        "101"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $13\\times 7 = 91$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $10$ cm long and $7$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "34",
+        "68",
+        "33",
+        "35"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(10+7) = 34$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{3}{5} + \\frac{1}{8}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "19/40",
+        "28/40",
+        "58/40",
+        "29/40",
+        "29/39"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use the common denominator $5\\cdot 8 = 40$: $\\frac{24}{40} + \\frac{5}{40} = \\frac{29}{40} = 29/40$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $3$. The result is $27$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "2",
+        "1.5",
+        "5",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $27\\div 3 = 9$. Then subtract $6$: $9 - 6 = 3$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $10$ and $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "260",
+        "132",
+        "130",
+        "140",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List multiples of the larger number, $13$, and stop at the first one divisible by $10$. That value is $130$. Equivalently, $\\operatorname{lcm}(10,13) = \\frac{10\\cdot 13}{\\gcd(10,13)} = 130$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{15} + 7^{15}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "12",
+        "2",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{15}$ ends in $3$ and $7^{15}$ ends in $3$. Their sum ends in $(3 + 3) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Noah says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Noah",
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Kenji"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Noah were truthful, then Noah would be a liar, a contradiction. So Noah is a liar. The statement “both Kenji and I are liars” is therefore false. Since Noah is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $20$ to $182$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "19",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The smallest square at least $20$ is $5^2 = 25$, and the largest at most $182$ is $13^2 = 169$. The square roots run from $5$ to $13$, giving $9$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $12$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "144",
+        "132",
+        "64",
+        "66",
+        "76"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $12$ people shakes $11$ hands, but every handshake is counted twice. The total is $\\frac{12\\cdot 11}{2} = 66$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "21",
+        "18",
+        "20",
+        "19"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $4^2 = 16$. Remaining area: $36 - 16 = 20$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $44$. How old is the sister?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "21",
+        "22",
+        "11",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 44$. Thus $s = 11$ and the brother is $33$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 0
+        },
+        "caption": "The clock reads 3:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "270",
+        "100",
+        "91",
+        "92",
+        "90"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 0\\cdot 0.5 = 90^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $5$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "149",
+        "100",
+        "75",
+        "150",
+        "148"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The net has $6$ squares, each of area $5^2 = 25$. The cube’s surface area is $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-06-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $2$. The result is $34$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "9",
+        "21",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $34\\div 2 = 17$. Then subtract $6$: $17 - 6 = 11$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    }
+  ]
+}

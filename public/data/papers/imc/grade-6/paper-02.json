@@ -1,0 +1,349 @@
+{
+  "id": "imc-grade-6-paper-02",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $1.5 + 3.1$.",
+      "answerType": "decimal",
+      "correctAnswer": "4.6",
+      "solutionLatex": "Line up the decimal points and add: $1.5 + 3.1 = 4.6$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Sofia has $40$ erasers. Sofia gives $\\frac{4}{5}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $40\\div 5 = 8$. Take $4$ of those groups: $4\\times 8 = 32$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $1:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 1,
+          "minute": 0
+        },
+        "caption": "The clock reads 1:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $1\\cdot 30 + 0\\cdot 0.5 = 30^\\circ$. The smaller difference is $30^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $54$ and its reversal is $45$. Their difference is $54 - 45 = 9$, which also equals $9(5 - 4) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $14$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $95$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "If all $14$ coins were $5$-cent coins, the value would be $70$ cents. The extra $25$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $5$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $6, 15, 24, \\ldots$ with common difference $9$. What is the $12th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "105",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $6 + 11\\cdot 9 = 105$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $75$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "solutionLatex": "The middle integer is the average: $75\\div 3 = 25$. The three integers are $24, 25, 26$, so the largest is $26$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $8$ cm and $12$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "The third side $c$ must satisfy $|8-12| < c < 8+12$, so $4 < c < 20$. The integer values are $5$ through $19$, giving $15$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $4$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $30$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "If all $4$ coins were $5$-cent coins, the value would be $20$ cents. The extra $10$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $2$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Choose which $2$ of the $5$ positions show heads: $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $2^3 = 8$ cm³."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $32$ km/h for $3$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "solutionLatex": "Distance is rate times time: $32\\times 3 = 96$ km."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Nina finished before Zara; Tessa finished before Nina; Ivan finished before Tessa. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Ivan",
+      "solutionLatex": "Chain the clues: Ivan finished before Tessa, who finished before Nina, who finished before Zara. The order is Ivan, Tessa, Nina, Zara. Ivan finished first."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $431\\square$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $1$, giving $4311$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $6$ heads and $18$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If all $6$ animals were chickens, there would be $2\\cdot 6 = 12$ legs. The extra $6$ legs come in pairs from rabbits, so there are $3$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 5,
+          "rightOnly": 5,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $5 + 5 = 10$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $3^2 = 9$. Remaining area: $49 - 9 = 40$ cm²."
+    },
+    {
+      "id": "imc-grade-6-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $56$ and $56$?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Factor both numbers and take the shared factors: $56 = 2^{3} \\cdot 7^{1}$ and $56 = 2^{3} \\cdot 7^{1}$. Their greatest common divisor is $56$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    }
+  ]
+}

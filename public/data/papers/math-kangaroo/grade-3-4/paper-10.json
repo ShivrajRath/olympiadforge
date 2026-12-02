@@ -1,0 +1,616 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-10",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-10",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $2$, then multiply by $4$. The result is $48$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "5",
+        "9",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $48\\div 4 = 12$. Then subtract $2$: $12 - 2 = 10$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $32\\square5$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "12",
+        "2",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $3225$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $428$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "8",
+        "23",
+        "16",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the digits: $4 + 2 + 8 = 14$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "36",
+        "28",
+        "13",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Count the shaded unit squares. There are $26$ of them, so the area is $26$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 12$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "8",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide both sides by $2$: $x = 12\\div 2 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $63$ is divided by $6$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "1.5",
+        "13",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$6\\times 10 = 60$, and $63 - 60 = 3$. So the quotient is $10$ with remainder $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each of the $5$ colors there are $2$ shapes: $5\\times 2 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $9$ cm long and $7$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "63",
+        "34",
+        "30",
+        "32"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(9+7) = 32$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $1$. If the output is $9$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "5",
+        "10",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reverse the operations. Subtract first: $9 - 1 = 8$. Then divide by $2$: $8\\div 2 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $9,\\ 12,\\ 15,\\ 18,\\ 21, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "12",
+        "34",
+        "24",
+        "23"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $21 + 3 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $18$ cm long and $15$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "68",
+        "132",
+        "270",
+        "64",
+        "66"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(18+15) = 66$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Ivan finished before Omar; Zara finished before Ivan; Leo finished before Zara. Who finished first?",
+      "answerType": "mcq5",
+      "choices": [
+        "Omar",
+        "Leo",
+        "Zara",
+        "None of these",
+        "Ivan"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Chain the clues: Leo finished before Zara, who finished before Ivan, who finished before Omar. The order is Leo, Zara, Ivan, Omar. Leo finished first."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $72$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "27",
+        "24",
+        "25",
+        "23"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The middle integer is the average: $72\\div 3 = 24$. The three integers are $23, 24, 25$, so the largest is $25$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "36",
+        "28",
+        "64",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $7$. If the output is $27$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "12",
+        "10",
+        "5",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reverse the operations. Subtract first: $27 - 7 = 20$. Then divide by $2$: $20\\div 2 = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $8$ cm and width $2$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "17",
+        "16",
+        "10",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a rectangle is length times width: $8\\times 2 = 16$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $763\\square$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "1",
+        "5",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $7632$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "7",
+        "8",
+        "6",
+        "64"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Elif has $2$ shirts and $3$ pairs of trousers. How many different shirt-and-trouser outfits can Elif make?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "16",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $2$ shirts there are $3$ choices of trousers: $2\\times 3 = 6$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $14$ cm and width $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "84",
+        "167",
+        "182",
+        "26"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $14\\times 12 = 168$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $33$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Saturday",
+        "Wednesday",
+        "Tuesday",
+        "Sunday",
+        "None of these"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce the offset modulo $7$: $33\\equiv 5 \\pmod 7$. Moving $5$ days forward from Tuesday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "18",
+        "8",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 2 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $11:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 11,
+          "minute": 0
+        },
+        "caption": "The clock reads 11:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "150",
+        "60",
+        "32",
+        "15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $11\\cdot 30 + 0\\cdot 0.5 = 330^\\circ$. The smaller difference is $30^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-10-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $8,\\ 11,\\ 14,\\ 17,\\ 20, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "40",
+        "11.5",
+        "21",
+        "23"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $20 + 3 = 23$."
+    }
+  ]
+}

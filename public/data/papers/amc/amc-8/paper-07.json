@@ -1,0 +1,589 @@
+{
+  "id": "amc-amc-8-paper-07",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-07-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "2",
+        "8",
+        "4",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $5$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "300",
+        "125",
+        "150",
+        "25",
+        "75"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The net has $6$ squares, each of area $5^2 = 25$. The cube’s surface area is $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $6$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "41",
+        "42",
+        "52",
+        "48",
+        "13"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a rectangle is length times width: $6\\times 7 = 42$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "white",
+        "Neither colour",
+        "None of these",
+        "black",
+        "It depends on the route"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $32$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither",
+        "None of these",
+        "Both",
+        "even",
+        "odd"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $68^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -12.907316221528845
+            ]
+          ],
+          "angleLabels": [
+            "68°",
+            "56°",
+            "56°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "66",
+        "54",
+        "28",
+        "57",
+        "56"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-68}{2} = 56^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "66",
+        "12",
+        "74",
+        "32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each of the $3$ positions has $4$ independent choices, so the number of codes is $4^{3} = 64$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "5",
+        "15",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $8$ to $120$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "18",
+        "8",
+        "9",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The smallest square at least $8$ is $3^2 = 9$, and the largest at most $120$ is $10^2 = 100$. The square roots run from $3$ to $10$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $11$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "22π",
+        "11π",
+        "24π",
+        "22",
+        "121π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 11 = 22π$ cm."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{12} + 9^{11}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "23",
+        "-2",
+        "10",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{12}$ ends in $1$ and $9^{11}$ ends in $9$. Their sum ends in $(1 + 9) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $6$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "119",
+        "120",
+        "60",
+        "1080"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((6)-2)180 = 720^\\circ$. Each angle of the regular polygon is $720\\div 6 = 120^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $6$ hours; a second painter can finish the same wall in $12$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Their combined rate is $\\frac{1}{6} + \\frac{1}{12} = \\frac{18}{72}$ of the wall per hour. The time is the reciprocal, $\\frac{72}{18} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $40$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "24",
+        "12",
+        "10",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{40}{5}\\right\\rfloor + \\left\\lfloor\\frac{40}{7}\\right\\rfloor - \\left\\lfloor\\frac{40}{35}\\right\\rfloor = 8 + 5 - 1 = 12$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "12",
+        "25",
+        "16",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{5}\\cdot 3^{5}}{3^{4}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "7",
+        "14",
+        "16",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $5 + 5 - 4 = 6$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $9$ and $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "126",
+        "63",
+        "62",
+        "1",
+        "64"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List multiples of the larger number, $9$, and stop at the first one divisible by $7$. That value is $63$. Equivalently, $\\operatorname{lcm}(9,7) = \\frac{9\\cdot 7}{\\gcd(9,7)} = 63$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-2, 0)$ and $(2, 6)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            7
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 2,
+              "y": 6,
+              "label": "B"
+            },
+            {
+              "x": 0,
+              "y": 3,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(0,-3)",
+        "(4,6)",
+        "(1,2)",
+        "(0,3)",
+        "(0,6)"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-2+2}{2}, \\frac{0+6}{2}\\right) = (0, 3)$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $1$ and common ratio $2$. What is its $4th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "10",
+        "16",
+        "18",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 1\\cdot 2^{3} = 8$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "-1",
+        "2",
+        "1",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $5x + 1 = 61$.",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "60",
+        "12.2",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $1$ from both sides: $5x = 60$. Divide by $5$: $x = 12$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "102π",
+        "100π",
+        "100",
+        "200π",
+        "20π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 10^2 = 100π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $6$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "15",
+        "30",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{6}{5} = 6$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $144$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "58",
+        "48",
+        "47",
+        "24",
+        "46"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "After the first removal, $144 - \\frac{144}{3} = 96$ remain. After the second, $96 - \\frac{96}{2} = 48$ remain. Equivalently, $144\\cdot\\frac{2}{3}\\cdot\\frac{1}{2} = 48$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "amc-amc-8-paper-07-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $16$ and $16$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "18",
+        "1",
+        "26",
+        "16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $16 = 2^{4}$ and $16 = 2^{4}$. Their greatest common divisor is $16$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    }
+  ]
+}

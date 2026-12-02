@@ -1,0 +1,625 @@
+{
+  "id": "amc-amc-8-paper-05",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-05",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-05-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $5.3 + 2.3$.",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "7.6",
+        "7.7",
+        "5.6",
+        "17.6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Line up the decimal points and add: $5.3 + 2.3 = 7.6$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $6$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "144",
+        "108",
+        "36",
+        "226",
+        "216"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A cube has $6$ square faces, each of area $6^2 = 36$. Total surface area: $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "54",
+        "55",
+        "56",
+        "64",
+        "72"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $71$ and its reversal is $17$. Their difference is $71 - 17 = 54$, which also equals $9(7 - 1) = 9\\cdot 6$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $20\\cdot 43$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "13",
+        "2",
+        "12",
+        "9"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce each factor first: $20\\equiv 9 \\pmod{11}$ and $43\\equiv 10 \\pmod{11}$. Then $20\\cdot 43 \\equiv 9\\cdot 10 = 90 \\equiv 2 \\pmod{11}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $46^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -117.7022838988504
+            ]
+          ],
+          "angleLabels": [
+            "46°",
+            "67°",
+            "67°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "77",
+        "65",
+        "67",
+        "69",
+        "46"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-46}{2} = 67^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $36$ and $54$?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "9",
+        "20",
+        "28",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $36 = 2^{2} \\cdot 3^{2}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $18$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $30$. How old is the brother?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "20",
+        "19",
+        "12",
+        "22"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 30$. Thus $s = 10$ and the brother is $20$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $41$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Saturday",
+        "Monday",
+        "Friday",
+        "Wednesday",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce the offset modulo $7$: $41\\equiv 6 \\pmod 7$. Moving $6$ days forward from Tuesday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $94$ is divided by $8$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "8",
+        "12",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$8\\times 11 = 88$, and $94 - 88 = 6$. So the quotient is $11$ with remainder $6$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $11$ terms of the arithmetic sequence with first term $5$ and common difference $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "328",
+        "329",
+        "340",
+        "335",
+        "330"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $11th$ term is $5 + 10\\cdot 5 = 55$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{11}{2}(5+55) = 330$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Ava finished before Omar; Hugo finished before Ava; Zara finished before Hugo. Who finished first?",
+      "answerType": "mcq5",
+      "choices": [
+        "Hugo",
+        "None of these",
+        "Zara",
+        "Ava",
+        "Omar"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Chain the clues: Zara finished before Hugo, who finished before Ava, who finished before Omar. The order is Zara, Hugo, Ava, Omar. Zara finished first."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $2$ cm, and height $5$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "61",
+        "62",
+        "70",
+        "58",
+        "60"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 2\\cdot 5 = 60$ cm³."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $3$ cm and $6$ cm, and height $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "72",
+        "27",
+        "52",
+        "54"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{3+6}{2}\\cdot 12 = 54$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "83",
+        "27",
+        "84",
+        "86"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{3} = 84$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "80",
+        "71",
+        "56",
+        "35"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $4$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{4} = 70$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(1, 5)$ and $(5, 7)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3/4",
+        "2/2",
+        "1/1",
+        "-1/2",
+        "1/2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Slope is rise over run: $\\frac{7 - (5)}{5 - (1)} = \\frac{2}{4} = 1/2$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $8$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "336",
+        "338",
+        "346",
+        "334",
+        "337"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose the offices in order: $8$ choices for president, $7$ for vice-president, and $6$ for treasurer. The total is $8\\cdot 7\\cdot 6 = 336$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $16$ to $61$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "11",
+        "24",
+        "12",
+        "22"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61$, for a total of $12$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "17.5",
+        "35",
+        "34",
+        "33"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $8$ cm and height $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "38",
+        "14",
+        "28",
+        "29"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 8\\cdot 7 = 28$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "29",
+        "27",
+        "26",
+        "25"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $3^2 = 9$. Remaining area: $36 - 9 = 27$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $21$. Three of the numbers are $25$, $14$, and $21$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "22",
+        "34",
+        "45",
+        "60"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The four numbers must have total $4\\cdot 21 = 84$. The three known numbers sum to $60$, so the fourth is $84 - 60 = 24$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Tessa, Omar, and Mia — sit in a row of three seats. Tessa sits at an end. Omar does not sit next to Tessa. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Omar",
+        "Mia",
+        "Cannot be determined",
+        "Tessa",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Tessa occupies one end. Omar cannot be next to Tessa, so Omar must occupy the other end. The middle seat therefore belongs to Mia."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "2/4",
+        "2/2",
+        "2/3",
+        "4/3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $8$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{8}{12} = 2/3$."
+    },
+    {
+      "id": "amc-amc-8-paper-05-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, 3)$ and $(9, 11)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            12
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 9,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                3
+              ],
+              "to": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "14",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    }
+  ]
+}

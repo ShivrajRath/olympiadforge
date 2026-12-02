@@ -1,0 +1,341 @@
+{
+  "id": "noetic-grade-6-paper-06",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Nina, Omar, and Leo each have a different pet: a dog, a cat, or a rabbit. Nina has the dog. Omar does not have the cat. Leo does not have the dog. What pet does Leo have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Nina has the dog. The cat and rabbit remain for Omar and Leo. Since Omar does not have the cat, Omar has the rabbit and Leo has the cat."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $17$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $120$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $17$ coins were $5$-cent coins, the value would be $85$ cents. The extra $35$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $7$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $12$ is divided between two people in the ratio $2:1$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "sum",
+      "solutionLatex": "The ratio has $2+1=3$ equal parts, so each part is $12\\div 3 = 4$. The smaller share is $1\\times 4 = 4$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $4$, then adds $5$. If the output is $53$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reverse the operations. Subtract first: $53 - 5 = 48$. Then divide by $4$: $48\\div 4 = 12$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $18$ and $12$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $18 = 2^{1} \\cdot 3^{2}$ and $12 = 2^{2} \\cdot 3^{1}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $3^2 = 9$. Remaining area: $64 - 9 = 55$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $6$ cm and height $5$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $6\\times 5 = 30$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The number is $74$ and its reversal is $47$. Their difference is $74 - 47 = 27$, which also equals $9(7 - 4) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $3$ of the $6$ positions show heads: $\\binom{6}{3} = 20$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $40\\%$ of $800$?",
+      "answerType": "integer",
+      "correctAnswer": "320",
+      "solutionLatex": "Translate to a product: $40\\%$ of $800$ is $\\frac{40}{100}\\cdot 800 = 320$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Elif, Omar, and Priya each have a different pet: a dog, a cat, or a rabbit. Elif has the dog. Omar does not have the cat. Priya does not have the dog. What pet does Priya have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Elif has the dog. The cat and rabbit remain for Omar and Priya. Since Omar does not have the cat, Omar has the rabbit and Priya has the cat."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $21$ cm² and width $3$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $21\\div 3 = 7$ cm."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $17$ and $8$?",
+      "answerType": "integer",
+      "correctAnswer": "136",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $8$. That value is $136$. Equivalently, $\\operatorname{lcm}(17,8) = \\frac{17\\cdot 8}{\\gcd(17,8)} = 136$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{42}{25}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "1.68",
+      "acceptedAliases": [
+        "42/25"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $42\\div 25 = 1.68$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $8$ to $208$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $8$ is $3^2 = 9$, and the largest at most $208$ is $14^2 = 196$. The square roots run from $3$ to $14$, giving $12$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $32$ years old and his son is $8$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $32+x = 2(8+x)$. Solving gives $x = 32 - 2\\cdot 8 = 16$. Check: $48$ and $24$, and $24\\cdot 2 = 48$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "9/16",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $9$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{9}{16} = 9/16$."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "625",
+      "unitLabel": "units",
+      "solutionLatex": "Each of the $4$ positions has $5$ independent choices, so the number of codes is $5^{4} = 625$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "noetic-grade-6-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $7$ cm and $12$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|7-12| < c < 7+12$, so $5 < c < 19$. The integer values are $6$ through $18$, giving $13$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    }
+  ]
+}

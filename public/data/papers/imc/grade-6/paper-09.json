@@ -1,0 +1,333 @@
+{
+  "id": "imc-grade-6-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $54^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 54 = 126^\\circ$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $6$ and $15$?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $6$. That value is $30$. Equivalently, $\\operatorname{lcm}(6,15) = \\frac{6\\cdot 15}{\\gcd(6,15)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $782\\square$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $7820$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Elif, Lina, and Nina each have a different pet: a dog, a cat, or a rabbit. Elif has the dog. Lina does not have the cat. Nina does not have the dog. What pet does Nina have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Elif has the dog. The cat and rabbit remain for Lina and Nina. Since Lina does not have the cat, Lina has the rabbit and Nina has the cat."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Lina finished before Felix; Mia finished before Lina; Zara finished before Mia. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Zara",
+      "solutionLatex": "Chain the clues: Zara finished before Mia, who finished before Lina, who finished before Felix. The order is Zara, Mia, Lina, Felix. Zara finished first."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $2^2 = 4$. Remaining area: $64 - 4 = 60$ cm²."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 30
+        },
+        "caption": "The clock reads 6:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 30\\cdot 0.5 = 195^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $21$. Three of the numbers are $17$, $25$, and $28$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "The four numbers must have total $4\\cdot 21 = 84$. The three known numbers sum to $70$, so the fourth is $84 - 70 = 14$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $9, 16, 23, \\ldots$ with common difference $7$. What is the $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $9 + 5\\cdot 7 = 44$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}4 & 9 & 2 \\\\ 3 & 5 & 7 \\\\ ? & 1 & 6\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $8$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $17$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $120$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "If all $17$ coins were $5$-cent coins, the value would be $85$ cents. The extra $35$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $7$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $5$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $5^2 = 25$. The cube’s surface area is $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $3$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "The number is $31$ and its reversal is $13$. Their difference is $31 - 13 = 18$, which also equals $9(3 - 1) = 9\\cdot 2$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{5} + 2^{14}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{5}$ ends in $2$ and $2^{14}$ ends in $4$. Their sum ends in $(2 + 4) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $40$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 40$. Thus $s = 8$ and the brother is $32$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-6-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $4$, then adds $5$. If the output is $49$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Reverse the operations. Subtract first: $49 - 5 = 44$. Then divide by $4$: $44\\div 4 = 11$."
+    }
+  ]
+}

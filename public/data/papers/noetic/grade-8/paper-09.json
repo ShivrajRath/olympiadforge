@@ -1,0 +1,332 @@
+{
+  "id": "noetic-grade-8-paper-09",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $52$ tickets. Adult tickets cost $\\$13$ each and child tickets cost $\\$8$ each. The total revenue is $\\$561$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "unitLabel": "dollars",
+      "solutionLatex": "Let $c$ be the number of child tickets and $52-c$ the number of adult tickets. Then $8c + 13(52-c) = 561$. Solving gives $c = 23$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $45$ is divided between two people in the ratio $4:5$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "sum",
+      "solutionLatex": "The ratio has $4+5=9$ equal parts, so each part is $45\\div 9 = 5$. The smaller share is $4\\times 5 = 20$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $11$ heads and $36$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "If all $11$ animals were chickens, there would be $2\\cdot 11 = 22$ legs. The extra $14$ legs come in pairs from rabbits, so there are $7$ rabbits and $4$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $4$ cm. What is its surface area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "cm²",
+      "solutionLatex": "A cube has $6$ square faces, each of area $4^2 = 16$. Total surface area: $6\\cdot 16 = 96$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $47^\\circ$ and $25^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              102.7338381687102,
+              87.00250778787623
+            ]
+          ],
+          "angleLabels": [
+            "47°",
+            "25°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "108",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 47 - 25 = 108^\\circ$."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "unitLabel": "ways",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $5$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "41",
+      "unitLabel": "sum",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=5$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=4$, $b=1$, and the number is $41$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 10,
+          "rightOnly": 8,
+          "both": 6
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "students",
+      "solutionLatex": "Add the three regions: $10 + 8 + 6 = 24$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $11$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "990",
+      "unitLabel": "ways",
+      "solutionLatex": "Choose the offices in order: $11$ choices for president, $10$ for vice-president, and $9$ for treasurer. The total is $11\\cdot 10\\cdot 9 = 990$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $58$ km/h for $5$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "290",
+      "unitLabel": "km",
+      "solutionLatex": "Distance is rate times time: $58\\times 5 = 290$ km."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mia says: “Both Leo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Leo",
+      "solutionLatex": "If Mia were truthful, then Mia would be a liar, a contradiction. So Mia is a liar. The statement “both Leo and I are liars” is therefore false. Since Mia is a liar, Leo must not be a liar, so Leo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $110011_2$?",
+      "answerType": "integer",
+      "correctAnswer": "51",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 0\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 51$."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $10$ cm and height $5$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 10\\cdot 5 = 25$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $10\\%$ of a number is $60$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{10}{100}N = 60$, so $N = 60\\cdot\\frac{100}{10} = 600$."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $5$ cm and $11$ cm, and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{5+11}{2}\\cdot 6 = 48$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $28$ to $72$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "primes",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71$, for a total of $11$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $7$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $87$ and its reversal is $78$. Their difference is $87 - 78 = 9$, which also equals $9(8 - 7) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111_2$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 7$."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $12$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "66",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $12$ people shakes $11$ hands, but every handshake is counted twice. The total is $\\frac{12\\cdot 11}{2} = 66$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-8-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & ? & 4 \\\\ 1 & 5 & 9 \\\\ 6 & 7 & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $3$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    }
+  ]
+}

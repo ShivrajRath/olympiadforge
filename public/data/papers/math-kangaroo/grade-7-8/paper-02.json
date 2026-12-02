@@ -1,0 +1,644 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-02",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $2$ up moves, for $5$ moves total. Choose the positions of the right moves: $\\binom{5}{3} = 10$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$600$ is invested at a simple annual interest rate of $4\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "696",
+        "96",
+        "97",
+        "192"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Simple interest is $I=Prt$: $600\\cdot 4\\%\\cdot 4 = 600\\cdot 0.04\\cdot 4 = 96$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 1x^2 - 5x + 2$, what is $f(-2)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "1",
+        "32",
+        "18",
+        "16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Substitute $x=-2$: $1(-2)^2 - 5(-2) + 2 = 4 + 10 + 2 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $57^\\circ$ and $66^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              172.38320566180795,
+              -54.250909834224245
+            ]
+          ],
+          "angleLabels": [
+            "57°",
+            "66°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "57",
+        "58",
+        "114",
+        "67",
+        "55"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 57 - 66 = 57^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $2$. The result is $18$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "6",
+        "16",
+        "12",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $18\\div 2 = 9$. Then subtract $3$: $9 - 3 = 6$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $216$ km at an average speed of $36$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "3",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use $t=d/r$: $216\\div 36 = 6$ hours."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "31/32",
+        "5/32",
+        "1/2",
+        "31/31",
+        "62/32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $45$ and $54$?",
+      "answerType": "mcq5",
+      "choices": [
+        "270",
+        "11",
+        "9",
+        "19",
+        "18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor both numbers and take the shared factors: $45 = 3^{2} \\cdot 5^{1}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $9$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "56",
+        "38",
+        "15",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{6+2}{2} = 28$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{7}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "9",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $7 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $8$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $15$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "136",
+        "150",
+        "135",
+        "145",
+        "48"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a rectangle is length times width: $15\\times 9 = 135$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $33$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "20",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The middle integer is the average: $33\\div 3 = 11$. The three integers are $10, 11, 12$, so the smallest is $10$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "50",
+        "24",
+        "49",
+        "58",
+        "48"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 8 = 48$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $3$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "20",
+        "28",
+        "16",
+        "36"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $53$ and its reversal is $35$. Their difference is $53 - 35 = 18$, which also equals $9(5 - 3) = 9\\cdot 2$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mateo says: “Both Felix and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Neither is a truth-teller",
+        "Mateo",
+        "Felix",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If Mateo were truthful, then Mateo would be a liar, a contradiction. So Mateo is a liar. The statement “both Felix and I are liars” is therefore false. Since Mateo is a liar, Felix must not be a liar, so Felix is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $34$ years old and his son is $8$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "18",
+        "36",
+        "20",
+        "19"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let $x$ be the number of years. Then $34+x = 2(8+x)$. Solving gives $x = 34 - 2\\cdot 8 = 18$. Check: $52$ and $26$, and $26\\cdot 2 = 52$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-3, 5)$ and $(-2, 4)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-0.5",
+        "0",
+        "9",
+        "-2",
+        "-1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Slope is rise over run: $\\frac{4 - (5)}{-2 - (-3)} = \\frac{-1}{1} = -1$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $6$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "11",
+        "8",
+        "10",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $76$ and its reversal is $67$. Their difference is $76 - 67 = 9$, which also equals $9(7 - 6) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "23",
+        "26",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $23$ to $182$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "19",
+        "8",
+        "18",
+        "4.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The smallest square at least $23$ is $5^2 = 25$, and the largest at most $182$ is $13^2 = 169$. The square roots run from $5$ to $13$, giving $9$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $11$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "121π",
+        "21π",
+        "22",
+        "24π",
+        "22π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 11 = 22π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $2$ cm, width $4$ cm, and height $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "10",
+        "33",
+        "16",
+        "32"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $2\\cdot 4\\cdot 4 = 32$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "65",
+        "53",
+        "27.5",
+        "56"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 4 = 40$.",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "7",
+        "10",
+        "9",
+        "4.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Subtract $4$ from both sides: $4x = 36$. Divide by $4$: $x = 9$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $15$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "12",
+        "34",
+        "48",
+        "23"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $15$-gon, each is $360\\div 15 = 24^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "25",
+        "55",
+        "23",
+        "35"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{5}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{35}\\right\\rfloor = 16 + 11 - 2 = 25$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $8$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "385",
+        "768",
+        "384",
+        "192",
+        "256"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A cube has $6$ square faces, each of area $8^2 = 64$. Total surface area: $6\\cdot 64 = 384$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $3$. The result is $27$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "15",
+        "2.5",
+        "6",
+        "23"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $27\\div 3 = 9$. Then subtract $4$: $9 - 4 = 5$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the sum of the interior angles of a polygon with $8$ sides, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "1078",
+        "1090",
+        "1082",
+        "1080",
+        "1081"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((8)-2)180 = 1080^\\circ$. ",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-02-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $32$. How old is the brother?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "16",
+        "23",
+        "24",
+        "32"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 32$. Thus $s = 8$ and the brother is $24$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    }
+  ]
+}

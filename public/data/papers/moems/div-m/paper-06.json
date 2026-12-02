@@ -1,0 +1,89 @@
+{
+  "id": "moems-div-m-paper-06",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-06-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{3}\\cdot 3^{4}}{3^{1}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $3 + 4 - 1 = 6$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "moems-div-m-paper-06-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $14$ cm long and $9$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "46",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(14+9) = 46$ cm."
+    },
+    {
+      "id": "moems-div-m-paper-06-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $38$ is divided by $4$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "$4\\times 9 = 36$, and $38 - 36 = 2$. So the quotient is $9$ with remainder $2$."
+    },
+    {
+      "id": "moems-div-m-paper-06-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "solutionLatex": "There are $3$ favorable outcomes out of $6$ equally likely marbles, so the probability is $\\frac{3}{6} = 1/2$."
+    },
+    {
+      "id": "moems-div-m-paper-06-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{DONALD} \\\\ + \\text{GERALD} \\\\ \\hline \\text{ROBERT}\\end{array}$$ What is the value of $\\text{GERALD}$?",
+      "answerType": "integer",
+      "correctAnswer": "197485",
+      "solutionLatex": "The consistent assignment is $\\text{A}=4,\\ \\text{B}=3,\\ \\text{D}=5,\\ \\text{E}=9,\\ \\text{G}=1,\\ \\text{L}=8,\\ \\text{N}=6,\\ \\text{O}=2,\\ \\text{R}=7,\\ \\text{T}=0$. The addition is $526485 + 197485=723970$, so the value of GERALD is $197485$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

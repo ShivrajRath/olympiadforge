@@ -1,0 +1,512 @@
+{
+  "gradeBand": "g5-6",
+  "topic": "combinatorics",
+  "problems": [
+    {
+      "id": "practice-g5-6-combinatorics-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "256",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "5040",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 9,
+          "both": 2
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $11 + 2 = 13$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $14$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "91",
+      "solutionLatex": "Each of the $14$ people shakes $13$ hands, but every handshake is counted twice. The total is $\\frac{14\\cdot 13}{2} = 91$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $4$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "9/14",
+      "solutionLatex": "There are $9$ favorable outcomes out of $14$ equally likely marbles, so the probability is $\\frac{9}{14} = 9/14$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $3$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "128",
+        "64",
+        "66",
+        "32",
+        "65"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 3,
+          "rightOnly": 4,
+          "both": 8
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "14",
+        "17",
+        "16",
+        "7.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the three regions: $3 + 4 + 8 = 15$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "84",
+        "128",
+        "125",
+        "126"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $6$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "36",
+        "30",
+        "15",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "17",
+        "64",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $10$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "22.5",
+        "100",
+        "46",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{10}{2} = 45$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $8$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "254",
+        "266",
+        "512",
+        "256",
+        "128"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $8$ independent choices, there are $2^{8} = 256$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "5",
+        "13",
+        "1.5",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=4$: $(1,3), (2,2), (3,1)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $11$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "65",
+        "53",
+        "121",
+        "55",
+        "110"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{11}{2} = 55$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $6$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "16",
+        "17",
+        "7.5",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $6$ people shakes $5$ hands, but every handshake is counted twice. The total is $\\frac{6\\cdot 5}{2} = 15$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "12",
+        "6",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. There are $6$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "5",
+        "3",
+        "4",
+        "15"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose which $2$ of the $5$ positions show heads: $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "28",
+        "14",
+        "36",
+        "26"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g5-6-combinatorics-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/5",
+        "4/5",
+        "4/4",
+        "4/6",
+        "1/2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $8$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{8}{10} = 4/5$."
+    }
+  ]
+}

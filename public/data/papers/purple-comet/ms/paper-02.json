@@ -1,0 +1,369 @@
+{
+  "id": "purple-comet-ms-paper-02",
+  "olympiadId": "purple-comet",
+  "gradeId": "ms",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Middle School",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 60,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "PURPLE-MS-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "This is a team paper. One answer sheet is submitted for the team.",
+    "Give exact answers: integers, reduced fractions, or simplified radical expressions.",
+    "Only the final answer is graded; no partial credit is awarded.",
+    "Calculators, computers, and internet access are not permitted."
+  ],
+  "questions": [
+    {
+      "id": "purple-comet-ms-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-8, 2)$ and $(-6, 12)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            13
+          ],
+          "points": [
+            {
+              "x": -8,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": -6,
+              "y": 12,
+              "label": "B"
+            },
+            {
+              "x": -7,
+              "y": 7,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-7,7)",
+      "acceptedAliases": [
+        "-7, 7",
+        "-7,7"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-8+-6}{2}, \\frac{2+12}{2}\\right) = (-7, 7)$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $11$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{11}{2} = 55$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/16",
+      "solutionLatex": "There are $7$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{7}{16} = 7/16$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{3}{5} + \\frac{2}{3}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "19/15",
+      "solutionLatex": "Use the common denominator $5\\cdot 3 = 15$: $\\frac{9}{15} + \\frac{10}{15} = \\frac{19}{15} = 19/15$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $20$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $20 = 2^{2} \\cdot 5^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "252",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{5} = 252$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 4,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $4$ units by $3$ units. Its perimeter is $2(4+3) = 14$ units."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(0, -1)$ and $(1, -2)$?",
+      "answerType": "integer",
+      "correctAnswer": "-1",
+      "solutionLatex": "Slope is rise over run: $\\frac{-2 - (-1)}{1 - (0)} = \\frac{-1}{1} = -1$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $4$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "white",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 + 0x - 4$, what is $f(-2)$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Substitute $x=-2$: $4(-2)^2 + 0(-2) - 4 = 16 + 0 - 4 = 12$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Priya says: “Both Leo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Leo",
+      "solutionLatex": "If Priya were truthful, then Priya would be a liar, a contradiction. So Priya is a liar. The statement “both Leo and I are liars” is therefore false. Since Priya is a liar, Leo must not be a liar, so Leo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $4$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $12$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "1320",
+      "solutionLatex": "Choose the offices in order: $12$ choices for president, $11$ for vice-president, and $10$ for treasurer. The total is $12\\cdot 11\\cdot 10 = 1320$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $8$ cm and height $3$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 8\\cdot 3 = 12$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $9$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $9$-gon, each is $360\\div 9 = 40^\\circ$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $10101_2$?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 21$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $8$. If the output is $35$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Reverse the operations. Subtract first: $35 - 8 = 27$. Then divide by $3$: $27\\div 3 = 9$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $3$ odd numbers is added to the even number $24$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $224939$ have?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Factor: $224939 = 11^{3}\\cdot 13^{2}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $11$ and $2+1=3$ choices for $13$, so the number of divisors is $4\\cdot 3 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "purple-comet-ms-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{16}$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $16 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    }
+  ]
+}

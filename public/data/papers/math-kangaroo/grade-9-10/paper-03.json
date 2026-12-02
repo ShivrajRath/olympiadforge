@@ -1,0 +1,688 @@
+{
+  "id": "math-kangaroo-grade-9-10-paper-03",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-9-10",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grades 9–10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G910-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$900$ is invested at a simple annual interest rate of $8\\%$ for $5$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "360",
+        "370",
+        "720",
+        "1260",
+        "359"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Simple interest is $I=Prt$: $900\\cdot 8\\%\\cdot 5 = 900\\cdot 0.08\\cdot 5 = 360$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(4, -8)$ and $(10, -4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            11
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": 10,
+              "y": -4,
+              "label": "B"
+            },
+            {
+              "x": 7,
+              "y": -6,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(14,-12)",
+        "(6,4)",
+        "(8,-7)",
+        "(7,-6)",
+        "(-7,6)"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{4+10}{2}, \\frac{-8+-4}{2}\\right) = (7, -6)$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(1, 3)$ and $(7, 11)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            12
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 7,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                3
+              ],
+              "to": [
+                7,
+                11
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "14",
+        "20",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $6$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "120",
+        "118",
+        "60",
+        "119"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $5$ people can be arranged in $(5)! = 120$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "144",
+        "73",
+        "70",
+        "72"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 12 = 72$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $29\\cdot 31$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "14",
+        "2",
+        "0"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $29\\equiv 4 \\pmod{5}$ and $31\\equiv 1 \\pmod{5}$. Then $29\\cdot 31 \\equiv 4\\cdot 1 = 4 \\equiv 4 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $5$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "16",
+        "42",
+        "41",
+        "31"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=5$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=3$, $b=2$, and the number is $32$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $18$. Three of the numbers are $27$, $17$, and $24$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "14",
+        "6",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The four numbers must have total $4\\cdot 18 = 72$. The three known numbers sum to $68$, so the fourth is $72 - 68 = 4$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $23\\cdot 35$ is divided by $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "1",
+        "7",
+        "-2",
+        "-1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reduce each factor first: $23\\equiv 2 \\pmod{7}$ and $35\\equiv 0 \\pmod{7}$. Then $23\\cdot 35 \\equiv 2\\cdot 0 = 0 \\equiv 0 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/6",
+        "1/2",
+        "2/6",
+        "1/5",
+        "0/6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $40$ and $42$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "58",
+        "2",
+        "116",
+        "68",
+        "1680"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 40^2 + 42^2 = 1600 + 1764 = 3364$, so $c = 58$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $50!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "12",
+        "22",
+        "24",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 50/5\\right\\rfloor + \\left\\lfloor 50/25\\right\\rfloor + \\left\\lfloor 50/125\\right\\rfloor = 10 + 2 + 0 = 12$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $6$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "120",
+        "58",
+        "62",
+        "60"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $6$-gon, each is $360\\div 6 = 60^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $2x \\equiv 1 \\pmod{13}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "17",
+        "12",
+        "3.5",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $2\\cdot 7 = 14 = 1\\cdot 13 + 1$, the inverse is $x=7$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $21^2 - 7^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "394",
+        "392",
+        "393",
+        "390",
+        "28"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (21-7)(21+7) = 14\\cdot 28 = 392$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $25$ and $45$?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "10",
+        "5",
+        "2.5",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor both numbers and take the shared factors: $25 = 5^{2}$ and $45 = 3^{2} \\cdot 5^{1}$. Their greatest common divisor is $5$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Noah, Ava, and Zara — sit in a row of three seats. Noah sits at an end. Ava does not sit next to Noah. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Zara",
+        "Cannot be determined",
+        "Ava",
+        "Noah",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Noah occupies one end. Ava cannot be next to Noah, so Ava must occupy the other end. The middle seat therefore belongs to Zara."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $2$ fair six-sided dice are rolled?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "3.5",
+        "7",
+        "8",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $2$ dice have expected sum $2\\cdot 3.5 = 7$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Omar says: “Both Leo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are truth-tellers",
+        "Neither is a truth-teller",
+        "Leo",
+        "Both are liars",
+        "Omar"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If Omar were truthful, then Omar would be a liar, a contradiction. So Omar is a liar. The statement “both Leo and I are liars” is therefore false. Since Omar is a liar, Leo must not be a liar, so Leo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "100π",
+        "20π",
+        "100",
+        "101π",
+        "10π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 10^2 = 100π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $7$ cm and $7$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 7,
+          "r2": 7
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "28π",
+        "49π",
+        "29π",
+        "14π",
+        "56π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The circumferences are $2\\pi(7)$ and $2\\pi(7)$. Their sum is $2\\pi(7+7) = 28\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$1200$ is invested at a simple annual interest rate of $8\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "194",
+        "384",
+        "192",
+        "190",
+        "1392"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Simple interest is $I=Prt$: $1200\\cdot 8\\%\\cdot 2 = 1200\\cdot 0.08\\cdot 2 = 192$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{20}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "-1",
+        "3",
+        "0.5",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $20 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "28",
+        "45",
+        "44",
+        "43"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{8+2}{2} = 45$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (3)| < 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5.5",
+        "9",
+        "6",
+        "12",
+        "11"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The inequality means $-3 < x < 9$. The integers strictly between these bounds are $-2, \\ldots, 8$, a total of $11$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $7$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "719",
+        "722",
+        "1440",
+        "360",
+        "720"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $6$ people can be arranged in $(6)! = 720$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Jonas says: “Both Sofia and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are truth-tellers",
+        "Jonas",
+        "Neither is a truth-teller",
+        "Both are liars",
+        "Sofia"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Jonas were truthful, then Jonas would be a liar, a contradiction. So Jonas is a liar. The statement “both Sofia and I are liars” is therefore false. Since Jonas is a liar, Sofia must not be a liar, so Sofia is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 1x - 12 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "6",
+        "1",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor: $(x + 3)(x - 4) = 0$. The roots are $-3$ and $4$; the larger is $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $2$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "51",
+        "46",
+        "45",
+        "47",
+        "56"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{2}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{14}\\right\\rfloor = 40 + 11 - 5 = 46$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-03-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $16$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "130π",
+        "127π",
+        "16π",
+        "128π",
+        "64π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 256\\pi$. A semicircle is half of that: $\\frac{256\\pi}{2} = 128\\pi$ cm²."
+    }
+  ]
+}

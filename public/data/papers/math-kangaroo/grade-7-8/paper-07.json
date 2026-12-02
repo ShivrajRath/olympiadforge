@@ -1,0 +1,650 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-07",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $10110_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "22",
+        "24",
+        "20",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 22$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}6 & 7 & 2 \\\\ ? & 5 & 9 \\\\ 8 & 3 & 4\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "1",
+        "14",
+        "-1",
+        "0.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $1$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $1600$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "1920",
+        "959",
+        "960",
+        "958",
+        "962"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "After the first removal, $1600 - \\frac{1600}{4} = 1200$ remain. After the second, $1200 - \\frac{1200}{5} = 960$ remain. Equivalently, $1600\\cdot\\frac{3}{4}\\cdot\\frac{4}{5} = 960$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{8}\\cdot 3^{6}}{3^{1}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "15",
+        "14",
+        "23",
+        "47"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $8 + 6 - 1 = 13$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $24$. Three of the numbers are $29$, $10$, and $28$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "14.5",
+        "58",
+        "29",
+        "39"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The four numbers must have total $4\\cdot 24 = 96$. The three known numbers sum to $67$, so the fourth is $96 - 67 = 29$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $8$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "5/12",
+        "1/6",
+        "7/18",
+        "10/12",
+        "1/2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $8$ or more gives $15$ favorable pairs, so the probability is $\\frac{15}{36} = 5/12$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $8$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "17π",
+        "8π",
+        "16π",
+        "64π",
+        "32π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 8 = 16π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $6$ and least common multiple $180$. If one of the integers is $36$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "31",
+        "15",
+        "28",
+        "30"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{6\\cdot 180}{36} = 30$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "635",
+        "625",
+        "623",
+        "1250",
+        "20"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $4$ positions has $5$ independent choices, so the number of codes is $5^{4} = 625$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements belong to exactly one of the sets?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 5,
+            "bOnly": 4,
+            "cOnly": 2,
+            "abOnly": 2,
+            "acOnly": 1,
+            "bcOnly": 3,
+            "abc": 3
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5.5",
+        "22",
+        "10",
+        "13",
+        "11"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the three single-set regions: $5+4+2 = 11$. The numbered overlaps do not belong to exactly one set.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $100$ km at an average speed of $25$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "6.25",
+        "2",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use $t=d/r$: $100\\div 25 = 4$ hours."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $7$ cm, width $3$ cm, and height $3$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "31.5",
+        "126",
+        "21",
+        "63",
+        "61"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $7\\cdot 3\\cdot 3 = 63$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{22}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4.5",
+        "8",
+        "18",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $22 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $9$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $12$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "148",
+        "1800",
+        "2160",
+        "152",
+        "150"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((12)-2)180 = 1800^\\circ$. Each angle of the regular polygon is $1800\\div 12 = 150^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $1:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 1,
+          "minute": 0
+        },
+        "caption": "The clock reads 1:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "28",
+        "30",
+        "29",
+        "150"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $1\\cdot 30 + 0\\cdot 0.5 = 30^\\circ$. The smaller difference is $30^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "32",
+        "11",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $3$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6π",
+        "5π",
+        "3π",
+        "6",
+        "8π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 3 = 6π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $4:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 4,
+          "minute": 30
+        },
+        "caption": "The clock reads 4:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "315",
+        "45",
+        "135",
+        "22.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $4\\cdot 30 + 30\\cdot 0.5 = 135^\\circ$. The smaller difference is $45^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $5$ cm and width $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "62",
+        "17",
+        "60",
+        "120",
+        "58"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a rectangle is length times width: $5\\times 12 = 60$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Nina, Lina, and Leo — sit in a row of three seats. Nina sits at an end. Lina does not sit next to Nina. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Nina",
+        "Lina",
+        "Leo",
+        "Cannot be determined",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Nina occupies one end. Lina cannot be next to Nina, so Lina must occupy the other end. The middle seat therefore belongs to Leo."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Mia, Kenji, and Ava each have a different pet: a dog, a cat, or a rabbit. Mia has the dog. Kenji does not have the cat. Ava does not have the dog. What pet does Ava have?",
+      "answerType": "mcq5",
+      "choices": [
+        "dog",
+        "cat",
+        "None of these",
+        "rabbit",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Mia has the dog. The cat and rabbit remain for Kenji and Ava. Since Kenji does not have the cat, Kenji has the rabbit and Ava has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $81$ and $18$?",
+      "answerType": "mcq5",
+      "choices": [
+        "162",
+        "1",
+        "7",
+        "4.5",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $81 = 3^{4}$ and $18 = 2^{1} \\cdot 3^{2}$. Their greatest common divisor is $9$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $50\\%$ of a number is $350$, what is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "1400",
+        "350",
+        "700",
+        "701",
+        "699"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{50}{100}N = 350$, so $N = 350\\cdot\\frac{100}{50} = 700$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Kenji says: “Both Ravi and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Ravi",
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Kenji"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If Kenji were truthful, then Kenji would be a liar, a contradiction. So Kenji is a liar. The statement “both Ravi and I are liars” is therefore false. Since Kenji is a liar, Ravi must not be a liar, so Ravi is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/6",
+        "1/2",
+        "5/9",
+        "6/12",
+        "7/12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $6$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "14",
+        "17",
+        "7.5",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $14$ and $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "7",
+        "16",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List multiples of the larger number, $14$, and stop at the first one divisible by $7$. That value is $14$. Equivalently, $\\operatorname{lcm}(14,7) = \\frac{14\\cdot 7}{\\gcd(14,7)} = 14$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $9$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "140",
+        "1260",
+        "150",
+        "139",
+        "1620"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((9)-2)180 = 1260^\\circ$. Each angle of the regular polygon is $1260\\div 9 = 140^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1111_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "13",
+        "15",
+        "17",
+        "7.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-07-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$500$ is invested at a simple annual interest rate of $3\\%$ for $3$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "45",
+        "90",
+        "22.5",
+        "1500"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Simple interest is $I=Prt$: $500\\cdot 3\\%\\cdot 3 = 500\\cdot 0.03\\cdot 3 = 45$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    }
+  ]
+}

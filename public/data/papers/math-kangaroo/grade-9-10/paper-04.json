@@ -1,0 +1,652 @@
+{
+  "id": "math-kangaroo-grade-9-10-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-9-10",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 9–10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G910-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $2$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/6",
+        "2/5",
+        "1/2",
+        "3/7",
+        "2/7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $2$ favorable outcomes out of $7$ equally likely marbles, so the probability is $\\frac{2}{7} = 2/7$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $10$ and $24$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "34",
+        "26",
+        "36",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $c = 26$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $16$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "40",
+        "82",
+        "26",
+        "90"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 16\\cdot 10 = 80$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $3$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "12",
+        "21",
+        "10.5",
+        "23"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=3$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=2$, $b=1$, and the number is $21$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $30^2 - 3^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "1782",
+        "909",
+        "891",
+        "889",
+        "445.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (30-3)(30+3) = 27\\cdot 33 = 891$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "15",
+        "5",
+        "2.5",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $8!$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "2.5",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Compute the product modulo $11$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8 \\bmod 11 = 5$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $42$ tickets. Adult tickets cost $\\$11$ each and child tickets cost $\\$9$ each. The total revenue is $\\$402$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "30",
+        "60",
+        "28",
+        "13"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let $c$ be the number of child tickets and $42-c$ the number of adult tickets. Then $9c + 11(42-c) = 402$. Solving gives $c = 30$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $9!$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "22",
+        "9",
+        "2",
+        "11"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8\\cdot 9 \\bmod 13 = 11$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $5$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "25",
+        "10",
+        "27",
+        "23"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $5$ multiplies the area by $5\\cdot 5 = 25$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $11$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "420",
+        "210",
+        "208",
+        "1050",
+        "105"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $10$ people: $\\binom{10}{4} = 210$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Ava says: “Both Sofia and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Both are liars",
+        "Ava",
+        "Sofia"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Ava were truthful, then Ava would be a liar, a contradiction. So Ava is a liar. The statement “both Sofia and I are liars” is therefore false. Since Ava is a liar, Sofia must not be a liar, so Sofia is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $20\\%$ of a number is $60$, what is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "299",
+        "300",
+        "310",
+        "302",
+        "60"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{20}{100}N = 60$, so $N = 60\\cdot\\frac{100}{20} = 300$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $5$ and $12$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "6.5",
+        "11",
+        "13",
+        "17"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 5^2 + 12^2 = 25 + 144 = 169$, so $c = 13$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $27$ and $63$?",
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "18",
+        "8",
+        "9",
+        "11"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $27 = 3^{3}$ and $63 = 3^{2} \\cdot 7^{1}$. Their greatest common divisor is $9$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 4,
+            "bOnly": 3,
+            "cOnly": 2,
+            "abOnly": 4,
+            "acOnly": 2,
+            "bcOnly": 2,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "20",
+        "1",
+        "16",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add all seven regions exactly once: $4 + 3 + 2 + 4 + 2 + 2 + 1 = 18$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $7$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "21",
+        "23",
+        "105",
+        "19"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{7}{5} = 21$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $5$ cm and $7$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 5,
+          "r2": 7
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "48π",
+        "26π",
+        "23π",
+        "35π",
+        "24π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The circumferences are $2\\pi(5)$ and $2\\pi(7)$. Their sum is $2\\pi(5+7) = 24\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $6$ cm and $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "84",
+        "20",
+        "43",
+        "44",
+        "42"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 6\\cdot 14 = 42$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $12$ and $8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "12",
+        "25",
+        "24",
+        "23"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List multiples of the larger number, $12$, and stop at the first one divisible by $8$. That value is $24$. Equivalently, $\\operatorname{lcm}(12,8) = \\frac{12\\cdot 8}{\\gcd(12,8)} = 24$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 2x - 35 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "7",
+        "-7",
+        "3.5",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Factor: $(x + 5)(x - 7) = 0$. The roots are $-5$ and $7$; the larger is $7$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $27$ and difference $17$. What is the larger number?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "44",
+        "17",
+        "23",
+        "32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the equations: $2x = 44$, so $x = 22$. Then $y = 27 - 22 = 5$. The larger number is $22$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $11$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "100",
+        "99",
+        "109",
+        "49.5",
+        "297"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $11\\cdot 9 = 99$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $6$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "239",
+        "720",
+        "480",
+        "242",
+        "240"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $4$ people give $5$ objects, arranged in $(5)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 5! = 240$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $8!$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "14",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8 \\bmod 13 = 7$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{12} \\frac{1}{k(k+1)}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "12/13",
+        "24/13",
+        "12/12",
+        "13/14",
+        "12/14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{13} = \\frac{12}{13}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $5$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "10",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "It is possible to draw one sock of each of the $5$ colours without a pair. The next sock must match one of them, so $5+1 = 6$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $2$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "34",
+        "44",
+        "26",
+        "17"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{2}\\right\\rfloor + \\left\\lfloor\\frac{60}{7}\\right\\rfloor - \\left\\lfloor\\frac{60}{14}\\right\\rfloor = 30 + 8 - 4 = 34$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-04-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $8788$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "14",
+        "22",
+        "24",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor: $8788 = 2^{2}\\cdot 13^{3}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $2$ and $3+1=4$ choices for $13$, so the number of divisors is $3\\cdot 4 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    }
+  ]
+}

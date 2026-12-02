@@ -1,0 +1,86 @@
+{
+  "id": "g9-12-logic",
+  "gradeBand": "g9-12",
+  "topic": "logic",
+  "title": "Invariants, Pigeonhole & Proof Strategies",
+  "tagline": "The shortest proof is the one that finds the right invariant.",
+  "readingMinutes": 10,
+  "overview": "Mathematical proof is a craft. Contradiction, parity and colouring invariants, pigeonhole, and extremal arguments cover most olympiad existence and impossibility questions.",
+  "sections": [
+    {
+      "heading": "Contradiction and construction",
+      "body": [
+        "To prove a statement, assume its negation and derive an impossibility. To prove existence, provide an explicit construction or a counting argument that guarantees one.",
+        "A proof by contradiction is not a guess: every step must follow logically from the assumption."
+      ]
+    },
+    {
+      "heading": "Pigeonhole and averaging",
+      "body": [
+        "If more than n objects go into n boxes, a box has at least two. More generally, some box contains at least the average number of objects.",
+        "The averaging form is useful when the total is fixed: some group must be at least as large as the mean."
+      ]
+    },
+    {
+      "heading": "Invariants and extremal arguments",
+      "body": [
+        "An invariant is preserved by every legal move. If the start and end have different invariants, the target is unreachable.",
+        "The extremal principle selects the largest or smallest object. If a construction can always be improved, the assumed extremum was not extremal."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Pigeonhole",
+      "latex": "n+1\\text{ objects in }n\\text{ boxes}\\Rightarrow\\text{collision}"
+    },
+    {
+      "label": "Generalized pigeonhole",
+      "latex": "N\\text{ objects in }k\\text{ boxes}\\Rightarrow\\text{some box has }\\left\\lceil N/k\\right\\rceil"
+    },
+    {
+      "label": "Chessboard parity",
+      "latex": "\\text{domino covers one black and one white square}"
+    },
+    {
+      "label": "Colour invariant",
+      "latex": "\\text{count colours before and after each move}"
+    },
+    {
+      "label": "Extremal principle",
+      "latex": "\\text{choose the largest or smallest object}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Five points are placed inside a unit square. Show that two of them are within distance $\\frac{\\sqrt2}{2}$.",
+      "hints": [
+        "Divide the square into four smaller squares of side $1/2$.",
+        "Apply pigeonhole to the five points and four small squares."
+      ],
+      "solutionLatex": "Divide the unit square into four squares of side $\\frac12$. Two of the five points lie in the same small square. The farthest two points in such a square are opposite corners, at distance $\\frac{\\sqrt2}{2}$, so the two points are within that distance."
+    },
+    {
+      "promptLatex": "Can the numbers $1,2,\\ldots,10$ be split into two groups with equal sums?",
+      "hints": [
+        "What is the total sum?",
+        "An equal split would require an even total."
+      ],
+      "solutionLatex": "The total is $\\frac{10\\cdot11}{2}=55$, which is odd. Two equal integer sums would add to an even number, so no such split exists.",
+      "trick": "The sum’s parity is an invariant of any split."
+    },
+    {
+      "promptLatex": "What is the maximum number of regions formed by $6$ lines in general position?",
+      "hints": [
+        "How many new regions does the nth line add?",
+        "The nth line is cut into n pieces."
+      ],
+      "solutionLatex": "The nth line adds n regions. Starting from 1, the total is $1+(1+2+\\cdots+6)=1+21=22$."
+    }
+  ],
+  "pitfalls": [
+    "A colour count that matches is necessary but not sufficient for a tiling; you still need a construction.",
+    "Pigeonhole proves that a collision exists, not which objects collide.",
+    "An extremal argument must justify that the chosen object exists and is truly extreme."
+  ]
+}

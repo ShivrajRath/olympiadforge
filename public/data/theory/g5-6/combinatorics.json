@@ -1,0 +1,90 @@
+{
+  "id": "g5-6-combinatorics",
+  "gradeBand": "g5-6",
+  "topic": "combinatorics",
+  "title": "Counting, Venn Diagrams & Probability",
+  "tagline": "Count the whole, then count the overlap.",
+  "readingMinutes": 8,
+  "overview": "The multiplication principle handles independent choices; permutations handle order; combinations ignore it. Venn diagrams organize overlapping groups, and probability turns counts into fractions.",
+  "sections": [
+    {
+      "heading": "Permutations and combinations",
+      "body": [
+        "Arranging $5$ distinct books in a row gives $5!=120$ orders. Choosing $2$ of $6$ students for a committee gives $\\binom{6}{2}=15$, because order does not matter.",
+        "If a problem says “arrange,” “order,” or “first/second,” think permutations. If it says “choose,” “select,” or “committee,” think combinations."
+      ]
+    },
+    {
+      "heading": "Two-set Venn diagrams",
+      "body": [
+        "For two sets, $|A\\cup B|=|A|+|B|-|A\\cap B|$. Adding $|A|$ and $|B|$ counts the overlap twice, so subtract it once.",
+        "A Venn diagram labels four regions: only A, only B, both, and neither. Translate every sentence into one of these regions before computing."
+      ]
+    },
+    {
+      "heading": "Probability",
+      "body": [
+        "For equally likely outcomes, probability is favorable over total. The probability of the complement is 1 minus the probability of the event.",
+        "When drawing without replacement, the denominator shrinks after each draw. When drawing with replacement, it stays the same."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Permutations of n objects",
+      "latex": "n!"
+    },
+    {
+      "label": "Combinations",
+      "latex": "\\binom{n}{k}=\\frac{n!}{k!(n-k)!}"
+    },
+    {
+      "label": "Two-set union",
+      "latex": "|A\\cup B|=|A|+|B|-|A\\cap B|"
+    },
+    {
+      "label": "Probability",
+      "latex": "P(E)=\\frac{|E|}{|S|}"
+    },
+    {
+      "label": "Complement",
+      "latex": "P(E^c)=1-P(E)"
+    },
+    {
+      "label": "Handshakes",
+      "latex": "\\binom{n}{2}=\\frac{n(n-1)}{2}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "In how many ways can $4$ different books be arranged on a shelf?",
+      "hints": [
+        "How many choices for the first position?",
+        "Then 3, then 2, then 1 choices remain."
+      ],
+      "solutionLatex": "$4!=4\\cdot3\\cdot2\\cdot1=24$ arrangements."
+    },
+    {
+      "promptLatex": "A club has $8$ members. How many different $3$-person committees can be formed?",
+      "hints": [
+        "Does the order of the three people matter?",
+        "Use a combination, not a permutation."
+      ],
+      "solutionLatex": "$\\binom{8}{3}=\\frac{8\\cdot7\\cdot6}{3\\cdot2\\cdot1}=56$ committees.",
+      "trick": "Divide the ordered count by $3!$ because the three chosen people can be ordered in 6 ways."
+    },
+    {
+      "promptLatex": "In a class, $18$ students play chess, $12$ play Go, and $5$ play both. How many students play at least one of the two games?",
+      "hints": [
+        "Add the two club sizes.",
+        "The five students in both were counted twice."
+      ],
+      "solutionLatex": "$18+12-5=25$ students play at least one game."
+    }
+  ],
+  "pitfalls": [
+    "Do not use $n!$ when selecting a subset; divide out the orderings of the chosen group.",
+    "In a union count, subtract the intersection once — not twice.",
+    "“At least one” is often easier as the complement of “none.”"
+  ]
+}

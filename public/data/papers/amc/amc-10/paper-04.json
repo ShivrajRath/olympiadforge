@@ -1,0 +1,610 @@
+{
+  "id": "amc-amc-10-paper-04",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-04-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $5$ cm, width $2$ cm, and height $3$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "10",
+        "28",
+        "29",
+        "15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $5\\cdot 2\\cdot 3 = 30$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $30^2 - 4^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "885",
+        "1768",
+        "882",
+        "894",
+        "884"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (30-4)(30+4) = 26\\cdot 34 = 884$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $12$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "220",
+        "27.5",
+        "55",
+        "110",
+        "165"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $11$ people: $\\binom{11}{2} = 55$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Amara, Ava, and Omar each have a different pet: a dog, a cat, or a rabbit. Amara has the dog. Ava does not have the cat. Omar does not have the dog. What pet does Omar have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "rabbit",
+        "None of these",
+        "dog",
+        "cat"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Amara has the dog. The cat and rabbit remain for Ava and Omar. Since Ava does not have the cat, Ava has the rabbit and Omar has the cat."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $10$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 10,
+          "cols": 10,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "182",
+        "45.5",
+        "91",
+        "92",
+        "89"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Large square area: $10^2 = 100$. Cut-out area: $3^2 = 9$. Remaining area: $100 - 9 = 91$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $59\\square3$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "-1",
+        "11",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $1$, giving $5913$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $50^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -92.34083046114705
+            ]
+          ],
+          "angleLabels": [
+            "50°",
+            "65°",
+            "65°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "32.5",
+        "50",
+        "65",
+        "67",
+        "63"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-50}{2} = 65^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(0, 4)$ and $(5, 5)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "1/6",
+        "0/5",
+        "1/5",
+        "2/5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Slope is rise over run: $\\frac{5 - (4)}{5 - (0)} = \\frac{1}{5} = 1/5$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/2",
+        "1/6",
+        "5/36",
+        "1/7",
+        "0/6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $8$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "5/13",
+        "10/12",
+        "1/2",
+        "5/12",
+        "6/12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $8$ or more gives $15$ favorable pairs, so the probability is $\\frac{15}{36} = 5/12$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "256",
+        "254",
+        "512",
+        "128"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $19$. Three of the numbers are $12$, $22$, and $20$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "22",
+        "24",
+        "20",
+        "23"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The four numbers must have total $4\\cdot 19 = 76$. The three known numbers sum to $54$, so the fourth is $76 - 54 = 22$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "36",
+        "88",
+        "34",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The number is $62$ and its reversal is $26$. Their difference is $62 - 26 = 36$, which also equals $9(6 - 2) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $14$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "14π",
+        "99π",
+        "98π",
+        "196π",
+        "97π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 196\\pi$. A semicircle is half of that: $\\frac{196\\pi}{2} = 98\\pi$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $2$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "3π",
+        "4π",
+        "8π",
+        "6π",
+        "5π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 2^2 = 4π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $4$ hours; a second painter can finish the same wall in $12$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "1.5",
+        "1",
+        "3",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Their combined rate is $\\frac{1}{4} + \\frac{1}{12} = \\frac{16}{48}$ of the wall per hour. The time is the reciprocal, $\\frac{48}{16} = 3$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{2}{6} = \\frac{8}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "24",
+        "8",
+        "48",
+        "23"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Cross-multiply: $2x = 6\\cdot 8 = 48$, so $x = 48\\div 2 = 24$."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 12,
+          "rightOnly": 7,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "5",
+        "34",
+        "25",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the three regions: $12 + 7 + 5 = 24$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 0
+        },
+        "caption": "The clock reads 3:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "180",
+        "89",
+        "90",
+        "45",
+        "91"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 0\\cdot 0.5 = 90^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $28$ and $35$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "1",
+        "8",
+        "7",
+        "3.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $28 = 2^{2} \\cdot 7^{1}$ and $35 = 5^{1} \\cdot 7^{1}$. Their greatest common divisor is $7$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $50!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "14",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 50/5\\right\\rfloor + \\left\\lfloor 50/25\\right\\rfloor + \\left\\lfloor 50/125\\right\\rfloor = 10 + 2 + 0 = 12$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $13$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Sunday",
+        "None of these",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reduce the offset modulo $7$: $13\\equiv 6 \\pmod 7$. Moving $6$ days forward from Monday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Felix, Jonas, and Nina — sit in a row of three seats. Felix sits at an end. Jonas does not sit next to Felix. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Jonas",
+        "Felix",
+        "Cannot be determined",
+        "Nina",
+        "None of these"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Felix occupies one end. Jonas cannot be next to Felix, so Jonas must occupy the other end. The middle seat therefore belongs to Nina."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $22$ cm and height $9$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "99",
+        "198",
+        "101",
+        "97",
+        "100"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 22\\cdot 9 = 99$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "amc-amc-10-paper-04-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111111_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "73",
+        "31.5",
+        "64",
+        "61",
+        "63"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 63$."
+    }
+  ]
+}

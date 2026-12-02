@@ -1,0 +1,115 @@
+{
+  "id": "moems-div-e-paper-03",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-03-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $38^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -183.50530532109866
+            ]
+          ],
+          "angleLabels": [
+            "38°",
+            "71°",
+            "71°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "71",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-38}{2} = 71^\\circ$."
+    },
+    {
+      "id": "moems-div-e-paper-03-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $86$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "$9\\times 9 = 81$, and $86 - 81 = 5$. So the quotient is $9$ with remainder $5$."
+    },
+    {
+      "id": "moems-div-e-paper-03-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $20$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 20$. Thus $s = 5$ and the brother is $15$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "moems-div-e-paper-03-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 1 = 4$."
+    },
+    {
+      "id": "moems-div-e-paper-03-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{BASE} \\\\ + \\text{BALL} \\\\ \\hline \\text{GAMES}\\end{array}$$ What is the value of $\\text{BASE}$?",
+      "answerType": "integer",
+      "correctAnswer": "7483",
+      "solutionLatex": "The consistent assignment is $\\text{A}=4,\\ \\text{B}=7,\\ \\text{E}=3,\\ \\text{G}=1,\\ \\text{L}=5,\\ \\text{M}=9,\\ \\text{S}=8$. The addition is $7483 + 7455=14938$, so the value of BASE is $7483$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

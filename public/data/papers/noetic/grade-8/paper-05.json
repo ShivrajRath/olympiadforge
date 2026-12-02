@@ -1,0 +1,331 @@
+{
+  "id": "noetic-grade-8-paper-05",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $12$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $12\\div 3 = 4$. The three integers are $3, 4, 5$, so the smallest is $3$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $5$ and one leg of length $3$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "units",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 5^2 - 3^2 = 25 - 9 = 16$, so $x = 4$."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $24$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "24"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $24\\div 3 = 8$ weights."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $2025$ have?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor: $2025 = 3^{4}\\cdot 5^{2}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $3$ and $2+1=3$ choices for $5$, so the number of divisors is $5\\cdot 3 = 15$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$500$ is invested at a simple annual interest rate of $6\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Simple interest is $I=Prt$: $500\\cdot 6\\%\\cdot 4 = 500\\cdot 0.06\\cdot 4 = 120$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "6/13",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $6$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{6}{13} = 6/13$."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $120$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle even integer is the average, $120\\div 3 = 40$. The three are $38, 40, 42$, so the largest is $42$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $8$ and $15$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "units",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 8^2 + 15^2 = 64 + 225 = 289$, so $c = 17$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $2$ and common ratio $4$. What is its $5th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "512",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 2\\cdot 4^{4} = 512$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $144$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $144 - \\frac{144}{4} = 108$ remain. After the second, $108 - \\frac{108}{3} = 72$ remain. Equivalently, $144\\cdot\\frac{3}{4}\\cdot\\frac{2}{3} = 72$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $17$ and $4$?",
+      "answerType": "integer",
+      "correctAnswer": "68",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $4$. That value is $68$. Equivalently, $\\operatorname{lcm}(17,4) = \\frac{17\\cdot 4}{\\gcd(17,4)} = 68$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $8$ heads and $26$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "If all $8$ animals were chickens, there would be $2\\cdot 8 = 16$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $6$ cm. What is its surface area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "unitLabel": "cm²",
+      "solutionLatex": "A cube has $6$ square faces, each of area $6^2 = 36$. Total surface area: $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $4$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The number is $41$ and its reversal is $14$. Their difference is $41 - 14 = 27$, which also equals $9(4 - 1) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $10$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "ways",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $9$ people: $\\binom{9}{2} = 36$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $10$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "20π",
+      "acceptedAliases": [
+        "20 pi"
+      ],
+      "unitLabel": "cm",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 10 = 20π$ cm."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $46$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $16$ legs come in pairs from rabbits, so there are $8$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-8-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 2,
+            "bOnly": 4,
+            "cOnly": 6,
+            "abOnly": 4,
+            "acOnly": 1,
+            "bcOnly": 4,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "units",
+      "solutionLatex": "Add all seven regions exactly once: $2 + 4 + 6 + 4 + 1 + 4 + 1 = 22$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    }
+  ]
+}

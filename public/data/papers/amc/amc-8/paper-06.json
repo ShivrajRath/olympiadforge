@@ -1,0 +1,516 @@
+{
+  "id": "amc-amc-8-paper-06",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-06",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-06-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "66",
+        "64",
+        "32",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a cube is $s^3$: $4^3 = 64$ cm³."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $6$ cm and width $11$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "33",
+        "68",
+        "66",
+        "67"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $6\\times 11 = 66$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $12$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "75",
+        "150",
+        "300",
+        "151",
+        "160"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((12)-2)180 = 1800^\\circ$. Each angle of the regular polygon is $1800\\div 12 = 150^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $13$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $85$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "mcq5",
+      "choices": [
+        "8.5",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If all $13$ coins were $5$-cent coins, the value would be $65$ cents. The extra $20$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $4$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "18",
+        "20",
+        "9",
+        "21"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $3$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $9$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "243",
+        "484",
+        "729",
+        "496",
+        "486"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A cube has $6$ square faces, each of area $9^2 = 81$. Total surface area: $6\\cdot 81 = 486$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "16/13",
+        "7/13",
+        "8/13",
+        "5/13",
+        "8/12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $8$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{8}{13} = 8/13$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $144\\square$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "-2",
+        "0",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $0$, giving $1440$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(2, 4)$ and $(7, 7)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5/3",
+        "3/5",
+        "3/4",
+        "6/5",
+        "-3/5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Slope is rise over run: $\\frac{7 - (4)}{7 - (2)} = \\frac{3}{5} = 3/5$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $2$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "38",
+        "35",
+        "42",
+        "34"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{2}\\right\\rfloor + \\left\\lfloor\\frac{60}{5}\\right\\rfloor - \\left\\lfloor\\frac{60}{10}\\right\\rfloor = 30 + 12 - 6 = 36$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $115$ km at an average speed of $23$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "2645",
+        "15",
+        "4",
+        "5",
+        "4.6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use $t=d/r$: $115\\div 23 = 5$ hours."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $15$ years old and his son is $5$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "3",
+        "10",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let $x$ be the number of years. Then $15+x = 2(5+x)$. Solving gives $x = 15 - 2\\cdot 5 = 5$. Check: $20$ and $10$, and $10\\cdot 2 = 20$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $12$ and $12$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1",
+        "10",
+        "13",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $12 = 2^{2} \\cdot 3^{1}$ and $12 = 2^{2} \\cdot 3^{1}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $6$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "64/64",
+        "1/2",
+        "63/64",
+        "63/65",
+        "1/64"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{64}$. Therefore the desired probability is $1-\\frac{1}{64} = \\frac{63}{64}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 19, 26, \\ldots$ with common difference $7$. What is the $14th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "102",
+        "51.5",
+        "105",
+        "103",
+        "110"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 13\\cdot 7 = 103$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $14$ cm long and $7$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "41",
+        "43",
+        "44",
+        "98",
+        "42"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(14+7) = 42$ cm."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $47$ tickets. Adult tickets cost $\\$8$ each and child tickets cost $\\$3$ each. The total revenue is $\\$291$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "8.5",
+        "30",
+        "31",
+        "15",
+        "17"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $c$ be the number of child tickets and $47-c$ the number of adult tickets. Then $3c + 8(47-c) = 291$. Solving gives $c = 17$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $8$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "17π",
+        "18π",
+        "16π",
+        "64π",
+        "8π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 8 = 16π$ cm."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $104^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "104",
+        "152",
+        "75",
+        "78",
+        "76"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 104 = 76^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $20$ to $49$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "5",
+        "7",
+        "9",
+        "17"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $23, 29, 31, 37, 41, 43, 47$, for a total of $7$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "127",
+        "124",
+        "136",
+        "252",
+        "126"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "8",
+        "14",
+        "4",
+        "40"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $8 = 2^{3}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-1, -4)$ and $(1, 0)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "5/2",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Slope is rise over run: $\\frac{0 - (-4)}{1 - (-1)} = \\frac{4}{2} = 2$."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Noah, Hugo, and Mateo — sit in a row of three seats. Noah sits at an end. Hugo does not sit next to Noah. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "None of these",
+        "Noah",
+        "Hugo",
+        "Mateo"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Noah occupies one end. Hugo cannot be next to Noah, so Hugo must occupy the other end. The middle seat therefore belongs to Mateo."
+    },
+    {
+      "id": "amc-amc-8-paper-06-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $35$ is divided by $4$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "4",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "$4\\times 8 = 32$, and $35 - 32 = 3$. So the quotient is $8$ with remainder $3$."
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "id": "amc-amc-8-paper-03",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-03-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/11",
+        "7/12",
+        "5/12",
+        "8/12",
+        "6/12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $7$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{7}{12} = 7/12$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $3$ odd numbers is added to the even number $12$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "odd",
+        "Both",
+        "None of these",
+        "Neither",
+        "even"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $16$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "78",
+        "26",
+        "160",
+        "40",
+        "80"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 16\\cdot 10 = 80$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111001_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "58",
+        "114",
+        "57",
+        "28.5",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 57$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $18$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "7",
+        "5",
+        "17",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The middle integer is the average: $18\\div 3 = 6$. The three integers are $5, 6, 7$, so the largest is $7$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $12:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 12,
+          "minute": 30
+        },
+        "caption": "The clock reads 12:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "175",
+        "165",
+        "195",
+        "180",
+        "15"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $12\\cdot 30 + 30\\cdot 0.5 = 15^\\circ$. The smaller difference is $165^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Friday. What day of the week will it be $54$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Wednesday",
+        "Sunday",
+        "None of these",
+        "Friday",
+        "Saturday"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reduce the offset modulo $7$: $54\\equiv 5 \\pmod 7$. Moving $5$ days forward from Friday lands on Wednesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{1}{2}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2.5",
+        "0.5",
+        "0.25",
+        "1.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Divide the numerator by the denominator: $1\\div 2 = 0.5$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $33$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "8",
+        "9",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The middle integer is the average: $33\\div 3 = 11$. The three integers are $10, 11, 12$, so the smallest is $10$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "14",
+        "4",
+        "16",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $5$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "150",
+        "300",
+        "125",
+        "75",
+        "149"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A cube has $6$ square faces, each of area $5^2 = 25$. Total surface area: $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $10$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "20π",
+        "22π",
+        "19π",
+        "21π",
+        "100π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 10 = 20π$ cm."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "30",
+        "36",
+        "19",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $4^2 = 16$. Remaining area: $36 - 16 = 20$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $9$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "502",
+        "506",
+        "514",
+        "504",
+        "84"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose the offices in order: $9$ choices for president, $8$ for vice-president, and $7$ for treasurer. The total is $9\\cdot 8\\cdot 7 = 504$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "7",
+        "12",
+        "0",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{14}{5}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "0.36",
+        "3.8",
+        "2.8",
+        "1.8",
+        "1.4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Divide the numerator by the denominator: $14\\div 5 = 2.8$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $7$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "24.5π",
+        "50π",
+        "48π",
+        "49π",
+        "49"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 7^2 = 49π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $50\\%$ of a number is $350$, what is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "17500",
+        "700",
+        "698",
+        "350",
+        "1400"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{50}{100}N = 350$, so $N = 350\\cdot\\frac{100}{50} = 700$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $14$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $110$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "11",
+        "18",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If all $14$ coins were $5$-cent coins, the value would be $70$ cents. The extra $40$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $8$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $3$ and least common multiple $18$. If one of the integers is $9$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "9",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{3\\cdot 18}{9} = 6$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $90$ is divided between two people in the ratio $5:4$. How much does the person with the smaller share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "50",
+        "40",
+        "80",
+        "42"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The ratio has $5+4=9$ equal parts, so each part is $90\\div 9 = 10$. The smaller share is $4\\times 10 = 40$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "14",
+        "29",
+        "28",
+        "64"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{2}{10} = \\frac{12}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "61",
+        "12",
+        "59",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Cross-multiply: $2x = 10\\cdot 12 = 120$, so $x = 120\\div 2 = 60$."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "216",
+        "215",
+        "214",
+        "217",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-8-paper-03-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $40^\\circ$ and $33^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              134.7074678679283,
+              77.14000233051446
+            ]
+          ],
+          "angleLabels": [
+            "40°",
+            "33°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "107",
+        "106",
+        "90",
+        "140",
+        "109"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 40 - 33 = 107^\\circ$."
+    }
+  ]
+}

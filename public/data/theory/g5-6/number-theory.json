@@ -1,0 +1,90 @@
+{
+  "id": "g5-6-number-theory",
+  "gradeBand": "g5-6",
+  "topic": "number-theory",
+  "title": "Primes, GCD/LCM & Remainders",
+  "tagline": "Break numbers into primes and read the structure.",
+  "readingMinutes": 8,
+  "overview": "Prime factorization exposes every multiplicative relationship in a number. From it you can read off greatest common divisors, least common multiples, divisibility, and the repeating behaviour of powers.",
+  "sections": [
+    {
+      "heading": "Prime factorization",
+      "body": [
+        "Every integer greater than 1 factors uniquely into primes. For example, $360=2^3\\cdot3^2\\cdot5$.",
+        "Build the factorization with a factor tree, then collect repeated primes into exponents. The exponents are the key to divisor counts and gcd/lcm computations."
+      ]
+    },
+    {
+      "heading": "GCD and LCM",
+      "body": [
+        "The greatest common divisor uses the smaller exponent of each shared prime; the least common multiple uses the larger exponent of every prime that appears.",
+        "For $2^3\\cdot3^2$ and $2^2\\cdot3^3\\cdot5$, the gcd is $2^2\\cdot3^2=36$ and the lcm is $2^3\\cdot3^3\\cdot5=1080$."
+      ]
+    },
+    {
+      "heading": "Remainders and units digits",
+      "body": [
+        "The division algorithm says $a=bq+r$ with $0\\le r<b$. Remainders are conserved by addition and multiplication: reduce each number first, then compute.",
+        "Units digits of powers repeat in short cycles. Powers of 2 end in 2, 4, 8, 6 and then repeat; powers of 3 end in 3, 9, 7, 1."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Prime factorization",
+      "latex": "n=p_1^{a_1}p_2^{a_2}\\cdots p_k^{a_k}"
+    },
+    {
+      "label": "GCD from exponents",
+      "latex": "\\gcd=\\prod p_i^{\\min(a_i,b_i)}"
+    },
+    {
+      "label": "LCM from exponents",
+      "latex": "\\operatorname{lcm}=\\prod p_i^{\\max(a_i,b_i)}"
+    },
+    {
+      "label": "GCD–LCM identity",
+      "latex": "\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab"
+    },
+    {
+      "label": "Division algorithm",
+      "latex": "a=bq+r,\\quad 0\\le r<b"
+    },
+    {
+      "label": "Power cycle",
+      "latex": "a^{k+4}\\equiv a^k \\pmod{10}\\ \\text{(for }a\\text{ coprime to 10)}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Find $\\gcd(48,60)$ and $\\operatorname{lcm}(48,60)$.",
+      "hints": [
+        "Factor both numbers.",
+        "$48=2^4\\cdot3$ and $60=2^2\\cdot3\\cdot5$."
+      ],
+      "solutionLatex": "The gcd uses the smaller exponents: $2^2\\cdot3=12$. The lcm uses the larger exponents: $2^4\\cdot3\\cdot5=240$. Check: $12\\cdot240=2880=48\\cdot60$.",
+      "trick": "The gcd–lcm identity gives a free check."
+    },
+    {
+      "promptLatex": "What is the units digit of $7^{25}$?",
+      "hints": [
+        "List the units digits of $7^1,7^2,7^3,7^4$.",
+        "The cycle is 7, 9, 3, 1 and repeats every 4 powers."
+      ],
+      "solutionLatex": "Since $25\\equiv1\\pmod4$, $7^{25}$ has the same units digit as $7^1$, namely $7$."
+    },
+    {
+      "promptLatex": "When $N$ is divided by $7$, the quotient is $12$ and the remainder is $5$. What is $N$?",
+      "hints": [
+        "Use $N=7q+r$.",
+        "$N=7\\cdot12+5$."
+      ],
+      "solutionLatex": "$N=7\\cdot12+5=84+5=89$. Check: $89=7\\cdot12+5$ with remainder $5<7$."
+    }
+  ],
+  "pitfalls": [
+    "The remainder must be smaller than the divisor; a remainder of 7 when dividing by 7 is really another whole group.",
+    "GCD takes the smaller exponent, LCM takes the larger — mixing them up is a common slip.",
+    "The units-digit cycle length depends on the base; do not assume it is always 4 without checking."
+  ]
+}

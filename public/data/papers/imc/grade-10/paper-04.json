@@ -1,0 +1,338 @@
+{
+  "id": "imc-grade-10-paper-04",
+  "olympiadId": "imc",
+  "gradeId": "grade-10",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grade 10",
+  "gradeLabel": "Grade 10",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G10-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-10-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(1, 5)$ and $(6, 0)$?",
+      "answerType": "integer",
+      "correctAnswer": "-1",
+      "solutionLatex": "Slope is rise over run: $\\frac{0 - (5)}{6 - (1)} = \\frac{-5}{5} = -1$."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $67$ km/h for $4$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "268",
+      "solutionLatex": "Distance is rate times time: $67\\times 4 = 268$ km."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{19}$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $19 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $3$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{21}$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $21 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $2$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-10, -12)$ and $(-2, -10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -13,
+            -1
+          ],
+          "points": [
+            {
+              "x": -10,
+              "y": -12,
+              "label": "A"
+            },
+            {
+              "x": -2,
+              "y": -10,
+              "label": "B"
+            },
+            {
+              "x": -6,
+              "y": -11,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-6,-11)",
+      "acceptedAliases": [
+        "-6, -11",
+        "-6,-11"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-10+-2}{2}, \\frac{-12+-10}{2}\\right) = (-6, -11)$."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $12$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "220",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{12}{3} = 220$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $7$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "43",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=7$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=4$, $b=3$, and the number is $43$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $5$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$1100$ is invested at a simple annual interest rate of $2\\%$ for $5$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "110",
+      "solutionLatex": "Simple interest is $I=Prt$: $1100\\cdot 2\\%\\cdot 5 = 1100\\cdot 0.02\\cdot 5 = 110$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "The units digits of powers of $3$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $6$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Choose the offices in order: $6$ choices for president, $5$ for vice-president, and $4$ for treasurer. The total is $6\\cdot 5\\cdot 4 = 120$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $5$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $3$ people give $4$ objects, arranged in $(4)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 4! = 48$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $15$ is divided between two people in the ratio $3:2$. How much does the person with the larger share receive?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The ratio has $3+2=5$ equal parts, so each part is $15\\div 5 = 3$. The larger share is $3\\times 3 = 9$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Zara says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "If Zara were truthful, then Zara would be a liar, a contradiction. So Zara is a liar. The statement “both Priya and I are liars” is therefore false. Since Zara is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $5$ cm, width $3$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "105",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $5\\cdot 3\\cdot 7 = 105$ cm³."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $80$ have?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Factor: $80 = 2^{4}\\cdot 5^{1}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $2$ and $1+1=2$ choices for $5$, so the number of divisors is $5\\cdot 2 = 10$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $8$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "53",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=8$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=5$, $b=3$, and the number is $53$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $4$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "8π",
+      "acceptedAliases": [
+        "8 pi"
+      ],
+      "solutionLatex": "A full circle has area $\\pi r^2 = 16\\pi$. A semicircle is half of that: $\\frac{16\\pi}{2} = 8\\pi$ cm²."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $3$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "54π",
+      "acceptedAliases": [
+        "54 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 3^2\\cdot 6 = 54\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-10-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 2,
+            "bOnly": 1,
+            "cOnly": 6,
+            "abOnly": 1,
+            "acOnly": 4,
+            "bcOnly": 3,
+            "abc": 3
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Add all seven regions exactly once: $2 + 1 + 6 + 1 + 4 + 3 + 3 = 20$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    }
+  ]
+}

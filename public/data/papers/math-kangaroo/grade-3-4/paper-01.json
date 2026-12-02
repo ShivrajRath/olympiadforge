@@ -1,0 +1,562 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-01",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-01",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $12$ cm long and $8$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "41",
+        "38",
+        "96",
+        "80"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(12+8) = 40$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $499\\square$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "8",
+        "2",
+        "5",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $4992$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $1$ to $11$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List the odd numbers from $1$ to $11$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Kenji has some coins. After adding $3$ more, Kenji has $19$. How many did Kenji start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "3",
+        "14",
+        "19",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Work backwards: $19 - 3 = 16$. Kenji started with $16$ coins."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $3$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "9",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $3$ independent choices, there are $2^{3} = 8$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $14$ and $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "3",
+        "2",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor both numbers and take the shared factors: $14 = 2^{1} \\cdot 7^{1}$ and $6 = 2^{1} \\cdot 3^{1}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $2$, then adds $1$. If the input is $9$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "17",
+        "21",
+        "10",
+        "19"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "First multiply: $2\\times 9 = 18$. Then add: $18 + 1 = 19$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Ravi is taller than Lina. Lina is taller than Omar. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Lina",
+        "Omar",
+        "None of these",
+        "Ravi",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Order the heights: Ravi > Lina > Omar. Therefore Ravi is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $116$ is divided by $9$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "16",
+        "6",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$9\\times 12 = 108$, and $116 - 108 = 8$. So the quotient is $12$ with remainder $8$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Nina has some marbles. After adding $3$ more, Nina has $18$. How many did Nina start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "15",
+        "25",
+        "7.5",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $18 - 3 = 15$. Nina started with $15$ marbles."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "8",
+        "12",
+        "2",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $2$. If the output is $10$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "14",
+        "8",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reverse the operations. Subtract first: $10 - 2 = 8$. Then divide by $2$: $8\\div 2 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a square have?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "8",
+        "2",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every corner of a square is a right angle. A square has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "6",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $3$ colors there are $3$ shapes: $3\\times 3 = 9$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $6$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "24",
+        "22",
+        "32",
+        "44"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(6+5) = 22$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $2$, then adds $2$. If the input is $4$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "10",
+        "9",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "First multiply: $2\\times 4 = 8$. Then add: $8 + 2 = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $10$ to $16$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "1.5",
+        "3",
+        "5",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List the odd numbers from $10$ to $16$: they form an equally spaced list. Counting them gives $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $3$. The result is $63$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "15",
+        "7.5",
+        "17",
+        "57"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $63\\div 3 = 21$. Then subtract $6$: $21 - 6 = 15$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 3 coins and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "576",
+        "288",
+        "5",
+        "298",
+        "144"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The coins contribute $2^{3} = 8$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $8\\times 36 = 288$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "18",
+        "16",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each side is $16\\div 4 = 4$ cm. The area is $4^2 = 16$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular pentagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "5",
+        "4",
+        "2.5",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular pentagon has $5$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Leo has $3$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Leo make?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "14",
+        "17",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $3$ shirts there are $5$ choices of trousers: $3\\times 5 = 15$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are multiples of 3; one is not. Which number is the odd one out? $10,\\ 6,\\ 21,\\ 18$",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "18",
+        "21",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The numbers $18, 6, 21$ are all multiples of 3. The number $10$ is not, so it is the odd one out."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-01-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 5,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "15",
+        "16",
+        "26",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The rectangle is $5$ units by $3$ units. Its perimeter is $2(5+3) = 16$ units."
+    }
+  ]
+}

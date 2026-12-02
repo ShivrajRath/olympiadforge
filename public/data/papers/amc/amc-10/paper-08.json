@@ -1,0 +1,587 @@
+{
+  "id": "amc-amc-10-paper-08",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-08-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $2$. The result is $28$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "7",
+        "14",
+        "6",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $28\\div 2 = 14$. Then subtract $6$: $14 - 6 = 8$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "7",
+        "3.5",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $11$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "332",
+        "328",
+        "331",
+        "330",
+        "44"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{11}{4} = 330$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $8$ cm, width $2$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "112",
+        "114",
+        "111",
+        "172",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $8\\cdot 2\\cdot 7 = 112$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Ava says: “Both Ravi and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Ava",
+        "Both are truth-tellers",
+        "Neither is a truth-teller",
+        "Ravi"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Ava were truthful, then Ava would be a liar, a contradiction. So Ava is a liar. The statement “both Ravi and I are liars” is therefore false. Since Ava is a liar, Ravi must not be a liar, so Ravi is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{9} + 7^{15}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "5",
+        "10",
+        "1",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{9}$ ends in $7$ and $7^{15}$ ends in $3$. Their sum ends in $(7 + 3) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "40",
+        "31",
+        "34",
+        "33"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $2^2 = 4$. Remaining area: $36 - 4 = 32$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $21$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "8",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The middle integer is the average: $21\\div 3 = 7$. The three integers are $6, 7, 8$, so the smallest is $6$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $20\\%$ of a number is $160$, what is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "798",
+        "800",
+        "960",
+        "802",
+        "400"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{20}{100}N = 160$, so $N = 160\\cdot\\frac{100}{20} = 800$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $7x + 5 = 33$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "14",
+        "4",
+        "2",
+        "5.43"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Subtract $5$ from both sides: $7x = 28$. Divide by $7$: $x = 4$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 10 = 26$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "4",
+        "8",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Subtract $10$ from both sides: $2x = 16$. Divide by $2$: $x = 8$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{16}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "8",
+        "5",
+        "16",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $16 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $35\\cdot 24$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "10",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $35\\equiv 0 \\pmod{5}$ and $24\\equiv 4 \\pmod{5}$. Then $35\\cdot 24 \\equiv 0\\cdot 4 = 0 \\equiv 0 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $5$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "11π",
+        "10π",
+        "12π",
+        "25π",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 5 = 10π$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "6",
+        "20",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $2$ up moves, for $5$ moves total. Choose the positions of the right moves: $\\binom{5}{3} = 10$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $8$ cm and $8$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 8,
+          "r2": 8
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16π",
+        "64π",
+        "31π",
+        "32π",
+        "32"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The circumferences are $2\\pi(8)$ and $2\\pi(8)$. Their sum is $2\\pi(8+8) = 32\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(0, -4)$ and $(5, -6)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-2/6",
+        "2/5",
+        "-2/5",
+        "-2/4",
+        "-5/2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Slope is rise over run: $\\frac{-6 - (-4)}{5 - (0)} = \\frac{-2}{5} = -2/5$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $2$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "48",
+        "24",
+        "34",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The net has $6$ squares, each of area $2^2 = 4$. The cube’s surface area is $6\\cdot 4 = 24$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $7$ and $17$?",
+      "answerType": "mcq5",
+      "choices": [
+        "118",
+        "129",
+        "120",
+        "119",
+        "59.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $7$. That value is $119$. Equivalently, $\\operatorname{lcm}(7,17) = \\frac{7\\cdot 17}{\\gcd(7,17)} = 119$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "3",
+        "16",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $2$ of the $4$ positions show heads: $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "98",
+        "95",
+        "48",
+        "97"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 16 = 96$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 2 = 50$.",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "14",
+        "6",
+        "11",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $2$ from both sides: $4x = 48$. Divide by $4$: $x = 12$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $3$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "13.5",
+        "6",
+        "81",
+        "27",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $3\\cdot 9 = 27$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $7$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "13",
+        "15",
+        "17",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $6$ people: $\\binom{6}{4} = 15$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "amc-amc-10-paper-08-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements belong to exactly one of the sets?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 1,
+            "bOnly": 6,
+            "cOnly": 2,
+            "abOnly": 3,
+            "acOnly": 2,
+            "bcOnly": 4,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "4.5",
+        "9",
+        "18",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the three single-set regions: $1+6+2 = 9$. The numbered overlaps do not belong to exactly one set.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    }
+  ]
+}

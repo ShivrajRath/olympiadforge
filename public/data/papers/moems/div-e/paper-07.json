@@ -1,0 +1,115 @@
+{
+  "id": "moems-div-e-paper-07",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-07-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $4$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 4\\times 2 = 48$."
+    },
+    {
+      "id": "moems-div-e-paper-07-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $70^\\circ$ and $62^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              127.52689443207882,
+              -102.95294024167123
+            ]
+          ],
+          "angleLabels": [
+            "70°",
+            "62°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 70 - 62 = 48^\\circ$."
+    },
+    {
+      "id": "moems-div-e-paper-07-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $37$ is divided by $3$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$3\\times 12 = 36$, and $37 - 36 = 1$. So the quotient is $12$ with remainder $1$."
+    },
+    {
+      "id": "moems-div-e-paper-07-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $17$. Three of the numbers are $28$, $10$, and $10$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "The four numbers must have total $4\\cdot 17 = 68$. The three known numbers sum to $48$, so the fourth is $68 - 48 = 20$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "moems-div-e-paper-07-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{MOON} \\\\ + \\text{MEN} \\\\ + \\text{CAN} \\\\ \\hline \\text{REACH}\\end{array}$$ What is the value of $\\text{REACH}$?",
+      "answerType": "integer",
+      "correctAnswer": "10836",
+      "solutionLatex": "The consistent assignment is $\\text{A}=8,\\ \\text{C}=3,\\ \\text{E}=0,\\ \\text{H}=6,\\ \\text{M}=9,\\ \\text{N}=2,\\ \\text{O}=5,\\ \\text{R}=1$. The addition is $9552 + 902 + 382=10836$, so the value of REACH is $10836$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

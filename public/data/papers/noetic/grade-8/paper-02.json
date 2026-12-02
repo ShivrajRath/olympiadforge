@@ -1,0 +1,335 @@
+{
+  "id": "noetic-grade-8-paper-02",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $6$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $6^2 = 36$. The cube’s surface area is $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{5^{5}\\cdot 5^{4}}{5^{3}}$ in the form $5^{n}$. What is $n$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $5 + 4 - 3 = 6$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $6$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100011_2$?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 35$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $11$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "ways",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $10$ people: $\\binom{10}{2} = 45$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $3$ to $172$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $3$ is $2^2 = 4$, and the largest at most $172$ is $13^2 = 169$. The square roots run from $2$ to $13$, giving $12$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{13}$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $13 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}2 & 7 & 6 \\\\ 9 & ? & 1 \\\\ 4 & 3 & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $5$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "square units",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-10, -4)$ and $(-4, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            3
+          ],
+          "points": [
+            {
+              "x": -10,
+              "y": -4,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": -7,
+              "y": -1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-7,-1)",
+      "acceptedAliases": [
+        "-7, -1",
+        "-7,-1"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-10+-4}{2}, \\frac{-4+2}{2}\\right) = (-7, -1)$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $101000_2$?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 1\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 40$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 8$?",
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "unitLabel": "integers",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{8+3}{3} = 165$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 - 2x + 5$, what is $f(3)$?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Substitute $x=3$: $4(3)^2 - 2(3) + 5 = 36 - 6 + 5 = 35$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "5040",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-4, 5)$ and $(1, 3)$?",
+      "answerType": "fraction",
+      "correctAnswer": "-2/5",
+      "solutionLatex": "Slope is rise over run: $\\frac{3 - (5)}{1 - (-4)} = \\frac{-2}{5} = -2/5$."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $3$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "sum",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=3$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=2$, $b=1$, and the number is $21$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $60$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle even integer is the average, $60\\div 3 = 20$. The three are $18, 20, 22$, so the largest is $22$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $10$ odd numbers is added to the even number $30$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $8$ cm and $11$ cm, and height $16$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "152",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{8+11}{2}\\cdot 16 = 152$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-8-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Omar says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "If Omar were truthful, then Omar would be a liar, a contradiction. So Omar is a liar. The statement “both Priya and I are liars” is therefore false. Since Omar is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    }
+  ]
+}

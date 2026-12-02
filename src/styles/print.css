@@ -1,0 +1,249 @@
+/*
+ * OlympiadForge print engine.
+ * Screen preview and paper output share the same DOM, so the sheet on screen
+ * is the sheet that leaves the printer. Keep all print chrome rules here.
+ */
+
+.print-document .answer-key-page,
+.print-document .solutions-page {
+  display: none;
+}
+
+.print-document.print-mode-key .answer-key-page,
+.print-document.print-mode-solutions .answer-key-page,
+.print-document.print-mode-solutions .solutions-page {
+  display: block;
+}
+
+.print-only {
+  display: none;
+}
+
+/* Screen preview: sheets are separated pages. */
+@media screen {
+  .print-document {
+    @apply flex w-full flex-col items-center gap-6;
+  }
+
+  .print-document .paper-sheet {
+    min-height: 10.4in;
+  }
+
+  .print-document .cover-sheet {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .print-document .sheet-heading {
+    @apply mb-3 flex items-baseline justify-between border-b border-ink/20 pb-1.5;
+  }
+
+  .print-document .print-hint {
+    @apply font-mono text-[10px] uppercase tracking-[0.14em] text-faint;
+  }
+
+  .print-document.print-scale-large {
+    font-size: 17px;
+  }
+}
+
+/* The paper document is available to the printer even while the student is
+   answering in interactive mode. */
+.print-doc-hidden {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.55in 0.6in;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+  }
+
+  body {
+    font-size: 10.5pt;
+    color: #0f172a;
+  }
+
+  .no-print,
+  .no-print *,
+  header.site-header,
+  footer.site-footer,
+  .print-toolbar,
+  .print-drawer,
+  .exam-toolbar,
+  .interactive-only,
+  .skip-link {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-doc-hidden {
+    display: block !important;
+  }
+
+  .app-main {
+    margin: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .container-editorial {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .print-document {
+    display: block !important;
+  }
+
+  .print-document .paper-sheet {
+    width: auto !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    font-size: 10.5pt;
+  }
+
+  .print-document.print-scale-large .paper-sheet {
+    font-size: 12pt;
+  }
+
+  .print-document .paper-sheet + .paper-sheet,
+  .print-document .sheet + .sheet {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .question-block,
+  .diagram-container,
+  .diagram-frame,
+  .solution-block,
+  .answer-key-block,
+  .print-avoid-break,
+  .tier-banner,
+  .cover-instructions {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .page-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .omr-bubble,
+  .choice-bubble {
+    border-color: #0f172a !important;
+  }
+
+  .paper-sheet,
+  .paper-sheet * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-document .katex {
+    font-size: 1.02em;
+  }
+
+  .print-document .katex-display {
+    margin: 0.45em 0;
+  }
+
+  .print-document .diagram-frame {
+    max-width: 3.2in;
+  }
+
+  .print-document .print-masthead {
+    border-bottom: 1.5pt solid #0f172a;
+    padding-bottom: 4pt;
+    margin-bottom: 10pt;
+  }
+
+  .print-document .print-masthead h1 {
+    font-size: 18pt;
+    letter-spacing: -0.01em;
+  }
+
+  .print-document .print-question {
+    page-break-inside: avoid;
+  }
+
+  /* AMC-style two-column body. */
+  .layout-amc .questions-columns {
+    column-count: 2;
+    column-gap: 0.32in;
+    column-rule: 0.5pt solid #cbd5e1;
+  }
+
+  .layout-amc .question-block {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .layout-kangaroo .choice-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2pt 6pt;
+  }
+
+  .layout-moems .question-block,
+  .layout-noetic .question-block,
+  .layout-imc .question-block,
+  .layout-purple-comet .question-block {
+    page-break-inside: avoid;
+  }
+
+  .papersheet-footer {
+    margin-top: 10pt;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 3pt;
+    font-size: 7.5pt;
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Reference sheets print alone, without application chrome. */
+@media print {
+  .theory-page .theory-nonprint {
+    display: none !important;
+  }
+
+  .theory-page .theory-reference {
+    display: block !important;
+    border: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .theory-page .theory-reference .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6pt 18pt;
+  }
+
+  .theory-page .theory-reference table {
+    width: 100%;
+  }
+
+  .progress-page .progress-nonprint {
+    display: none !important;
+  }
+}

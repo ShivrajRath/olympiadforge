@@ -1,0 +1,604 @@
+{
+  "id": "math-kangaroo-grade-1-2-paper-07",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-1-2",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grades 1–2",
+  "gradeLabel": "Grades 1–2",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G12-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Mateo has some shells. After adding $4$ more, Mateo has $14$. How many did Mateo start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "10",
+        "4",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $14 - 4 = 10$. Mateo started with $10$ shells."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}5 & 1 & 9 & 6 \\\\ 2 & 1 & 6 & 7 \\\\ 6 & 3 & 4 & 7 \\\\ 3 & 5 & 4 & 3\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "26",
+        "20",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the entries of row $2$: $2 + 1 + 6 + 7 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "19",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $3$ colors there are $3$ shapes: $3\\times 3 = 9$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Felix starts with $12$ marbles and gives $6$ away. How many marbles are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "6",
+        "8",
+        "16",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Subtract the number given away: $12 - 6 = 6$. There are $6$ left."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $5$ rows, with $6$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "31",
+        "24",
+        "15",
+        "35"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $5$ rows of $6$ squares: $5\\times 6 = 30$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: heptagon or triangle?",
+      "answerType": "mcq5",
+      "choices": [
+        "They have the same number of sides",
+        "square",
+        "heptagon",
+        "pentagon",
+        "triangle"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A heptagon has $7$ sides and a triangle has $3$ sides. The heptagon has more sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              5,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "13",
+        "6.5",
+        "26",
+        "36"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Count the shaded unit squares. There are $13$ of them, so the area is $13$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $1$ to $8$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "6",
+        "4",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List the even numbers from $1$ to $8$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $4$, then adds $6$. If the input is $6$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "28",
+        "30",
+        "40",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "First multiply: $4\\times 6 = 24$. Then add: $24 + 6 = 30$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Mateo has $3$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Mateo make?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3",
+        "5",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $3$ shirts there are $2$ choices of trousers: $3\\times 2 = 6$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Simple deduction",
+      "stemLatex": "Omar has a dog. Tessa does not have a cat. Omar, Tessa, and Felix have one pet each: a dog, a cat, and a bird. What pet does Felix have?",
+      "answerType": "mcq5",
+      "choices": [
+        "cat",
+        "None of these",
+        "bird",
+        "dog",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Omar has the dog. The remaining pets are the cat and the bird. Tessa does not have the cat, so Tessa has the bird and Felix has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Tessa has $5$ shirts and $3$ pairs of trousers. How many different shirt-and-trouser outfits can Tessa make?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "25",
+        "15",
+        "8",
+        "30"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $5$ shirts there are $3$ choices of trousers: $5\\times 3 = 15$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Sofia has $128$ cards and gives one quarter of them away. How many does Sofia give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "16",
+        "32",
+        "34",
+        "31"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Split $128$ into 4 equal groups: $128\\div 4 = 32$. Sofia gives away $32$ cards."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $552$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "498",
+        "500",
+        "5",
+        "499",
+        "1000"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The digit in the hundreds place is $5$. Its value is $5 \\times 100 = 500$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Repeating patterns",
+      "stemLatex": "A pattern repeats \\text{square}, \\text{circle}, \\text{square}, \\text{circle}, \\text{square}, \\text{circle}, $\\ldots$ What shape comes next?",
+      "answerType": "mcq5",
+      "choices": [
+        "circle",
+        "None of these",
+        "triangle",
+        "star",
+        "square"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The repeating unit is “square, circle”. The shown sequence ends after square, circle, square, circle, square, circle, so the next shape is square."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $2,\\ 8,\\ 14,\\ 20,\\ 26, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "31",
+        "26",
+        "42",
+        "30"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $26 + 6 = 32$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Noah has $2$ shirts and $3$ pairs of trousers. How many different shirt-and-trouser outfits can Noah make?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "12",
+        "6",
+        "8",
+        "16"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $2$ shirts there are $3$ choices of trousers: $2\\times 3 = 6$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $2$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "20",
+        "8",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $2$ colors there are $5$ shapes: $2\\times 5 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $20,\\ 30,\\ 40,\\ 50$. If the pattern continues by adding $10$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "62",
+        "60",
+        "50",
+        "59"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each term is $10$ more than the one before. The last term is $50$, so the next is $50 + 10 = 60$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a octagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "16",
+        "7",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a octagon has $8$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: square or octagon?",
+      "answerType": "mcq5",
+      "choices": [
+        "octagon",
+        "They have the same number of sides",
+        "square",
+        "triangle",
+        "pentagon"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A square has $4$ sides and a octagon has $8$ sides. The octagon has more sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 3,
+          "shaded": [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "20",
+        "11",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Count the shaded unit squares. There are $10$ of them, so the area is $10$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 10,\\ 13,\\ 16,\\ 19, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "24",
+        "23",
+        "22",
+        "32"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $19 + 3 = 22$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-07-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $583$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "5000",
+        "500",
+        "498",
+        "510",
+        "501"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The digit in the hundreds place is $5$. Its value is $5 \\times 100 = 500$."
+    }
+  ]
+}

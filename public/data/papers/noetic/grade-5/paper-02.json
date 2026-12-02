@@ -1,0 +1,338 @@
+{
+  "id": "noetic-grade-5-paper-02",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $8$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{8}{16} = 1/2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 18$.",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Divide both sides by $2$: $x = 18\\div 2 = 9$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{5} + 7^{14}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{5}$ ends in $7$ and $7^{14}$ ends in $9$. Their sum ends in $(7 + 9) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 0
+        },
+        "caption": "The clock reads 8:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 0\\cdot 0.5 = 240^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $5$ cm long and $4$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(5+4) = 18$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $6x + 9 = 63$.",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Subtract $9$ from both sides: $6x = 54$. Divide by $6$: $x = 9$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Lina finished before Kenji; Amara finished before Lina; Zara finished before Amara. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Zara",
+      "solutionLatex": "Chain the clues: Zara finished before Amara, who finished before Lina, who finished before Kenji. The order is Zara, Amara, Lina, Kenji. Zara finished first."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $114$ km at an average speed of $38$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "hours",
+      "solutionLatex": "Use $t=d/r$: $114\\div 38 = 3$ hours."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $2^2 = 4$. Remaining area: $36 - 4 = 32$ cm²."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $2$. The result is $20$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $20\\div 2 = 10$. Then subtract $3$: $10 - 3 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $4$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $4^2 = 16$. The cube’s surface area is $6\\cdot 16 = 96$ cm²."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $11$ heads and $28$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "If all $11$ animals were chickens, there would be $2\\cdot 11 = 22$ legs. The extra $6$ legs come in pairs from rabbits, so there are $3$ rabbits and $8$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{7} + 2^{9}$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{7}$ ends in $8$ and $2^{9}$ ends in $2$. Their sum ends in $(8 + 2) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{8}{10}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "0.8",
+      "acceptedAliases": [
+        "4/5"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $8\\div 10 = 0.8$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $35$ is divided by $4$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "$4\\times 8 = 32$, and $35 - 32 = 3$. So the quotient is $8$ with remainder $3$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $4$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "4/9",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $4$ favorable outcomes out of $9$ equally likely marbles, so the probability is $\\frac{4}{9} = 4/9$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100110_2$?",
+      "answerType": "integer",
+      "correctAnswer": "38",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 38$."
+    },
+    {
+      "id": "noetic-grade-5-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $32$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    }
+  ]
+}

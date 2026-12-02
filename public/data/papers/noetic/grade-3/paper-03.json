@@ -1,0 +1,385 @@
+{
+  "id": "noetic-grade-3-paper-03",
+  "olympiadId": "noetic",
+  "gradeId": "grade-3",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G3-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-3-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a nonagon have?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a nonagon has $9$ sides."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $2$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 2\\times 1 = 10$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Mateo finished before Tessa; Ivan finished before Mateo; Elif finished before Ivan. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Elif",
+      "solutionLatex": "Chain the clues: Elif finished before Ivan, who finished before Mateo, who finished before Tessa. The order is Elif, Ivan, Mateo, Tessa. Elif finished first."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $24$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $24\\div 3 = 8$. The three integers are $7, 8, 9$, so the largest is $9$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $2$, then adds $9$. If the input is $4$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "First multiply: $2\\times 4 = 8$. Then add: $8 + 9 = 17$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $3$. If the output is $63$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Reverse the operations. Subtract first: $63 - 3 = 60$. Then divide by $6$: $60\\div 6 = 10$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 4,
+          "shaded": [
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $18$ of them, so the area is $18$ square units."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $185$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "solutionLatex": "The digit in the hundreds place is $1$. Its value is $1 \\times 100 = 100$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $4$ identical apples balance $20$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "20"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "apples",
+      "solutionLatex": "If $4$ apples balance $20$ stars, one apple balances $20\\div 4 = 5$ stars."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $662$?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the digits: $6 + 6 + 2 = 14$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Tessa finished before Hugo; Noah finished before Tessa; Nina finished before Noah. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Nina",
+      "solutionLatex": "Chain the clues: Nina finished before Noah, who finished before Tessa, who finished before Hugo. The order is Nina, Noah, Tessa, Hugo. Nina finished first."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $386$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "300",
+      "solutionLatex": "The digit in the hundreds place is $3$. Its value is $3 \\times 100 = 300$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 3 = 12$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $6x = 60$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Divide both sides by $6$: $x = 60\\div 6 = 10$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Sunday. What day of the week will it be $27$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Saturday",
+      "solutionLatex": "Reduce the offset modulo $7$: $27\\equiv 6 \\pmod 7$. Moving $6$ days forward from Sunday lands on Saturday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $6$. If the input is $5$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "31",
+      "solutionLatex": "First multiply: $5\\times 5 = 25$. Then add: $25 + 6 = 31$."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $3$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $3$ independent choices, there are $2^{3} = 8$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $9:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 9,
+          "minute": 30
+        },
+        "caption": "The clock reads 9:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "105",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $9\\cdot 30 + 30\\cdot 0.5 = 285^\\circ$. The smaller difference is $105^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-3-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $16$ cm long and $13$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(16+13) = 58$ cm."
+    }
+  ]
+}

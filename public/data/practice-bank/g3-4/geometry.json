@@ -1,0 +1,768 @@
+{
+  "gradeBand": "g3-4",
+  "topic": "geometry",
+  "problems": [
+    {
+      "id": "practice-g3-4-geometry-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a isosceles triangle (not equilateral) have?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Fold the shape so that the two halves match. A isosceles triangle (not equilateral) has $1$ such fold lines."
+    },
+    {
+      "id": "practice-g3-4-geometry-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a rectangle have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a rectangle is a right angle. A rectangle has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "practice-g3-4-geometry-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $44$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "121",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $44\\div 4 = 11$ cm. The area is $11^2 = 121$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "practice-g3-4-geometry-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $4:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 4,
+          "minute": 30
+        },
+        "caption": "The clock reads 4:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $4\\cdot 30 + 30\\cdot 0.5 = 135^\\circ$. The smaller difference is $45^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $32$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $32\\div 4 = 8$ cm. The area is $8^2 = 64$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "practice-g3-4-geometry-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $10$ of them, so the area is $10$ square units."
+    },
+    {
+      "id": "practice-g3-4-geometry-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $6$ units by $3$ units. Its perimeter is $2(6+3) = 18$ units."
+    },
+    {
+      "id": "practice-g3-4-geometry-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Fold the shape so that the two halves match. A square has $4$ such fold lines."
+    },
+    {
+      "id": "practice-g3-4-geometry-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $12$ cm and width $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $12\\times 6 = 72$ cm²."
+    },
+    {
+      "id": "practice-g3-4-geometry-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 30
+        },
+        "caption": "The clock reads 3:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "75",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 30\\cdot 0.5 = 105^\\circ$. The smaller difference is $75^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $6$ cm long and $4$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(6+4) = 20$ cm."
+    },
+    {
+      "id": "practice-g3-4-geometry-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 0
+        },
+        "caption": "The clock reads 8:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 0\\cdot 0.5 = 240^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $9$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(9+5) = 28$ cm."
+    },
+    {
+      "id": "practice-g3-4-geometry-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $15$ cm long and $6$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(15+6) = 42$ cm."
+    },
+    {
+      "id": "practice-g3-4-geometry-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 0
+        },
+        "caption": "The clock reads 10:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 0\\cdot 0.5 = 300^\\circ$. The smaller difference is $60^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $2:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 2,
+          "minute": 0
+        },
+        "caption": "The clock reads 2:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "59",
+        "30",
+        "60",
+        "62"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $2\\cdot 30 + 0\\cdot 0.5 = 60^\\circ$. The smaller difference is $60^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a square have?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "4",
+        "8",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Every corner of a square is a right angle. A square has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "practice-g3-4-geometry-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 0
+        },
+        "caption": "The clock reads 3:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "91",
+        "100",
+        "89",
+        "90",
+        "270"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 0\\cdot 0.5 = 90^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular pentagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "3",
+        "10",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular pentagon has $5$ such fold lines."
+    },
+    {
+      "id": "practice-g3-4-geometry-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 30
+        },
+        "caption": "The clock reads 5:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "345",
+        "14",
+        "13",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 30\\cdot 0.5 = 165^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 0
+        },
+        "caption": "The clock reads 6:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "179",
+        "360",
+        "181",
+        "190",
+        "180"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 0\\cdot 0.5 = 180^\\circ$. The smaller difference is $180^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g3-4-geometry-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $20$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "12.5",
+        "23",
+        "25",
+        "35",
+        "27"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each side is $20\\div 4 = 5$ cm. The area is $5^2 = 25$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "practice-g3-4-geometry-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a hexagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "6",
+        "4",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a hexagon has $6$ sides."
+    },
+    {
+      "id": "practice-g3-4-geometry-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $16$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "224",
+        "111",
+        "128",
+        "112"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area of a rectangle is length times width: $16\\times 7 = 112$ cm²."
+    },
+    {
+      "id": "practice-g3-4-geometry-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $7$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "12",
+        "23",
+        "34",
+        "25"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(7+5) = 24$ cm."
+    },
+    {
+      "id": "practice-g3-4-geometry-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $11$ cm and width $3$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "43",
+        "34",
+        "14",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $11\\times 3 = 33$ cm²."
+    },
+    {
+      "id": "practice-g3-4-geometry-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 4,
+          "shaded": [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "7",
+        "14",
+        "16",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Count the shaded unit squares. There are $14$ of them, so the area is $14$ square units."
+    },
+    {
+      "id": "practice-g3-4-geometry-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a octagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "9",
+        "7",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a octagon has $8$ sides."
+    },
+    {
+      "id": "practice-g3-4-geometry-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $11$ cm long and $9$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "42",
+        "80",
+        "40",
+        "38"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(11+9) = 40$ cm."
+    },
+    {
+      "id": "practice-g3-4-geometry-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 0
+        },
+        "caption": "The clock reads 5:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "148",
+        "75",
+        "160",
+        "150",
+        "30"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 0\\cdot 0.5 = 150^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

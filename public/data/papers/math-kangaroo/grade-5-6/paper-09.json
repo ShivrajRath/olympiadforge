@@ -1,0 +1,683 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-09",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $10$ odd numbers is added to the even number $28$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither",
+        "even",
+        "None of these",
+        "odd",
+        "Both"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $5$ cm and width $2$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "15",
+        "11",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $5\\times 2 = 10$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $3, 6, 9, \\ldots$ with common difference $3$. What is the $15th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "55",
+        "42",
+        "48",
+        "46"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $3 + 14\\cdot 3 = 45$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "65",
+        "55",
+        "27.5",
+        "110",
+        "57"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $3^2 = 9$. Remaining area: $64 - 9 = 55$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "74",
+        "128",
+        "12",
+        "64",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $3$ positions has $4$ independent choices, so the number of codes is $4^{3} = 64$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Kenji, Sofia, and Priya each have a different pet: a dog, a cat, or a rabbit. Kenji has the dog. Sofia does not have the cat. Priya does not have the dog. What pet does Priya have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "None of these",
+        "rabbit",
+        "dog",
+        "cat"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Kenji has the dog. The cat and rabbit remain for Sofia and Priya. Since Sofia does not have the cat, Sofia has the rabbit and Priya has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $138^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "222",
+        "90",
+        "52",
+        "41"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 138 = 42^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $48$. How old is the sister?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "12",
+        "10",
+        "13",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 48$. Thus $s = 12$ and the brother is $36$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $5.9 + 6.5$.",
+      "answerType": "mcq5",
+      "choices": [
+        "12.4",
+        "24.8",
+        "12.5",
+        "10.4",
+        "38.4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Line up the decimal points and add: $5.9 + 6.5 = 12.4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $8$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "512",
+        "266",
+        "256",
+        "16",
+        "255"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $8$ independent choices, there are $2^{8} = 256$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $3$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "29",
+        "9",
+        "27",
+        "54"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Volume of a cube is $s^3$: $3^3 = 27$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $34\\square0$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "-2",
+        "2",
+        "-1",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $3400$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $140$ is divided by $9$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "15",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "$9\\times 15 = 135$, and $140 - 135 = 5$. So the quotient is $15$ with remainder $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $18$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "18"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "4.5",
+        "19",
+        "9",
+        "18",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $18\\div 2 = 9$ weights."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $2$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "4/5",
+        "1/5",
+        "1/2",
+        "1/6",
+        "0/5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $2$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{2}{10} = 1/5$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $1, 7, 13, \\ldots$ with common difference $6$. What is the $11th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "67",
+        "63",
+        "122",
+        "30.5",
+        "61"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $1 + 10\\cdot 6 = 61$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $30$. Three of the numbers are $10$, $28$, and $27$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "53",
+        "30",
+        "27.5",
+        "55",
+        "56"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The four numbers must have total $4\\cdot 30 = 120$. The three known numbers sum to $65$, so the fourth is $120 - 65 = 55$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "40",
+        "19",
+        "21",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $3$ of the $6$ positions show heads: $\\binom{6}{3} = 20$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $80$ cm² and width $8$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "11",
+        "10",
+        "9",
+        "88"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Since area is length times width, the length is $80\\div 8 = 10$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{10}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "3",
+        "0"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The units digits of powers of $8$ repeat in a cycle. Since $10 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $16$ heads and $40$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "6",
+        "13",
+        "16",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "If all $16$ animals were chickens, there would be $2\\cdot 16 = 32$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $12$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $1:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 1,
+          "minute": 30
+        },
+        "caption": "The clock reads 1:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "134",
+        "135",
+        "225",
+        "133",
+        "45"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $1\\cdot 30 + 30\\cdot 0.5 = 45^\\circ$. The smaller difference is $135^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 12$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Divide both sides by $3$: $x = 12\\div 3 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "54",
+        "53",
+        "66",
+        "55",
+        "110"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $24$ cm and height $3$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "35",
+        "46",
+        "72",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 24\\cdot 3 = 36$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $24$ cm and height $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "144",
+        "143",
+        "288",
+        "145",
+        "154"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 24\\cdot 12 = 144$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "12",
+        "15",
+        "11",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $28$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "140",
+        "14",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $28 = 2^{2} \\cdot 7^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $54$ and $30$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3",
+        "12",
+        "84",
+        "270"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $54 = 2^{1} \\cdot 3^{3}$ and $30 = 2^{1} \\cdot 3^{1} \\cdot 5^{1}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-09-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{15}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1.5",
+        "6",
+        "3",
+        "13",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $15 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $3$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    }
+  ]
+}

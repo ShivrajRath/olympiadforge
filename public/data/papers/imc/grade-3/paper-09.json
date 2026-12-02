@@ -1,0 +1,295 @@
+{
+  "id": "imc-grade-3-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-3",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G3-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-3-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $4$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 4\\times 2 = 40$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $4$ cm and width $2$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $4\\times 2 = 8$ cm²."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $667$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "The digit in the hundreds place is $6$. Its value is $6 \\times 100 = 600$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 9,
+          "rightOnly": 5,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "Add the three regions: $9 + 5 + 5 = 19$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a hexagon have?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a hexagon has $6$ sides."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $34$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Sunday",
+      "solutionLatex": "Reduce the offset modulo $7$: $34\\equiv 6 \\pmod 7$. Moving $6$ days forward from Monday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $79$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$6\\times 13 = 78$, and $79 - 78 = 1$. So the quotient is $13$ with remainder $1$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{1}{2}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "0.5",
+      "acceptedAliases": [
+        "1/2"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $1\\div 2 = 0.5$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{2}{2}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "1",
+      "acceptedAliases": [
+        "1"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $2\\div 2 = 1$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $8$. If the input is $6$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "solutionLatex": "First multiply: $3\\times 6 = 18$. Then add: $18 + 8 = 26$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $67\\square0$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $5$, giving $6750$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{10}{5}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2",
+      "acceptedAliases": [
+        "2"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $10\\div 5 = 2$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $7$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $60$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "If all $7$ coins were $5$-cent coins, the value would be $35$ cents. The extra $25$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $5$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a square has $4$ sides."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $3$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Multiply the choices for each part of the order: $3\\times 2\\times 3 = 18$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $3$ odd numbers is added to the even number $10$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $3$. The result is $30$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $30\\div 3 = 10$. Then subtract $7$: $10 - 7 = 3$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $12\\div 4 = 3$ cm. The area is $3^2 = 9$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $992$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "The digit in the tens place is $9$. Its value is $9 \\times 10 = 90$."
+    },
+    {
+      "id": "imc-grade-3-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $5$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 5\\times 3 = 90$."
+    }
+  ]
+}

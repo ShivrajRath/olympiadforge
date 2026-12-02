@@ -1,0 +1,308 @@
+{
+  "id": "noetic-grade-3-paper-06",
+  "olympiadId": "noetic",
+  "gradeId": "grade-3",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G3-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-3-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $80$ is divided by $7$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "$7\\times 11 = 77$, and $80 - 77 = 3$. So the quotient is $11$ with remainder $3$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Sofia has $6$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Sofia make?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $6$ shirts there are $4$ choices of trousers: $6\\times 4 = 24$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Ava has $21$ stickers. Ava gives $\\frac{1}{3}$ of them to a friend. How many stickers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "stickers",
+      "solutionLatex": "Divide the collection into $3$ equal groups: $21\\div 3 = 7$. Take $1$ of those groups: $1\\times 7 = 7$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 30
+        },
+        "caption": "The clock reads 6:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 30\\cdot 0.5 = 195^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $11$ to $22$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "List the odd numbers from $11$ to $22$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $4,\\ 8,\\ 12,\\ 16,\\ 20, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $20 + 4 = 24$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $9:10$ and arrives at $9:30$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $9:10$ to $9:30$ is $20$ minutes."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $5$ identical apples balance $15$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "apples",
+      "solutionLatex": "If $5$ apples balance $15$ stars, one apple balances $15\\div 5 = 3$ stars."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $85$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "unitLabel": "remainder",
+      "solutionLatex": "$6\\times 14 = 84$, and $85 - 84 = 1$. So the quotient is $14$ with remainder $1$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 3 = 24$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $455$?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the digits: $4 + 5 + 5 = 14$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Noah finished before Ivan; Omar finished before Noah; Ava finished before Omar. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "Chain the clues: Ava finished before Omar, who finished before Noah, who finished before Ivan. The order is Ava, Omar, Noah, Ivan. Ava finished first."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a hexagon have?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a hexagon has $6$ sides."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Ravi has some pencils. After adding $9$ more, Ravi has $30$. How many did Ravi start with?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "pencils",
+      "solutionLatex": "Work backwards: $30 - 9 = 21$. Ravi started with $21$ pencils."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:00$ and arrives at $8:40$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:00$ to $8:40$ is $40$ minutes."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Zara is $12$ years old. How old will Zara be in $7$ years?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "Add the years that pass: $12 + 7 = 19$."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $48$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "144",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $48\\div 4 = 12$ cm. The area is $12^2 = 144$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-3-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a equilateral triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "Fold the shape so that the two halves match. A equilateral triangle has $3$ such fold lines."
+    }
+  ]
+}

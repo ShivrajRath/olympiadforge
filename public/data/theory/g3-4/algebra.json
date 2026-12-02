@@ -1,0 +1,85 @@
+{
+  "id": "g3-4-algebra",
+  "gradeBand": "g3-4",
+  "topic": "algebra",
+  "title": "Sequences, Equations & Fractions",
+  "tagline": "Undo operations and keep both sides equal.",
+  "readingMinutes": 7,
+  "overview": "A sequence is a rule in disguise; an equation is a balance. Fraction-of-a-quantity problems connect division to multiplication and prepare the way for ratios and percent.",
+  "sections": [
+    {
+      "heading": "Sequences",
+      "body": [
+        "In $5,9,13,17,\\ldots$ the difference is $4$, so the next term is $21$. In $2,6,18,54,\\ldots$ each term is multiplied by $3$.",
+        "Compare consecutive terms: a constant difference signals an arithmetic pattern; a constant ratio signals a geometric one."
+      ]
+    },
+    {
+      "heading": "Equations as balances",
+      "body": [
+        "To solve $3x=27$, divide both sides by $3$: $x=9$. To solve $x+8=15$, subtract $8$: $x=7$.",
+        "Perform the inverse operation on both sides. Check the solution by substituting it back into the original equation."
+      ]
+    },
+    {
+      "heading": "Fractions of a quantity",
+      "body": [
+        "To find $\\frac{2}{3}$ of $18$, divide into $3$ equal groups: $18\\div3=6$ per group, then take $2$ groups: $2\\times6=12$.",
+        "The denominator tells how many equal groups; the numerator tells how many groups to take."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "One-step equation",
+      "latex": "ax=b \\Rightarrow x=\\frac{b}{a}"
+    },
+    {
+      "label": "Balance equation",
+      "latex": "x+b=c \\Rightarrow x=c-b"
+    },
+    {
+      "label": "Fraction of a quantity",
+      "latex": "\\frac{a}{b}\\text{ of }N = N\\div b\\times a"
+    },
+    {
+      "label": "Arithmetic sequence",
+      "latex": "a,\\ a+d,\\ a+2d,\\ldots"
+    },
+    {
+      "label": "Decimal place value",
+      "latex": "0.7=\\frac{7}{10},\\quad 0.25=\\frac{25}{100}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Solve $4x=32$.",
+      "hints": [
+        "What operation undoes multiplication by 4?",
+        "Divide both sides by 4."
+      ],
+      "solutionLatex": "$x=32\\div4=8$. Check: $4\\times8=32$."
+    },
+    {
+      "promptLatex": "What is $\\frac{3}{5}$ of $40$?",
+      "hints": [
+        "Divide 40 into 5 equal groups.",
+        "Then take 3 of those groups."
+      ],
+      "solutionLatex": "$40\\div5=8$ per group, and $3\\times8=24$. So $\\frac{3}{5}$ of $40$ is $24$."
+    },
+    {
+      "promptLatex": "A pattern begins $7,12,17,22,\\ldots$. What is the next term?",
+      "hints": [
+        "Find the difference between consecutive terms.",
+        "$12-7=5$."
+      ],
+      "solutionLatex": "The pattern adds $5$ each time, so the next term is $22+5=27$."
+    }
+  ],
+  "pitfalls": [
+    "Do not add the numerator and denominator when taking a fraction of a quantity; divide by the denominator first.",
+    "An equation stays balanced only if the same operation is applied to both sides.",
+    "A sequence with only two terms can fit many rules; prefer the simplest rule supported by the data."
+  ]
+}

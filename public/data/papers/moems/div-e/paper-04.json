@@ -1,0 +1,91 @@
+{
+  "id": "moems-div-e-paper-04",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-04-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $21$ to $187$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The smallest square at least $21$ is $5^2 = 25$, and the largest at most $187$ is $13^2 = 169$. The square roots run from $5$ to $13$, giving $9$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "moems-div-e-paper-04-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $36$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "After the first removal, $36 - \\frac{36}{2} = 18$ remain. After the second, $18 - \\frac{18}{3} = 12$ remain. Equivalently, $36\\cdot\\frac{1}{2}\\cdot\\frac{2}{3} = 12$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "moems-div-e-paper-04-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "For each of the $3$ colors there are $3$ shapes: $3\\times 3 = 9$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "moems-div-e-paper-04-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $5$ cm and width $2$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $5\\times 2 = 10$ cm²."
+    },
+    {
+      "id": "moems-div-e-paper-04-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{HEAR} \\\\ + \\text{THOSE} \\\\ + \\text{THREE} \\\\ \\hline \\text{CHEERS}\\end{array}$$ What is the value of $\\text{THREE}$?",
+      "answerType": "integer",
+      "correctAnswer": "62577",
+      "solutionLatex": "The consistent assignment is $\\text{A}=8,\\ \\text{C}=1,\\ \\text{E}=7,\\ \\text{H}=2,\\ \\text{O}=3,\\ \\text{R}=5,\\ \\text{S}=9,\\ \\text{T}=6$. The addition is $2785 + 62397 + 62577=127759$, so the value of THREE is $62577$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

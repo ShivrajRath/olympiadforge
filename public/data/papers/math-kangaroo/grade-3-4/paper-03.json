@@ -1,0 +1,594 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-03",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $476$, what is the value of the digit in the tens place?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "68",
+        "69",
+        "476",
+        "72"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The digit in the tens place is $7$. Its value is $7 \\times 10 = 70$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $15$ cm long and $4$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "60",
+        "38",
+        "39",
+        "19"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(15+4) = 38$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $8$, then multiply by $4$. The result is $88$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "7",
+        "15",
+        "14",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $88\\div 4 = 22$. Then subtract $8$: $22 - 8 = 14$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $8$ odd numbers is added to the even number $32$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "even",
+        "odd",
+        "Both",
+        "Neither",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $3$ sandwiches, $4$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "36",
+        "18",
+        "39",
+        "72"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Multiply the choices for each part of the order: $3\\times 4\\times 3 = 36$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $890$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "400",
+        "1600",
+        "810",
+        "802",
+        "800"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The digit in the hundreds place is $8$. Its value is $8 \\times 100 = 800$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 2 coins and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "142",
+        "16",
+        "145",
+        "144",
+        "288"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The coins contribute $2^{2} = 4$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $4\\times 36 = 144$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $6$ to $13$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "14",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List the even numbers from $6$ to $13$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $8$ cm and width $6$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "46",
+        "48",
+        "47",
+        "49"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a rectangle is length times width: $8\\times 6 = 48$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $63$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "23",
+        "22",
+        "32",
+        "20"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The middle integer is the average: $63\\div 3 = 21$. The three integers are $20, 21, 22$, so the largest is $22$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $4$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "25",
+        "23",
+        "48",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 4\\times 3 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $727\\square$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "2",
+        "12",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $2$, giving $7272$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Tessa has some cards. After adding $12$ more, Tessa has $21$. How many did Tessa start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "4.5",
+        "18",
+        "9",
+        "19"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Work backwards: $21 - 12 = 9$. Tessa started with $9$ cards."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Leo is $11$ years old. How old will Leo be in $2$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "12",
+        "9",
+        "6.5",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the years that pass: $11 + 2 = 13$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "76",
+        "91",
+        "80",
+        "78",
+        "169"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{13}{10}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "1.3",
+        "-0.7",
+        "130",
+        "3.3",
+        "0.3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide the numerator by the denominator: $13\\div 10 = 1.3$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "20",
+        "10",
+        "22",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Count the shaded unit squares. There are $20$ of them, so the area is $20$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 4,
+          "both": 3
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "17",
+        "28",
+        "19",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the three regions: $11 + 4 + 3 = 18$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Jonas has $6$ shells. Jonas gives $\\frac{2}{3}$ of them to a friend. How many shells does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "6",
+        "3",
+        "14",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the collection into $3$ equal groups: $6\\div 3 = 2$. Take $2$ of those groups: $2\\times 2 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $5,\\ 9,\\ 13,\\ 17,\\ 21, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "21",
+        "25",
+        "23",
+        "12.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $21 + 4 = 25$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $44$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "242",
+        "123",
+        "60.5",
+        "121"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each side is $44\\div 4 = 11$ cm. The area is $11^2 = 121$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $48$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "144",
+        "12",
+        "576",
+        "146"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each side is $48\\div 4 = 12$ cm. The area is $12^2 = 144$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $16$ cm long and $9$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "100",
+        "48",
+        "60",
+        "50",
+        "49"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(16+9) = 50$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-03-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $4$? $$\\begin{array}{cccc}7 & 4 & 7 & 2 \\\\ 8 & 3 & 8 & 4 \\\\ 2 & 9 & 6 & 7 \\\\ 6 & 2 & 8 & 9\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "12.5",
+        "26",
+        "23",
+        "25",
+        "50"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the entries of row $4$: $6 + 2 + 8 + 9 = 25$."
+    }
+  ]
+}

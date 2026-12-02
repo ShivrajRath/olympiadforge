@@ -1,0 +1,750 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-01",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-01",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $15$ to $86$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "5",
+        "12",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The smallest square at least $15$ is $4^2 = 16$, and the largest at most $86$ is $9^2 = 81$. The square roots run from $4$ to $9$, giving $6$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $20$ km/h for $5$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "mcq5",
+      "choices": [
+        "102",
+        "100",
+        "200",
+        "4",
+        "99"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Distance is rate times time: $20\\times 5 = 100$ km."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $44^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -132.01042240995554
+            ]
+          ],
+          "angleLabels": [
+            "44°",
+            "68°",
+            "68°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "68",
+        "66",
+        "136",
+        "44"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-44}{2} = 68^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100101_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "47",
+        "39",
+        "37",
+        "74"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 37$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $3$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "53",
+        "27",
+        "55",
+        "54"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The net has $6$ squares, each of area $3^2 = 9$. The cube’s surface area is $6\\cdot 9 = 54$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $7$ cm and $8$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "6.5",
+        "13",
+        "23",
+        "14",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The third side $c$ must satisfy $|7-8| < c < 7+8$, so $1 < c < 15$. The integer values are $2$ through $14$, giving $13$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/2",
+        "8/9",
+        "7/9",
+        "7/10",
+        "6/9"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $7$ favorable outcomes out of $9$ equally likely marbles, so the probability is $\\frac{7}{9} = 7/9$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 2,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "5",
+        "10",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The rectangle is $2$ units by $3$ units. Its perimeter is $2(2+3) = 10$ units."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 10,
+          "rightOnly": 3,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "15",
+        "8",
+        "20",
+        "16"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $10 + 5 = 15$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $35\\square9$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "2",
+        "11",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $3519$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $26$ is divided by $4$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "0",
+        "12",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$4\\times 6 = 24$, and $26 - 24 = 2$. So the quotient is $6$ with remainder $2$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $45$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "45"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "11",
+        "45",
+        "10",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $45\\div 5 = 9$ weights."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "4",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $4$. If the output is $26$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "9",
+        "5.5",
+        "10",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reverse the operations. Subtract first: $26 - 4 = 22$. Then divide by $2$: $22\\div 2 = 11$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $58^\\circ$ and $78^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              209.08288008098333,
+              -121.59251655371537
+            ]
+          ],
+          "angleLabels": [
+            "58°",
+            "78°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "88",
+        "90",
+        "45",
+        "46"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 58 - 78 = 44^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $4$ cm and $10$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "5",
+        "14",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|4-10| < c < 4+10$, so $6 < c < 14$. The integer values are $7$ through $13$, giving $7$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $12$ heads and $34$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If all $12$ animals were chickens, there would be $2\\cdot 12 = 24$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{10} + 9^{14}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "2",
+        "24",
+        "3",
+        "0"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{10}$ ends in $1$ and $9^{14}$ ends in $1$. Their sum ends in $(1 + 1) \\bmod 10 = 2$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "10",
+        "2.5",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $5, 8, 11, \\ldots$ with common difference $3$. What is the $9th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "58",
+        "39",
+        "30",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $5 + 8\\cdot 3 = 29$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "99",
+        "28",
+        "37",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $74$ and its reversal is $47$. Their difference is $74 - 47 = 27$, which also equals $9(7 - 4) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $10$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "45",
+        "47",
+        "90",
+        "22.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{10}{2} = 45$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Leo, Hugo, and Ava each have a different pet: a dog, a cat, or a rabbit. Leo has the dog. Hugo does not have the cat. Ava does not have the dog. What pet does Ava have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "cat",
+        "rabbit",
+        "dog",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Leo has the dog. The cat and rabbit remain for Hugo and Ava. Since Hugo does not have the cat, Hugo has the rabbit and Ava has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/2",
+        "1/2",
+        "3/5",
+        "4/5",
+        "6/5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $3$ favorable outcomes out of $5$ equally likely marbles, so the probability is $\\frac{3}{5} = 3/5$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $11:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 11,
+          "minute": 0
+        },
+        "caption": "The clock reads 11:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "15",
+        "40",
+        "32",
+        "60"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $11\\cdot 30 + 0\\cdot 0.5 = 330^\\circ$. The smaller difference is $30^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Wednesday. What day of the week will it be $47$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Thursday",
+        "Tuesday",
+        "Monday",
+        "None of these",
+        "Wednesday"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce the offset modulo $7$: $47\\equiv 5 \\pmod 7$. Moving $5$ days forward from Wednesday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $2$. If the output is $29$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "8",
+        "9",
+        "10",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reverse the operations. Subtract first: $29 - 2 = 27$. Then divide by $3$: $27\\div 3 = 9$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $3x + 2 = 8$.",
+      "answerType": "mcq5",
+      "choices": [
+        "2.67",
+        "3.33",
+        "1",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Subtract $2$ from both sides: $3x = 6$. Divide by $3$: $x = 2$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 30
+        },
+        "caption": "The clock reads 5:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "13",
+        "15",
+        "30",
+        "25"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 30\\cdot 0.5 = 165^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-01-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $168$ km at an average speed of $42$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "10.5",
+        "6",
+        "8",
+        "7056"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $t=d/r$: $168\\div 42 = 4$ hours."
+    }
+  ]
+}

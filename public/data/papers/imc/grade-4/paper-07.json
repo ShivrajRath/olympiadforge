@@ -1,0 +1,289 @@
+{
+  "id": "imc-grade-4-paper-07",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $96$ and $84$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Factor both numbers and take the shared factors: $96 = 2^{5} \\cdot 3^{1}$ and $84 = 2^{2} \\cdot 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Choose which $2$ of the $5$ positions show heads: $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Nina has some marbles. After adding $11$ more, Nina has $17$. How many did Nina start with?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Work backwards: $17 - 11 = 6$. Nina started with $6$ marbles."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $5x = 30$.",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Divide both sides by $5$: $x = 30\\div 5 = 6$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $4$ identical apples balance $8$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "8"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "If $4$ apples balance $8$ stars, one apple balances $8\\div 4 = 2$ stars."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are even; one is not. Which number is the odd one out? $43,\\ 40,\\ 30,\\ 54$",
+      "answerType": "integer",
+      "correctAnswer": "43",
+      "solutionLatex": "The numbers $30, 54, 40$ are all even. The number $43$ is not, so it is the odd one out."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Mia is $8$ years old. How old will Mia be in $3$ years?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Add the years that pass: $8 + 3 = 11$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{52}{20}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2.6",
+      "acceptedAliases": [
+        "13/5"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $52\\div 20 = 2.6$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $8$ odd numbers is added to the even number $26$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $14$ cm long and $3$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(14+3) = 34$ cm."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $20$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $20\\div 4 = 5$ cm. The area is $5^2 = 25$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a rectangle have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a rectangle is a right angle. A rectangle has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $3$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 3\\times 3 = 45$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $5$ to $13$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List the odd numbers from $5$ to $13$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Ravi finished before Elif; Omar finished before Ravi; Mateo finished before Omar. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Mateo",
+      "solutionLatex": "Chain the clues: Mateo finished before Omar, who finished before Ravi, who finished before Elif. The order is Mateo, Omar, Ravi, Elif. Mateo finished first."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $48$?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $48 = 2^{4} \\cdot 3^{1}$. Their greatest common divisor is $24$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a rectangle (not a square) have?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Fold the shape so that the two halves match. A rectangle (not a square) has $2$ such fold lines."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $77\\square0$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $7700$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-4-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    }
+  ]
+}

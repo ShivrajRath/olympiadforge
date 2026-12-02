@@ -1,0 +1,530 @@
+{
+  "gradeBand": "g5-6",
+  "topic": "logic",
+  "problems": [
+    {
+      "id": "practice-g5-6-logic-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Lina, Omar, and Zara each have a different pet: a dog, a cat, or a rabbit. Lina has the dog. Omar does not have the cat. Zara does not have the dog. What pet does Zara have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Lina has the dog. The cat and rabbit remain for Omar and Zara. Since Omar does not have the cat, Omar has the rabbit and Zara has the cat."
+    },
+    {
+      "id": "practice-g5-6-logic-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}2 & 7 & 6 \\\\ 9 & 5 & ? \\\\ 4 & 3 & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $1$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "practice-g5-6-logic-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $34$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "practice-g5-6-logic-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mia says: “Both Ava and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "If Mia were truthful, then Mia would be a liar, a contradiction. So Mia is a liar. The statement “both Ava and I are liars” is therefore false. Since Mia is a liar, Ava must not be a liar, so Ava is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "practice-g5-6-logic-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:15$ and arrives at $8:55$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:15$ to $8:55$ is $40$ minutes."
+    },
+    {
+      "id": "practice-g5-6-logic-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $38$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $11$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g5-6-logic-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $7:15$ and arrives at $8:35$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $7:15$ to $8:35$ is $80$ minutes."
+    },
+    {
+      "id": "practice-g5-6-logic-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $4$. The result is $32$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $32\\div 4 = 8$. Then subtract $4$: $8 - 4 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "practice-g5-6-logic-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $13$ heads and $44$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "If all $13$ animals were chickens, there would be $2\\cdot 13 = 26$ legs. The extra $18$ legs come in pairs from rabbits, so there are $9$ rabbits and $4$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g5-6-logic-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $6$ odd numbers is added to the even number $38$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "practice-g5-6-logic-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $53$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Friday",
+      "solutionLatex": "Reduce the offset modulo $7$: $53\\equiv 4 \\pmod 7$. Moving $4$ days forward from Monday lands on Friday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $32$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Monday",
+      "solutionLatex": "Reduce the offset modulo $7$: $32\\equiv 4 \\pmod 7$. Moving $4$ days forward from Thursday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mateo says: “Both Nina and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Nina",
+      "solutionLatex": "If Mateo were truthful, then Mateo would be a liar, a contradiction. So Mateo is a liar. The statement “both Nina and I are liars” is therefore false. Since Mateo is a liar, Nina must not be a liar, so Nina is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "practice-g5-6-logic-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $35$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "35"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $35\\div 5 = 7$ weights."
+    },
+    {
+      "id": "practice-g5-6-logic-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $39$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Friday",
+      "solutionLatex": "Reduce the offset modulo $7$: $39\\equiv 4 \\pmod 7$. Moving $4$ days forward from Monday lands on Friday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Ravi finished before Jonas; Mateo finished before Ravi; Priya finished before Mateo. Who finished first?",
+      "answerType": "mcq5",
+      "choices": [
+        "Priya",
+        "Mateo",
+        "Jonas",
+        "Ravi",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Chain the clues: Priya finished before Mateo, who finished before Ravi, who finished before Jonas. The order is Priya, Mateo, Ravi, Jonas. Priya finished first."
+    },
+    {
+      "id": "practice-g5-6-logic-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $29$ years old and his son is $7$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "30",
+        "7.5",
+        "13",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let $x$ be the number of years. Then $29+x = 2(7+x)$. Solving gives $x = 29 - 2\\cdot 7 = 15$. Check: $44$ and $22$, and $22\\cdot 2 = 44$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "practice-g5-6-logic-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Tessa finished before Mateo; Hugo finished before Tessa; Nina finished before Hugo. Who finished first?",
+      "answerType": "mcq5",
+      "choices": [
+        "Hugo",
+        "Mateo",
+        "Tessa",
+        "None of these",
+        "Nina"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Chain the clues: Nina finished before Hugo, who finished before Tessa, who finished before Mateo. The order is Nina, Hugo, Tessa, Mateo. Nina finished first."
+    },
+    {
+      "id": "practice-g5-6-logic-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $9$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $75$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "7",
+        "12",
+        "16",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If all $9$ coins were $5$-cent coins, the value would be $45$ cents. The extra $30$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $6$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "practice-g5-6-logic-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Friday. What day of the week will it be $59$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Saturday",
+        "Monday",
+        "None of these",
+        "Friday",
+        "Sunday"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce the offset modulo $7$: $59\\equiv 3 \\pmod 7$. Moving $3$ days forward from Friday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $30$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "odd",
+        "Both",
+        "even",
+        "Neither",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "practice-g5-6-logic-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Wednesday. What day of the week will it be $39$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Tuesday",
+        "Sunday",
+        "Thursday",
+        "Monday",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce the offset modulo $7$: $39\\equiv 4 \\pmod 7$. Moving $4$ days forward from Wednesday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $19$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Tuesday",
+        "None of these",
+        "Monday",
+        "Saturday",
+        "Thursday"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reduce the offset modulo $7$: $19\\equiv 5 \\pmod 7$. Moving $5$ days forward from Thursday lands on Tuesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $3$. The result is $33$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "11",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $33\\div 3 = 11$. Then subtract $7$: $11 - 7 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "practice-g5-6-logic-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $10$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "10"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "6",
+        "2",
+        "2.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $10\\div 2 = 5$ weights."
+    },
+    {
+      "id": "practice-g5-6-logic-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Amara, Lina, and Priya each have a different pet: a dog, a cat, or a rabbit. Amara has the dog. Lina does not have the cat. Priya does not have the dog. What pet does Priya have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "cat",
+        "rabbit",
+        "None of these",
+        "dog"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Amara has the dog. The cat and rabbit remain for Lina and Priya. Since Lina does not have the cat, Lina has the rabbit and Priya has the cat."
+    },
+    {
+      "id": "practice-g5-6-logic-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Noah says: “Both Hugo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are truth-tellers",
+        "Hugo",
+        "Neither is a truth-teller",
+        "Both are liars",
+        "Noah"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If Noah were truthful, then Noah would be a liar, a contradiction. So Noah is a liar. The statement “both Hugo and I are liars” is therefore false. Since Noah is a liar, Hugo must not be a liar, so Hugo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "practice-g5-6-logic-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $9$, then multiply by $4$. The result is $92$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "7",
+        "83",
+        "15",
+        "14"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $92\\div 4 = 23$. Then subtract $9$: $23 - 9 = 14$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "practice-g5-6-logic-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $40$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Saturday",
+        "Friday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce the offset modulo $7$: $40\\equiv 5 \\pmod 7$. Moving $5$ days forward from Tuesday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g5-6-logic-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $4$ identical bags on the left and $36$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "36"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "18",
+        "36",
+        "4",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide both sides by $4$: one bag balances $36\\div 4 = 9$ weights."
+    }
+  ]
+}

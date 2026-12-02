@@ -1,0 +1,568 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $15$ cm and width $5$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "77",
+        "150",
+        "40",
+        "73",
+        "75"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area of a rectangle is length times width: $15\\times 5 = 75$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $839$, what is the value of the digit in the tens place?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "839",
+        "3",
+        "31",
+        "30"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The digit in the tens place is $3$. Its value is $3 \\times 10 = 30$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $60$ and $60$?",
+      "answerType": "mcq5",
+      "choices": [
+        "59",
+        "70",
+        "1",
+        "60",
+        "61"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $60 = 2^{2} \\cdot 3^{1} \\cdot 5^{1}$ and $60 = 2^{2} \\cdot 3^{1} \\cdot 5^{1}$. Their greatest common divisor is $60$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $2$. If the output is $29$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "4.5",
+        "27",
+        "18",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reverse the operations. Subtract first: $29 - 2 = 27$. Then divide by $3$: $27\\div 3 = 9$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $17$ cm long and $13$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "58",
+        "60",
+        "120",
+        "59",
+        "221"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(17+13) = 60$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $11:40$ and arrives at $12:00$. How many minutes does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "5",
+        "22",
+        "720",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "From $11:40$ to $12:00$ is $20$ minutes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $6x = 36$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "7",
+        "36",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide both sides by $6$: $x = 36\\div 6 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $28$ and $14$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "15",
+        "16",
+        "1",
+        "14"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $28 = 2^{2} \\cdot 7^{1}$ and $14 = 2^{1} \\cdot 7^{1}$. Their greatest common divisor is $14$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $12$ cm and width $4$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "16",
+        "32",
+        "49",
+        "47"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $12\\times 4 = 48$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $10:10$ and arrives at $10:55$. How many minutes does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "55",
+        "47",
+        "90",
+        "44"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "From $10:10$ to $10:55$ is $45$ minutes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $110$?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "0",
+        "12",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the digits: $1 + 1 + 0 = 2$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $6x = 30$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "11",
+        "5",
+        "4",
+        "2.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Divide both sides by $6$: $x = 30\\div 6 = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Hugo has $3$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Hugo make?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "16",
+        "25",
+        "18",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $3$ shirts there are $5$ choices of trousers: $3\\times 5 = 15$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a pentagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "5",
+        "15",
+        "3",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a pentagon has $5$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $4$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "40",
+        "39",
+        "42",
+        "20"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 4\\times 2 = 40$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $5$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 5,
+          "shaded": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "9",
+        "30",
+        "10",
+        "4.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Count the shaded unit squares. There are $9$ of them, so the area is $9$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $29$ is divided by $4$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "0.5",
+        "2",
+        "0",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$4\\times 7 = 28$, and $29 - 28 = 1$. So the quotient is $7$ with remainder $1$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Lina is taller than Mateo. Mateo is taller than Amara. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Amara",
+        "Lina",
+        "Cannot be determined",
+        "Mateo",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Order the heights: Lina > Mateo > Amara. Therefore Lina is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 4,
+          "shaded": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "5",
+        "2.5",
+        "3",
+        "15"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Count the shaded unit squares. There are $5$ of them, so the area is $5$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "28",
+        "30",
+        "31",
+        "40"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $6$ colors there are $5$ shapes: $6\\times 5 = 30$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "110",
+        "65",
+        "55",
+        "27.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Lina has some stickers. After adding $3$ more, Lina has $16$. How many did Lina start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "6.5",
+        "13",
+        "12",
+        "23",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $16 - 3 = 13$. Lina started with $13$ stickers."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $7$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "21",
+        "49",
+        "23",
+        "10.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $7$ people shakes $6$ hands, but every handshake is counted twice. The total is $\\frac{7\\cdot 6}{2} = 21$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Noah has some cards. After adding $11$ more, Noah has $36$. How many did Noah start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "25",
+        "47",
+        "26",
+        "50"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $36 - 11 = 25$. Noah started with $25$ cards."
+    }
+  ]
+}

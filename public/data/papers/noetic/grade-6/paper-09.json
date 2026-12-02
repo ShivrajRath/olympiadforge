@@ -1,0 +1,327 @@
+{
+  "id": "noetic-grade-6-paper-09",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $7$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $55$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $7$ coins were $5$-cent coins, the value would be $35$ cents. The extra $20$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $4$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $63$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $63\\div 9 = 7$ cm."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $8$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "8"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $8\\div 2 = 4$ weights."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $21$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "21"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $21\\div 3 = 7$ weights."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $9:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 9,
+          "minute": 0
+        },
+        "caption": "The clock reads 9:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $9\\cdot 30 + 0\\cdot 0.5 = 270^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $256$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $256 - \\frac{256}{4} = 192$ remain. After the second, $192 - \\frac{192}{2} = 96$ remain. Equivalently, $256\\cdot\\frac{3}{4}\\cdot\\frac{1}{2} = 96$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $5$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(5+2) = 14$ cm."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $16$. Three of the numbers are $10$, $19$, and $16$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "The four numbers must have total $4\\cdot 16 = 64$. The three known numbers sum to $45$, so the fourth is $64 - 45 = 19$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{4}{2}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2",
+      "acceptedAliases": [
+        "2"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $4\\div 2 = 2$."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111111_2$?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 63$."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $96$ cm² and width $8$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $96\\div 8 = 12$ cm."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $55$ is divided by $4$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "$4\\times 13 = 52$, and $55 - 52 = 3$. So the quotient is $13$ with remainder $3$."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $16$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $16 - \\frac{16}{2} = 8$ remain. After the second, $8 - \\frac{8}{2} = 4$ remain. Equivalently, $16\\cdot\\frac{1}{2}\\cdot\\frac{1}{2} = 4$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $10100_2$?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 20$."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "1296",
+      "unitLabel": "units",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $9$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{9}{2} = 36$."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $4$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{4} = 70$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $8$ and $14$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $8 = 2^{3}$ and $14 = 2^{1} \\cdot 7^{1}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-6-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $33$ years old and his son is $10$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $33+x = 2(10+x)$. Solving gives $x = 33 - 2\\cdot 10 = 13$. Check: $46$ and $23$, and $23\\cdot 2 = 46$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    }
+  ]
+}

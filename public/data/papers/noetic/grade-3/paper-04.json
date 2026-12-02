@@ -1,0 +1,348 @@
+{
+  "id": "noetic-grade-3-paper-04",
+  "olympiadId": "noetic",
+  "gradeId": "grade-3",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G3-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-3-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $108$ and $24$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $108 = 2^{2} \\cdot 3^{3}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $15$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $100$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $15$ coins were $5$-cent coins, the value would be $75$ cents. The extra $25$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $5$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Lina has $40$ pencils. Lina gives $\\frac{7}{8}$ of them to a friend. How many pencils does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "unitLabel": "pencils",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $40\\div 8 = 5$. Take $7$ of those groups: $7\\times 5 = 35$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Nina has $25$ shells. Nina gives $\\frac{2}{5}$ of them to a friend. How many shells does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "shells",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $25\\div 5 = 5$. Take $2$ of those groups: $2\\times 5 = 10$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $3$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 3\\times 2 = 30$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $10$ and $40$?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $10 = 2^{1} \\cdot 5^{1}$ and $40 = 2^{3} \\cdot 5^{1}$. Their greatest common divisor is $10$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 1 = 8$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $2$, then multiply by $2$. The result is $12$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $12\\div 2 = 6$. Then subtract $2$: $6 - 2 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}3 & 8 & 2 & 3 \\\\ 2 & 7 & 2 & 6 \\\\ 5 & 4 & 4 & 2 \\\\ 8 & 7 & 5 & 8\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $2$: $2 + 7 + 2 + 6 = 17$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Noah is $8$ years old. How old will Noah be in $7$ years?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Add the years that pass: $8 + 7 = 15$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 3,
+          "shaded": [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $10$ of them, so the area is $10$ square units."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are even; one is not. Which number is the odd one out? $46,\\ 24,\\ 13,\\ 22$",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "The numbers $22, 46, 24$ are all even. The number $13$ is not, so it is the odd one out."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 0
+        },
+        "caption": "The clock reads 6:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "180",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 0\\cdot 0.5 = 180^\\circ$. The smaller difference is $180^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "students",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $47$ is divided by $4$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "$4\\times 11 = 44$, and $47 - 44 = 3$. So the quotient is $11$ with remainder $3$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $7$ cm and width $5$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $7\\times 5 = 35$ cm²."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $4,\\ 7,\\ 10,\\ 13,\\ 16, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "The pattern grows by $3$ each time. The next term is $16 + 3 = 19$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $40$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $40\\div 4 = 10$ cm. The area is $10^2 = 100$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $5$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 5\\times 2 = 20$."
+    },
+    {
+      "id": "noetic-grade-3-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $45$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $45\\div 3 = 15$. The three integers are $14, 15, 16$, so the smallest is $14$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    }
+  ]
+}

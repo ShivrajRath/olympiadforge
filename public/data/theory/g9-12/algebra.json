@@ -1,0 +1,90 @@
+{
+  "id": "g9-12-algebra",
+  "gradeBand": "g9-12",
+  "topic": "algebra",
+  "title": "Functions, Polynomials & Series",
+  "tagline": "Recognize the form and the work collapses.",
+  "readingMinutes": 10,
+  "overview": "Algebra at the top of the school ladder is about structure: the quadratic formula and Vieta, exponent and logarithm laws, and series that telescope or pair. Recognition is worth more than computation.",
+  "sections": [
+    {
+      "heading": "Quadratics and Vieta",
+      "body": [
+        "For $ax^2+bx+c=0$, the roots are $\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$. The discriminant $b^2-4ac$ determines whether there are two, one, or no real roots.",
+        "Vieta’s formulas give the sum and product of roots directly: $r_1+r_2=-b/a$, $r_1r_2=c/a$. They are often faster than solving."
+      ]
+    },
+    {
+      "heading": "Exponents and logarithms",
+      "body": [
+        "Logarithms undo exponentials: $\\log_b(b^x)=x$ and $b^{\\log_b x}=x$. The laws $\\log(xy)=\\log x+\\log y$ and $\\log(x^r)=r\\log x$ turn products into sums.",
+        "When bases match, exponential equations reduce to equations of exponents. When they do not, logarithms or a common base can help."
+      ]
+    },
+    {
+      "heading": "Series and telescoping",
+      "body": [
+        "An arithmetic series pairs terms; a geometric series has a constant ratio. The finite geometric sum is $a\\frac{1-r^n}{1-r}$ for $r\\ne1$.",
+        "A telescoping sum cancels because each term splits into a difference: $\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}$."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Quadratic formula",
+      "latex": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+    },
+    {
+      "label": "Discriminant",
+      "latex": "\\Delta=b^2-4ac"
+    },
+    {
+      "label": "Vieta",
+      "latex": "r_1+r_2=-\\frac ba,\\quad r_1r_2=\\frac ca"
+    },
+    {
+      "label": "Logarithm laws",
+      "latex": "\\log(xy)=\\log x+\\log y,\\quad \\log(x^r)=r\\log x"
+    },
+    {
+      "label": "Geometric sum",
+      "latex": "S_n=a\\frac{1-r^n}{1-r}\\quad(r\\ne1)"
+    },
+    {
+      "label": "Telescoping",
+      "latex": "\\frac{1}{k(k+1)}=\\frac1k-\\frac1{k+1}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "What are the sum and product of the roots of $2x^2-7x+3=0$?",
+      "hints": [
+        "Identify a, b, c.",
+        "Use Vieta’s formulas."
+      ],
+      "solutionLatex": "Here $a=2$, $b=-7$, $c=3$. The sum is $-b/a=7/2$ and the product is $c/a=3/2$."
+    },
+    {
+      "promptLatex": "Solve $2^x=32$.",
+      "hints": [
+        "Write 32 as a power of 2.",
+        "$32=2^5$."
+      ],
+      "solutionLatex": "$2^x=2^5$, so $x=5$."
+    },
+    {
+      "promptLatex": "Compute $\\displaystyle\\sum_{k=1}^{9}\\frac{1}{k(k+1)}$.",
+      "hints": [
+        "Split each term into a difference.",
+        "Write out the first few terms and notice the cancellation."
+      ],
+      "solutionLatex": "The sum telescopes to $1-\\frac{1}{10}=\\frac{9}{10}$.",
+      "trick": "Partial fractions turn a sum of fractions into a difference of two lists."
+    }
+  ],
+  "pitfalls": [
+    "The discriminant tells you the number of real roots, not the roots themselves.",
+    "The sum of roots is $-b/a$; forgetting the negative sign is a classic error.",
+    "Logarithm laws do not distribute over addition: $\\log(x+y)\\ne\\log x+\\log y$."
+  ]
+}

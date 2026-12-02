@@ -1,0 +1,544 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-05",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-05",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a equilateral triangle have?",
+      "answerType": "mcq5",
+      "choices": [
+        "1.5",
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fold the shape so that the two halves match. A equilateral triangle has $3$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $3$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "12",
+        "24",
+        "22",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 3\\times 2 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "130",
+        "129",
+        "128",
+        "127",
+        "138"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $7$. If the input is $8$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "23.5",
+        "57",
+        "47",
+        "49"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "First multiply: $5\\times 8 = 40$. Then add: $40 + 7 = 47$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $3$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 4,
+          "shaded": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "3.5",
+        "14",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Count the shaded unit squares. There are $7$ of them, so the area is $7$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $485$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "34",
+        "15",
+        "8.5",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the digits: $4 + 8 + 5 = 17$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $5$ identical apples balance $25$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "25"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "5",
+        "7",
+        "3",
+        "30"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If $5$ apples balance $25$ stars, one apple balances $25\\div 5 = 5$ stars."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $69$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "23",
+        "24",
+        "22",
+        "26"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The middle integer is the average: $69\\div 3 = 23$. The three integers are $22, 23, 24$, so the largest is $24$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 2 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "23",
+        "12",
+        "24",
+        "26",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The coins contribute $2^{2} = 4$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $4\\times 6 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $14$ cm long and $4$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "36",
+        "72",
+        "46",
+        "37"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(14+4) = 36$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $13$ cm long and $8$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "52",
+        "104",
+        "40",
+        "21"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(13+8) = 42$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Hugo has some stickers. After adding $13$ more, Hugo has $19$. How many did Hugo start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Work backwards: $19 - 13 = 6$. Hugo started with $6$ stickers."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Ava has $4$ shirts and $3$ pairs of trousers. How many different shirt-and-trouser outfits can Ava make?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "16",
+        "11",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $4$ shirts there are $3$ choices of trousers: $4\\times 3 = 12$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Jonas is taller than Ava. Ava is taller than Mia. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Jonas",
+        "None of these",
+        "Mia",
+        "Cannot be determined",
+        "Ava"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Order the heights: Jonas > Ava > Mia. Therefore Jonas is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $71$ is divided by $5$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "1",
+        "5",
+        "0",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "$5\\times 14 = 70$, and $71 - 70 = 1$. So the quotient is $14$ with remainder $1$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $57$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "36",
+        "20",
+        "28",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The middle integer is the average: $57\\div 3 = 19$. The three integers are $18, 19, 20$, so the smallest is $18$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Mia has some marbles. After adding $3$ more, Mia has $24$. How many did Mia start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "42",
+        "21",
+        "10.5",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Work backwards: $24 - 3 = 21$. Mia started with $21$ marbles."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $8$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "257",
+        "254",
+        "266",
+        "512",
+        "256"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $8$ independent choices, there are $2^{8} = 256$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $24$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "37",
+        "38",
+        "36",
+        "144"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each side is $24\\div 4 = 6$ cm. The area is $6^2 = 36$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $21$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Saturday",
+        "Sunday",
+        "None of these",
+        "Thursday",
+        "Friday"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce the offset modulo $7$: $21\\equiv 0 \\pmod 7$. Moving $0$ days forward from Thursday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $40$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "200",
+        "40",
+        "102",
+        "50",
+        "100"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each side is $40\\div 4 = 10$ cm. The area is $10^2 = 100$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Jonas has $45$ stickers. Jonas gives $\\frac{2}{5}$ of them to a friend. How many stickers does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "18",
+        "9",
+        "27",
+        "22.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $45\\div 5 = 9$. Take $2$ of those groups: $2\\times 9 = 18$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $7x = 49$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "7",
+        "9",
+        "14",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide both sides by $7$: $x = 49\\div 7 = 7$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-05-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $48$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "34",
+        "17",
+        "18",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The middle integer is the average: $48\\div 3 = 16$. The three integers are $15, 16, 17$, so the largest is $17$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    }
+  ]
+}

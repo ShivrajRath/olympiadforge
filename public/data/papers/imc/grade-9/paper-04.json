@@ -1,0 +1,319 @@
+{
+  "id": "imc-grade-9-paper-04",
+  "olympiadId": "imc",
+  "gradeId": "grade-9",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grade 9",
+  "gradeLabel": "Grade 9",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G9-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-9-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, 1)$ and $(6, 5)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            7
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 5,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                1
+              ],
+              "to": [
+                6,
+                5
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $8$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 8$. The smallest such $w$ is $2$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 1x^2 - 3x + 2$, what is $f(-2)$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Substitute $x=-2$: $1(-2)^2 - 3(-2) + 2 = 4 + 6 + 2 = 12$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $46\\cdot 37$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reduce each factor first: $46\\equiv 7 \\pmod{13}$ and $37\\equiv 11 \\pmod{13}$. Then $46\\cdot 37 \\equiv 7\\cdot 11 = 77 \\equiv 12 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $3$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{3}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{21}\\right\\rfloor = 26 + 11 - 3 = 34$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $9$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "5/18",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $9$ or more gives $10$ favorable pairs, so the probability is $\\frac{10}{36} = 5/18$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $6$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+6) = 22$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $36$ tickets. Adult tickets cost $\\$10$ each and child tickets cost $\\$7$ each. The total revenue is $\\$303$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "Let $c$ be the number of child tickets and $36-c$ the number of adult tickets. Then $7c + 10(36-c) = 303$. Solving gives $c = 19$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $3$ fair six-sided dice are rolled?",
+      "answerType": "decimal",
+      "correctAnswer": "10.5",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $3$ dice have expected sum $3\\cdot 3.5 = 10.5$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{7}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $7 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $8$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $15$ and $35$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Factor both numbers and take the shared factors: $15 = 3^{1} \\cdot 5^{1}$ and $35 = 5^{1} \\cdot 7^{1}$. Their greatest common divisor is $5$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Ivan says: “Both Sofia and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Sofia",
+      "solutionLatex": "If Ivan were truthful, then Ivan would be a liar, a contradiction. So Ivan is a liar. The statement “both Sofia and I are liars” is therefore false. Since Ivan is a liar, Sofia must not be a liar, so Sofia is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $20$ is divided between two people in the ratio $3:2$. How much does the person with the larger share receive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The ratio has $3+2=5$ equal parts, so each part is $20\\div 5 = 4$. The larger share is $3\\times 4 = 12$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $5$ and $12$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 5^2 + 12^2 = 25 + 144 = 169$, so $c = 13$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $12$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "24π",
+      "acceptedAliases": [
+        "24 pi"
+      ],
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 12 = 24π$ cm."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $10$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "160",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $10\\cdot 16 = 160$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $8!$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8 \\bmod 13 = 7$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "imc-grade-9-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 + 5x - 14 = 0$. What is the larger root?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Factor: $(x + 7)(x - 2) = 0$. The roots are $-7$ and $2$; the larger is $2$."
+    }
+  ]
+}

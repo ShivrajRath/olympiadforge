@@ -1,0 +1,375 @@
+{
+  "id": "imc-grade-4-paper-01",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $764$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "The digit in the tens place is $6$. Its value is $6 \\times 10 = 60$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $8$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "256",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $8$ independent choices, there are $2^{8} = 256$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Ivan is taller than Jonas. Jonas is taller than Mateo. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Ivan",
+      "solutionLatex": "Order the heights: Ivan > Jonas > Mateo. Therefore Ivan is the tallest."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $12$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The middle integer is the average: $12\\div 3 = 4$. The three integers are $3, 4, 5$, so the smallest is $3$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $7:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 7,
+          "minute": 30
+        },
+        "caption": "The clock reads 7:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $7\\cdot 30 + 30\\cdot 0.5 = 225^\\circ$. The smaller difference is $45^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 3 coins and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "288",
+      "solutionLatex": "The coins contribute $2^{3} = 8$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $8\\times 36 = 288$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a square is a right angle. A square has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ava is $10$ years old. How old will Ava be in $2$ years?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Add the years that pass: $10 + 2 = 12$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $2$. If the input is $3$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "First multiply: $3\\times 3 = 9$. Then add: $9 + 2 = 11$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $6$ to $16$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List the odd numbers from $6$ to $16$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $882\\square$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $0$, giving $8820$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 6,
+          "rightOnly": 12,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "solutionLatex": "Add the three regions: $6 + 12 + 5 = 23$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Leo has $56$ coins. Leo gives $\\frac{5}{8}$ of them to a friend. How many coins does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $56\\div 8 = 7$. Take $5$ of those groups: $5\\times 7 = 35$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $30$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 3,
+          "shaded": [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $14$ of them, so the area is $14$ square units."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ava is $9$ years old. How old will Ava be in $6$ years?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Add the years that pass: $9 + 6 = 15$."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $7$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $50$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If all $7$ coins were $5$-cent coins, the value would be $35$ cents. The extra $15$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $3$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $2$ identical apples balance $10$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "10"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "If $2$ apples balance $10$ stars, one apple balances $10\\div 2 = 5$ stars."
+    },
+    {
+      "id": "imc-grade-4-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $6$ cm and width $3$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $6\\times 3 = 18$ cm²."
+    }
+  ]
+}

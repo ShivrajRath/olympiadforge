@@ -1,0 +1,319 @@
+{
+  "id": "noetic-grade-7-paper-05",
+  "olympiadId": "noetic",
+  "gradeId": "grade-7",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G7-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-7-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $3$. The result is $42$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $42\\div 3 = 14$. Then subtract $7$: $14 - 7 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{18}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $18 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $20$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "coins",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 20$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $9$ cm and height $3$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $9\\times 3 = 27$ cm²."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $8$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "unitLabel": "ways",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $7$ people: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-8, 0)$ and $(-6, 4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            5
+          ],
+          "points": [
+            {
+              "x": -8,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": -6,
+              "y": 4,
+              "label": "B"
+            },
+            {
+              "x": -7,
+              "y": 2,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-7,2)",
+      "acceptedAliases": [
+        "-7, 2",
+        "-7,2"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-8+-6}{2}, \\frac{0+4}{2}\\right) = (-7, 2)$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $310\\square$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $3100$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $9$ cm. What is its surface area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "486",
+      "unitLabel": "cm²",
+      "solutionLatex": "A cube has $6$ square faces, each of area $9^2 = 81$. Total surface area: $6\\cdot 81 = 486$ cm²."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 12 = 32$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Subtract $12$ from both sides: $4x = 20$. Divide by $4$: $x = 5$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $3$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $6$ odd numbers is added to the even number $16$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $1$ and common ratio $2$. What is its $7th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 1\\cdot 2^{6} = 64$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 3x^2 - 4x - 5$, what is $f(3)$?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Substitute $x=3$: $3(3)^2 - 4(3) - 5 = 27 - 12 - 5 = 10$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $8$ cm and $11$ cm, and height $4$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "38",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{8+11}{2}\\cdot 4 = 38$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $8281$ have?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor: $8281 = 13^{2}\\cdot 7^{2}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $13$ and $2+1=3$ choices for $7$, so the number of divisors is $3\\cdot 3 = 9$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $4$?",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "solutionLatex": "List multiples of the larger number, $11$, and stop at the first one divisible by $4$. That value is $44$. Equivalently, $\\operatorname{lcm}(11,4) = \\frac{11\\cdot 4}{\\gcd(11,4)} = 44$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $40\\%$ of a number is $200$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "500",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{40}{100}N = 200$, so $N = 200\\cdot\\frac{100}{40} = 500$."
+    },
+    {
+      "id": "noetic-grade-7-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $2$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{4} = 15$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    }
+  ]
+}

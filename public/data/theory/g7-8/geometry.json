@@ -1,0 +1,90 @@
+{
+  "id": "g7-8-geometry",
+  "gradeBand": "g7-8",
+  "topic": "geometry",
+  "title": "Pythagoras, Similarity & Coordinates",
+  "tagline": "Turn lengths into equations.",
+  "readingMinutes": 9,
+  "overview": "Right triangles connect algebra to geometry through the Pythagorean theorem. Similarity scales lengths without changing angles, and coordinates turn geometric relationships into arithmetic.",
+  "sections": [
+    {
+      "heading": "The Pythagorean theorem",
+      "body": [
+        "In a right triangle with legs a and b and hypotenuse c, $a^2+b^2=c^2$. The hypotenuse is always the side opposite the right angle and is the longest side.",
+        "Recognize common triples and their multiples: 3–4–5, 5–12–13, 8–15–17, 7–24–25. Recognizing one can save a square root."
+      ]
+    },
+    {
+      "heading": "Similarity",
+      "body": [
+        "Similar triangles have equal corresponding angles and proportional corresponding sides. If the linear scale factor is k, perimeters scale by k and areas scale by $k^2$.",
+        "The AA criterion is usually enough: two equal angles force the third, so the triangles are similar."
+      ]
+    },
+    {
+      "heading": "Coordinates",
+      "body": [
+        "The distance between $(x_1,y_1)$ and $(x_2,y_2)$ is $\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$; the midpoint averages the coordinates.",
+        "The slope of a line is rise over run. Parallel lines have equal slopes; perpendicular slopes multiply to $-1$."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Pythagorean theorem",
+      "latex": "a^2+b^2=c^2"
+    },
+    {
+      "label": "Distance formula",
+      "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+    },
+    {
+      "label": "Midpoint",
+      "latex": "M=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)"
+    },
+    {
+      "label": "Slope",
+      "latex": "m=\\frac{y_2-y_1}{x_2-x_1}"
+    },
+    {
+      "label": "Similarity area ratio",
+      "latex": "\\frac{A_1}{A_2}=\\left(\\frac{s_1}{s_2}\\right)^2"
+    },
+    {
+      "label": "Polygon angle sum",
+      "latex": "(n-2)180^\\circ"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
+      "hints": [
+        "Use $a^2+b^2=c^2$.",
+        "$36+64=c^2$."
+      ],
+      "solutionLatex": "$c^2=36+64=100$, so $c=10$. This is a scaled 3–4–5 triangle."
+    },
+    {
+      "promptLatex": "Two similar triangles have corresponding sides in the ratio $2:5$. If the smaller area is $12$ cm², what is the larger area?",
+      "hints": [
+        "The area ratio is the square of the side ratio.",
+        "$(5/2)^2=25/4$."
+      ],
+      "solutionLatex": "The area ratio is $\\left(\\frac52\\right)^2=\\frac{25}{4}$, so the larger area is $12\\cdot\\frac{25}{4}=75$ cm².",
+      "trick": "Lengths scale by k, areas by k², volumes by k³."
+    },
+    {
+      "promptLatex": "What is the midpoint of $(2,5)$ and $(8,-1)$?",
+      "hints": [
+        "Average the x-coordinates.",
+        "Average the y-coordinates."
+      ],
+      "solutionLatex": "$\\left(\\frac{2+8}{2},\\frac{5+(-1)}{2}\\right)=(5,2)$."
+    }
+  ],
+  "pitfalls": [
+    "The hypotenuse is opposite the right angle; do not accidentally use a leg as c.",
+    "Similar figures have equal angles, not equal side lengths.",
+    "The distance formula is just Pythagoras applied to the horizontal and vertical changes."
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-06",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-06",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-2, 2)$ and $(4, 10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            11
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 4,
+              "y": 10,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -2,
+                2
+              ],
+              "to": [
+                4,
+                10
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "12",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "8",
+        "6",
+        "16",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $2$ up moves, for $4$ moves total. Choose the positions of the right moves: $\\binom{4}{2} = 6$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $1$ and common ratio $4$. What is its $4th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "62",
+        "65",
+        "64",
+        "256",
+        "74"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 1\\cdot 4^{3} = 64$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Omar, Jonas, and Felix each have a different pet: a dog, a cat, or a rabbit. Omar has the dog. Jonas does not have the cat. Felix does not have the dog. What pet does Felix have?",
+      "answerType": "mcq5",
+      "choices": [
+        "rabbit",
+        "Cannot be determined",
+        "None of these",
+        "cat",
+        "dog"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Omar has the dog. The cat and rabbit remain for Jonas and Felix. Since Jonas does not have the cat, Jonas has the rabbit and Felix has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "258",
+        "254",
+        "128",
+        "256",
+        "24"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $63$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "9",
+        "5",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Since area is length times width, the length is $63\\div 9 = 7$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-3, -2)$ and $(0, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            3
+          ],
+          "points": [
+            {
+              "x": -3,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -3,
+                -2
+              ],
+              "to": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "7",
+        "15",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $4459$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "18",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor: $4459 = 7^{3}\\cdot 13^{1}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $7$ and $1+1=2$ choices for $13$, so the number of divisors is $4\\cdot 2 = 8$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $33\\square5$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "7",
+        "6",
+        "3.5",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $7$, giving $3375$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}4 & 9 & 2 \\\\ 3 & 5 & 7 \\\\ 8 & ? & 6\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "3",
+        "0.5",
+        "0",
+        "-1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $1$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $5$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "white",
+        "black",
+        "It depends on the route",
+        "None of these",
+        "Neither colour"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $8$, then multiply by $4$. The result is $60$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "14",
+        "6",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $60\\div 4 = 15$. Then subtract $8$: $15 - 8 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $90$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "39",
+        "30",
+        "29",
+        "28",
+        "31"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The middle integer is the average: $90\\div 3 = 30$. The three integers are $29, 30, 31$, so the smallest is $29$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $3$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "58",
+        "30",
+        "61",
+        "60",
+        "59"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((3)-2)180 = 180^\\circ$. Each angle of the regular polygon is $180\\div 3 = 60^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $2$ cm, width $5$ cm, and height $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "18",
+        "20",
+        "22",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $2\\cdot 5\\cdot 2 = 20$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $5$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "18.5",
+        "37",
+        "35",
+        "38"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{5}\\right\\rfloor + \\left\\lfloor\\frac{80}{3}\\right\\rfloor - \\left\\lfloor\\frac{80}{15}\\right\\rfloor = 16 + 26 - 5 = 37$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $6$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3",
+        "4",
+        "12",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{6}{5} = 6$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $31$ tickets. Adult tickets cost $\\$13$ each and child tickets cost $\\$9$ each. The total revenue is $\\$355$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "10",
+        "12",
+        "14",
+        "11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let $c$ be the number of child tickets and $31-c$ the number of adult tickets. Then $9c + 13(31-c) = 355$. Solving gives $c = 12$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $8788$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "24",
+        "10",
+        "11",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor: $8788 = 2^{2}\\cdot 13^{3}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $2$ and $3+1=4$ choices for $13$, so the number of divisors is $3\\cdot 4 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/16",
+        "7/15",
+        "7/9",
+        "7/17",
+        "9/16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $7$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{7}{16} = 7/16$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$400$. Its price is increased by $10\\%$, and the new price is then decreased by $10\\%$. What is the final price?",
+      "answerType": "mcq5",
+      "choices": [
+        "396",
+        "394",
+        "198",
+        "406",
+        "397"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "After the increase: $400(1+10/100) = 440$. After the decrease: $440(1-10/100) = 396$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $5$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "73",
+        "74",
+        "72",
+        "108",
+        "144"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $5$-gon, each is $360\\div 5 = 72^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $3$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "52",
+        "54",
+        "108",
+        "53"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The net has $6$ squares, each of area $3^2 = 9$. The cube’s surface area is $6\\cdot 9 = 54$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{4}\\cdot 3^{6}}{3^{1}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "23",
+        "7",
+        "18",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $4 + 6 - 1 = 9$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 19, 26, \\ldots$ with common difference $7$. What is the $8th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "61",
+        "56",
+        "62",
+        "63",
+        "68"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 7\\cdot 7 = 61$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-3 < 2n + 0 < 11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "7",
+        "5",
+        "3.5",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Solve the inequality: $-3 - 0 < 2n < 11 - 0$. Dividing by $2$ gives an interval of length $\\frac{14}{2}$; counting the integers in it gives $7$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $6$ and $18$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "9",
+        "28",
+        "17",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List multiples of the larger number, $18$, and stop at the first one divisible by $6$. That value is $18$. Equivalently, $\\operatorname{lcm}(6,18) = \\frac{6\\cdot 18}{\\gcd(6,18)} = 18$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $2$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "53",
+        "27",
+        "51",
+        "55",
+        "54"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{2}\\right\\rfloor + \\left\\lfloor\\frac{80}{3}\\right\\rfloor - \\left\\lfloor\\frac{80}{6}\\right\\rfloor = 40 + 26 - 13 = 53$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $2$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "16",
+        "22",
+        "48",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The net has $6$ squares, each of area $2^2 = 4$. The cube’s surface area is $6\\cdot 4 = 24$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-06-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $39\\cdot 44$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "6",
+        "3",
+        "1",
+        "0.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce each factor first: $39\\equiv 4 \\pmod{5}$ and $44\\equiv 4 \\pmod{5}$. Then $39\\cdot 44 \\equiv 4\\cdot 4 = 16 \\equiv 1 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    }
+  ]
+}

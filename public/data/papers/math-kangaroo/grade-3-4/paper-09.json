@@ -1,0 +1,529 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-09",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $3$ odd numbers is added to the even number $34$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "odd",
+        "Neither",
+        "even",
+        "None of these",
+        "Both"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $66$ is divided by $5$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "0.5",
+        "11",
+        "1",
+        "2",
+        "0"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "$5\\times 13 = 65$, and $66 - 65 = 1$. So the quotient is $13$ with remainder $1$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "5",
+        "8",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $1.9 + 6.4$.",
+      "answerType": "mcq5",
+      "choices": [
+        "4.15",
+        "8.3",
+        "10.3",
+        "12.2",
+        "16.6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Line up the decimal points and add: $1.9 + 6.4 = 8.3$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "32",
+        "10",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $7:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 7,
+          "minute": 0
+        },
+        "caption": "The clock reads 7:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "151",
+        "150",
+        "149",
+        "160",
+        "300"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $7\\cdot 30 + 0\\cdot 0.5 = 210^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $4$ odd numbers is added to the even number $28$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Both",
+        "even",
+        "Neither",
+        "odd"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Sofia has $30$ erasers. Sofia gives $\\frac{3}{6}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "15",
+        "7.5",
+        "14",
+        "13"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $6$ equal groups: $30\\div 6 = 5$. Take $3$ of those groups: $3\\times 5 = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $85\\square7$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "6",
+        "7",
+        "14",
+        "17"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $7$, giving $8577$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Sofia has $6$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Sofia make?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "24",
+        "34",
+        "25",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each of the $6$ shirts there are $4$ choices of trousers: $6\\times 4 = 24$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $4$? $$\\begin{array}{cccc}8 & 2 & 8 & 7 \\\\ 2 & 3 & 1 & 2 \\\\ 4 & 9 & 1 & 7 \\\\ 3 & 4 & 6 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "7.5",
+        "13",
+        "15",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the entries of row $4$: $3 + 4 + 6 + 2 = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $26\\square8$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "8",
+        "4",
+        "0",
+        "2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $2628$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{3}{4}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "1.33",
+        "0.375",
+        "1.5",
+        "0.75"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the numerator by the denominator: $3\\div 4 = 0.75$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $4$ cm and width $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "64",
+        "42",
+        "36",
+        "32"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area of a rectangle is length times width: $4\\times 8 = 32$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $10$ cm long and $9$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "19",
+        "90",
+        "38",
+        "37"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(10+9) = 38$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $3,\\ 7,\\ 11,\\ 15,\\ 19, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "23",
+        "38",
+        "46",
+        "25"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $19 + 4 = 23$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $10$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "24",
+        "20",
+        "34",
+        "48"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(10+2) = 24$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $254\\square$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "1",
+        "0",
+        "2",
+        "0.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $2541$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $3$. If the output is $75$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "12",
+        "24",
+        "78",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reverse the operations. Subtract first: $75 - 3 = 72$. Then divide by $6$: $72\\div 6 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $11$ cm and width $4$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "44",
+        "88",
+        "54",
+        "55"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a rectangle is length times width: $11\\times 4 = 44$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $4$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "14",
+        "8",
+        "16",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 4\\times 1 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 3,
+          "shaded": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "14",
+        "8",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Count the shaded unit squares. There are $4$ of them, so the area is $4$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-09-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $56\\square6$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "2",
+        "11",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $1$, giving $5616$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    }
+  ]
+}

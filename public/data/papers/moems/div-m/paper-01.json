@@ -1,0 +1,125 @@
+{
+  "id": "moems-div-m-paper-01",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-01-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $25$ to $106$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The smallest square at least $25$ is $5^2 = 25$, and the largest at most $106$ is $10^2 = 100$. The square roots run from $5$ to $10$, giving $6$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "moems-div-m-paper-01-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $10\\%$ of a number is $70$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "700",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{10}{100}N = 70$, so $N = 70\\cdot\\frac{100}{10} = 700$."
+    },
+    {
+      "id": "moems-div-m-paper-01-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "252",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $5$ up moves, for $10$ moves total. Choose the positions of the right moves: $\\binom{10}{5} = 252$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "moems-div-m-paper-01-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 2,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $2$ units by $3$ units. Its perimeter is $2(2+3) = 10$ units."
+    },
+    {
+      "id": "moems-div-m-paper-01-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{SATURN} \\\\ + \\text{URANUS} \\\\ + \\text{NEPTUNE} \\\\ + \\text{PLUTO} \\\\ \\hline \\text{PLANETS}\\end{array}$$ What is the value of $\\text{PLUTO}$?",
+      "answerType": "integer",
+      "correctAnswer": "46578",
+      "solutionLatex": "The consistent assignment is $\\text{A}=2,\\ \\text{E}=9,\\ \\text{L}=6,\\ \\text{N}=3,\\ \\text{O}=8,\\ \\text{P}=4,\\ \\text{R}=0,\\ \\text{S}=1,\\ \\text{T}=7,\\ \\text{U}=5$. The addition is $127503 + 502351 + 3947539 + 46578=4623971$, so the value of PLUTO is $46578$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

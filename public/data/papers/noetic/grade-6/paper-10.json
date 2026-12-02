@@ -1,0 +1,413 @@
+{
+  "id": "noetic-grade-6-paper-10",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{11} + 9^{5}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{11}$ ends in $9$ and $9^{5}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "128",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $48$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $48 - \\frac{48}{2} = 24$ remain. After the second, $24 - \\frac{24}{2} = 12$ remain. Equivalently, $48\\cdot\\frac{1}{2}\\cdot\\frac{1}{2} = 12$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $36$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $14$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "14"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $14\\div 2 = 7$ weights."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $43$ is divided by $5$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "remainder",
+      "solutionLatex": "$5\\times 8 = 40$, and $43 - 40 = 3$. So the quotient is $8$ with remainder $3$."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $8x + 6 = 94$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Subtract $6$ from both sides: $8x = 88$. Divide by $8$: $x = 11$."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{5}{6} + \\frac{1}{3}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/6",
+      "solutionLatex": "Use the common denominator $6\\cdot 3 = 18$: $\\frac{15}{18} + \\frac{6}{18} = \\frac{21}{18} = 7/6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $20$ to $109$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $20$ is $5^2 = 25$, and the largest at most $109$ is $10^2 = 100$. The square roots run from $5$ to $10$, giving $6$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $5$, then multiply by $2$. The result is $30$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $30\\div 2 = 15$. Then subtract $5$: $15 - 5 = 10$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $77$ cm² and width $7$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $77\\div 7 = 11$ cm."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{4}{6} + \\frac{8}{10}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "22/15",
+      "solutionLatex": "Use the common denominator $6\\cdot 10 = 60$: $\\frac{40}{60} + \\frac{48}{60} = \\frac{88}{60} = 22/15$."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 6,
+          "rightOnly": 12,
+          "both": 8
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "students",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $6 + 8 = 14$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $9$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 9,
+          "cols": 9,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "65",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $9^2 = 81$. Cut-out area: $4^2 = 16$. Remaining area: $81 - 16 = 65$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $38$ years old and his son is $9$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $38+x = 2(9+x)$. Solving gives $x = 38 - 2\\cdot 9 = 20$. Check: $58$ and $29$, and $29\\cdot 2 = 58$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $6$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $6^2 = 36$. The cube’s surface area is $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $60$ and $36$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $60 = 2^{2} \\cdot 3^{1} \\cdot 5^{1}$ and $36 = 2^{2} \\cdot 3^{2}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $4$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=4$: $(1,3), (2,2), (3,1)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-6-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 30
+        },
+        "caption": "The clock reads 8:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "75",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 30\\cdot 0.5 = 255^\\circ$. The smaller difference is $75^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

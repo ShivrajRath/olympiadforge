@@ -1,0 +1,251 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: rgba(29, 78, 216, 0.15);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-editorial {
+    @apply mx-auto w-full max-w-[1180px] px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[10.5px] font-medium uppercase tracking-[0.18em] text-faint;
+  }
+
+  .display-title {
+    @apply font-serif text-4xl font-semibold leading-[1.05] tracking-[-0.015em] text-ink sm:text-5xl;
+  }
+
+  .card {
+    @apply rounded-lg border border-line bg-white;
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-lift;
+  }
+
+  .btn {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-md border px-3.5 py-2 text-[13px] font-medium leading-5 transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply border-cobalt bg-cobalt text-white hover:border-[#1e40af] hover:bg-[#1e40af];
+  }
+
+  .btn-secondary {
+    @apply border-line bg-white text-ink hover:border-slate-300 hover:bg-slate-50;
+  }
+
+  .btn-ghost {
+    @apply border-transparent bg-transparent text-muted hover:bg-slate-100 hover:text-ink;
+  }
+
+  .btn-sm {
+    @apply px-2.5 py-1.5 text-[12px];
+  }
+
+  .input {
+    @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink placeholder:text-slate-400 focus:border-cobalt focus:outline-none focus:ring-2 focus:ring-cobalt/15;
+  }
+
+  .select {
+    @apply input appearance-none pr-8;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23475569' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 12px 8px;
+  }
+
+  .rule-label {
+    @apply flex items-center gap-3 font-mono text-[10.5px] font-medium uppercase tracking-[0.18em] text-faint;
+  }
+
+  .rule-label::after {
+    content: '';
+    @apply h-px flex-1 bg-line;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-line bg-white px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-muted;
+  }
+
+  .table-editorial {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .table-editorial th {
+    @apply border-b border-ink/15 px-3 py-2.5 font-mono text-[10px] font-medium uppercase tracking-[0.12em] text-faint;
+  }
+
+  .table-editorial td {
+    @apply border-b border-line px-3 py-3 align-top text-[13px] text-muted;
+  }
+
+  .table-editorial tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .prose-editorial {
+    @apply text-[15px] leading-7 text-muted;
+  }
+
+  .prose-editorial p {
+    @apply mb-4;
+  }
+
+  .prose-editorial strong {
+    @apply font-semibold text-ink;
+  }
+
+  .prose-editorial em {
+    @apply italic;
+  }
+
+  .prose-editorial ul {
+    @apply mb-4 list-disc space-y-1.5 pl-5;
+  }
+
+  .prose-editorial li::marker {
+    color: #94a3b8;
+  }
+
+  .link-editorial {
+    @apply text-cobalt underline decoration-cobalt/25 underline-offset-2 hover:decoration-cobalt;
+  }
+
+  .paper-stage {
+    @apply flex flex-col items-center gap-6;
+  }
+
+  .paper-sheet {
+    @apply relative mx-auto w-full max-w-sheet bg-white px-6 py-8 text-ink shadow-sheet sm:px-10 sm:py-12;
+    border: 1px solid #e2e8f0;
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: 15px;
+  }
+
+  .paper-sheet h1,
+  .paper-sheet h2,
+  .paper-sheet h3 {
+    font-family: 'Crimson Pro', Georgia, serif;
+  }
+
+  .paper-sheet .katex {
+    font-size: 1.04em;
+  }
+
+  .paper-sheet .katex-display {
+    margin: 0.65em 0;
+  }
+
+  .diagram-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .math-answer-input {
+    @apply rounded border border-slate-300 bg-white px-2.5 py-1.5 font-mono text-sm text-ink placeholder:text-slate-400 focus:border-cobalt focus:outline-none focus:ring-2 focus:ring-cobalt/15;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .choice-bubble {
+    @apply flex min-h-[42px] w-full items-center gap-2.5 rounded-md border border-line bg-white px-3 py-2 text-left text-sm transition-colors hover:border-cobalt/50 hover:bg-cobalt/[0.03];
+  }
+
+  .choice-bubble[data-selected='true'] {
+    @apply border-cobalt bg-cobalt/[0.06] text-ink;
+    box-shadow: inset 0 0 0 1px #1d4ed8;
+  }
+
+  .choice-letter {
+    @apply flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-line font-mono text-[11px] font-medium text-muted;
+  }
+
+  .choice-bubble[data-selected='true'] .choice-letter {
+    @apply border-cobalt bg-cobalt text-white;
+  }
+
+  .flag-button {
+    @apply inline-flex items-center gap-1 rounded px-1.5 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-faint hover:bg-slate-100 hover:text-amber;
+  }
+
+  .flag-button[data-flagged='true'] {
+    @apply bg-amber/10 text-amber;
+  }
+
+  .tier-banner {
+    @apply flex items-center justify-between border-y border-ink/80 py-1.5;
+  }
+
+  .omr-bubble {
+    @apply inline-block h-[13px] w-[13px] rounded-full border border-ink/60 align-middle;
+  }
+
+  .scratch-line {
+    background-image: linear-gradient(to right, #e2e8f0 0%, #e2e8f0 60%, transparent 60%);
+    background-size: 7px 1px;
+    background-repeat: repeat-x;
+    background-position: 0 100%;
+    height: 26px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .paper-sheet {
+    padding: 22px 16px;
+  }
+}
+
+/* Thin archival grid used behind the page hero. */
+.paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, black, transparent 92%);
+}
+
+.hairline-top {
+  box-shadow: inset 0 1px 0 rgba(15, 23, 42, 0.06);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,323 @@
+{
+  "id": "imc-grade-11-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-11",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 11",
+  "gradeLabel": "Grade 11",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G11-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-11-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "150π",
+      "acceptedAliases": [
+        "150 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 6 = 150\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$200$. Its price is increased by $10\\%$, and the new price is then decreased by $10\\%$. What is the final price?",
+      "answerType": "integer",
+      "correctAnswer": "198",
+      "solutionLatex": "After the increase: $200(1+10/100) = 220$. After the decrease: $220(1-10/100) = 198$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $8$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "10080",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $6$ people give $7$ objects, arranged in $(7)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 7! = 10080$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $7$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+7) = 29$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $2$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{4} = 15$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $12\\cdot 41$ is divided by $5$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Reduce each factor first: $12\\equiv 2 \\pmod{5}$ and $41\\equiv 1 \\pmod{5}$. Then $12\\cdot 41 \\equiv 2\\cdot 1 = 2 \\equiv 2 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "Each of the $3$ positions has $4$ independent choices, so the number of codes is $4^{3} = 64$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $5$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "41",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=5$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=4$, $b=1$, and the number is $41$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $15$ and $18$?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "List multiples of the larger number, $18$, and stop at the first one divisible by $15$. That value is $90$. Equivalently, $\\operatorname{lcm}(15,18) = \\frac{15\\cdot 18}{\\gcd(15,18)} = 90$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$900$ is invested at a simple annual interest rate of $8\\%$ for $3$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "solutionLatex": "Simple interest is $I=Prt$: $900\\cdot 8\\%\\cdot 3 = 900\\cdot 0.08\\cdot 3 = 216$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(0, 0)$ and $(6, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            9
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 8,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                6,
+                8
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $6$ and least common multiple $72$. If one of the integers is $24$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{6\\cdot 72}{24} = 18$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $6$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $5$ people can be arranged in $(5)! = 120$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $4$ and common ratio $2$. What is its $4th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 4\\cdot 2^{3} = 32$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $5$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $5\\cdot 9 = 45$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 + 2x - 8 = 0$. What is the larger root?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Factor: $(x + 4)(x - 2) = 0$. The roots are $-4$ and $2$; the larger is $2$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $11!$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8\\cdot 9\\cdot 10\\cdot 11 \\bmod 13 = 1$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $8$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "32π",
+      "acceptedAliases": [
+        "32 pi"
+      ],
+      "solutionLatex": "A full circle has area $\\pi r^2 = 64\\pi$. A semicircle is half of that: $\\frac{64\\pi}{2} = 32\\pi$ cm²."
+    },
+    {
+      "id": "imc-grade-11-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $4$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+4) = 11$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    }
+  ]
+}

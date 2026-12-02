@@ -1,0 +1,602 @@
+{
+  "id": "amc-amc-8-paper-08",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-08-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $44^\\circ$ and $26^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              110.53811799226405,
+              87.22524351078297
+            ]
+          ],
+          "angleLabels": [
+            "44°",
+            "26°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "110",
+        "112",
+        "120",
+        "220"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 44 - 26 = 110^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $61^\\circ$ and $79^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              207.68941212646746,
+              -155.56018508225253
+            ]
+          ],
+          "angleLabels": [
+            "61°",
+            "79°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "39",
+        "140",
+        "41",
+        "40"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 61 - 79 = 40^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Lina, Nina, and Tessa each have a different pet: a dog, a cat, or a rabbit. Lina has the dog. Nina does not have the cat. Tessa does not have the dog. What pet does Tessa have?",
+      "answerType": "mcq5",
+      "choices": [
+        "cat",
+        "Cannot be determined",
+        "dog",
+        "rabbit",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Lina has the dog. The cat and rabbit remain for Nina and Tessa. Since Nina does not have the cat, Nina has the rabbit and Tessa has the cat."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "15",
+        "20",
+        "22",
+        "64"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose which $3$ of the $6$ positions show heads: $\\binom{6}{3} = 20$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $80$. If one of the integers is $16$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "39",
+        "40",
+        "20",
+        "42",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 80}{16} = 40$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $3267$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "11",
+        "22",
+        "14",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $3267 = 3^{3}\\cdot 11^{2}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $3$ and $2+1=3$ choices for $11$, so the number of divisors is $4\\cdot 3 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $6$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "30",
+        "20",
+        "19",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $99$ is divided between two people in the ratio $5:4$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "110",
+        "56",
+        "55",
+        "65",
+        "54"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The ratio has $5+4=9$ equal parts, so each part is $99\\div 9 = 11$. The larger share is $5\\times 11 = 55$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $30$, inclusive, are divisible by $2$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "17",
+        "20",
+        "18",
+        "22"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{30}{2}\\right\\rfloor + \\left\\lfloor\\frac{30}{5}\\right\\rfloor - \\left\\lfloor\\frac{30}{10}\\right\\rfloor = 15 + 6 - 3 = 18$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $71^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "111",
+        "110",
+        "109",
+        "90",
+        "54.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 71 = 109^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $15$ and $36$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "78",
+        "49",
+        "37",
+        "39"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 15^2 + 36^2 = 225 + 1296 = 1521$, so $c = 39$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(0, 3)$ and $(6, 11)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            12
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                3
+              ],
+              "to": [
+                6,
+                11
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "20",
+        "2",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $4$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "31",
+        "33",
+        "41",
+        "15.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=4$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=3$, $b=1$, and the number is $31$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $62^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "118",
+        "119",
+        "298",
+        "120",
+        "117"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 62 = 118^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $17$ and difference $7$. What is the larger number?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "22",
+        "17",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the equations: $2x = 24$, so $x = 12$. Then $y = 17 - 12 = 5$. The larger number is $12$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $40$. How old is the sister?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "8",
+        "10",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 40$. Thus $s = 10$ and the brother is $30$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $10$ and $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "32",
+        "28",
+        "2",
+        "30"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List multiples of the larger number, $10$, and stop at the first one divisible by $6$. That value is $30$. Equivalently, $\\operatorname{lcm}(10,6) = \\frac{10\\cdot 6}{\\gcd(10,6)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $101011_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "45",
+        "41",
+        "43",
+        "42"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 1\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 43$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $32\\cdot 47$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "2",
+        "8",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce each factor first: $32\\equiv 10 \\pmod{11}$ and $47\\equiv 3 \\pmod{11}$. Then $32\\cdot 47 \\equiv 10\\cdot 3 = 30 \\equiv 8 \\pmod{11}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $3$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "18",
+        "16"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $3$ independent choices, there are $2^{3} = 8$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $14$ cm and height $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "100",
+        "97",
+        "21",
+        "98"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $14\\times 7 = 98$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/2",
+        "1",
+        "1/3",
+        "0/2",
+        "1/1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $3$ favorable outcomes out of $6$ equally likely marbles, so the probability is $\\frac{3}{6} = 1/2$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $7$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "104",
+        "43",
+        "26",
+        "62",
+        "52"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=7$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=5$, $b=2$, and the number is $52$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-5, -5)$ and $(-2, -1)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3/4",
+        "4/3",
+        "4/4",
+        "3/3",
+        "5/3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Slope is rise over run: $\\frac{-1 - (-5)}{-2 - (-5)} = \\frac{4}{3} = 4/3$."
+    },
+    {
+      "id": "amc-amc-8-paper-08-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{1}{3} + \\frac{2}{4}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "4/6",
+        "10/6",
+        "5/6",
+        "5/7",
+        "3/7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use the common denominator $3\\cdot 4 = 12$: $\\frac{4}{12} + \\frac{6}{12} = \\frac{10}{12} = 5/6$."
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "noetic-grade-6-paper-02",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $64$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{2}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $64 - \\frac{64}{4} = 48$ remain. After the second, $48 - \\frac{48}{2} = 24$ remain. Equivalently, $64\\cdot\\frac{3}{4}\\cdot\\frac{1}{2} = 24$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $29$ years old and his son is $9$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $29+x = 2(9+x)$. Solving gives $x = 29 - 2\\cdot 9 = 11$. Check: $40$ and $20$, and $20\\cdot 2 = 40$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $2$ up moves, for $5$ moves total. Choose the positions of the right moves: $\\binom{5}{3} = 10$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "solutionLatex": "The number is $81$ and its reversal is $18$. Their difference is $81 - 18 = 63$, which also equals $9(8 - 1) = 9\\cdot 7$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $12$ cm and height $9$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 12\\cdot 9 = 54$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 33$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Divide both sides by $3$: $x = 33\\div 3 = 11$."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $51$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $51\\div 3 = 17$. The three integers are $16, 17, 18$, so the smallest is $16$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $6$ units by $5$ units. Its perimeter is $2(6+5) = 22$ units."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $5$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $5^2 = 25$. The cube’s surface area is $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $3$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $14$ heads and $44$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "If all $14$ animals were chickens, there would be $2\\cdot 14 = 28$ legs. The extra $16$ legs come in pairs from rabbits, so there are $8$ rabbits and $6$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $3$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "3/10",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $3$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{3}{10} = 3/10$."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $7x = 35$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Divide both sides by $7$: $x = 35\\div 7 = 5$."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $8$ to $219$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $8$ is $3^2 = 9$, and the largest at most $219$ is $14^2 = 196$. The square roots run from $3$ to $14$, giving $12$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $2:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 2,
+          "minute": 30
+        },
+        "caption": "The clock reads 2:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "105",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $2\\cdot 30 + 30\\cdot 0.5 = 75^\\circ$. The smaller difference is $105^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Sofia, Felix, and Amara each have a different pet: a dog, a cat, or a rabbit. Sofia has the dog. Felix does not have the cat. Amara does not have the dog. What pet does Amara have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Sofia has the dog. The cat and rabbit remain for Felix and Amara. Since Felix does not have the cat, Felix has the rabbit and Amara has the cat."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $38$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Friday",
+      "solutionLatex": "Reduce the offset modulo $7$: $38\\equiv 3 \\pmod 7$. Moving $3$ days forward from Tuesday lands on Friday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $22$ to $86$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $22$ is $5^2 = 25$, and the largest at most $86$ is $9^2 = 81$. The square roots run from $5$ to $9$, giving $5$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-6-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $24$ is divided between two people in the ratio $2:4$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "sum",
+      "solutionLatex": "The ratio has $2+4=6$ equal parts, so each part is $24\\div 6 = 4$. The smaller share is $2\\times 4 = 8$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    }
+  ]
+}

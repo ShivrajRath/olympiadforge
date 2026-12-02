@@ -1,0 +1,525 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-02",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular hexagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "4",
+        "16",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular hexagon has $6$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "15",
+        "32",
+        "17",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Jonas is taller than Ivan. Ivan is taller than Kenji. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Kenji",
+        "Ivan",
+        "None of these",
+        "Cannot be determined",
+        "Jonas"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Order the heights: Jonas > Ivan > Kenji. Therefore Jonas is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $74$ is divided by $8$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "1",
+        "8",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$8\\times 9 = 72$, and $74 - 72 = 2$. So the quotient is $9$ with remainder $2$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}4 & 4 & 6 & 8 \\\\ 1 & 9 & 7 & 7 \\\\ 6 & 4 & 6 & 1 \\\\ 5 & 8 & 9 & 6\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "48",
+        "12",
+        "22",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the entries of row $2$: $1 + 9 + 7 + 7 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $7$ to $19$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "12",
+        "8",
+        "17",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List the odd numbers from $7$ to $19$: they form an equally spaced list. Counting them gives $7$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "5",
+        "12",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. There are $6$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $12$ cm and width $11$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "132",
+        "144",
+        "130",
+        "23",
+        "264"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $12\\times 11 = 132$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $1.9 + 7.1$.",
+      "answerType": "mcq5",
+      "choices": [
+        "4.5",
+        "10",
+        "11",
+        "9.1",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Line up the decimal points and add: $1.9 + 7.1 = 9$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Omar has $54$ coins. Omar gives $\\frac{3}{6}$ of them to a friend. How many coins does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "27",
+        "37",
+        "28",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $6$ equal groups: $54\\div 6 = 9$. Take $3$ of those groups: $3\\times 9 = 27$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $96$ and $72$?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "168",
+        "24",
+        "26",
+        "288"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor both numbers and take the shared factors: $96 = 2^{5} \\cdot 3^{1}$ and $72 = 2^{3} \\cdot 3^{2}$. Their greatest common divisor is $24$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 12,
+          "rightOnly": 4,
+          "both": 7
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "26",
+        "29",
+        "16",
+        "9.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $12 + 7 = 19$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $20$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "12.5",
+        "24",
+        "35",
+        "25",
+        "23"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each side is $20\\div 4 = 5$ cm. The area is $5^2 = 25$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "1",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $28$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "196",
+        "49",
+        "51",
+        "50"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each side is $28\\div 4 = 7$ cm. The area is $7^2 = 49$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $33$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The middle integer is the average: $33\\div 3 = 11$. The three integers are $10, 11, 12$, so the smallest is $10$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $4$, then adds $5$. If the output is $17$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "12",
+        "3",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reverse the operations. Subtract first: $17 - 5 = 12$. Then divide by $4$: $12\\div 4 = 3$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $4$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "8",
+        "26",
+        "25",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $6$ colors there are $4$ shapes: $6\\times 4 = 24$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ivan is $12$ years old. How old will Ivan be in $5$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "12",
+        "17",
+        "27",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the years that pass: $12 + 5 = 17$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $9$ to $18$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "6",
+        "5",
+        "10",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List the odd numbers from $9$ to $18$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $4,\\ 8,\\ 12,\\ 16,\\ 20, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "24",
+        "26",
+        "34",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The pattern grows by $4$ each time. The next term is $20 + 4 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $12$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "12"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "14",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If $3$ apples balance $12$ stars, one apple balances $12\\div 3 = 4$ stars."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a isosceles triangle (not equilateral) have?",
+      "answerType": "mcq5",
+      "choices": [
+        "0.5",
+        "0",
+        "1",
+        "4",
+        "-1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fold the shape so that the two halves match. A isosceles triangle (not equilateral) has $1$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-02-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 30
+        },
+        "caption": "The clock reads 8:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "75",
+        "285",
+        "60",
+        "37.5",
+        "77"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 30\\cdot 0.5 = 255^\\circ$. The smaller difference is $75^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

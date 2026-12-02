@@ -1,0 +1,334 @@
+{
+  "id": "imc-grade-6-paper-01",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Amara and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Amara",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Amara and I are liars” is therefore false. Since Tessa is a liar, Amara must not be a liar, so Amara is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $24$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 24$. Thus $s = 8$ and the brother is $16$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $24$?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $24$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $5$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $5$ of the $6$ positions show heads: $\\binom{6}{5} = 6$."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{10} + 3^{10}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $3$: $3^{10}$ ends in $9$ and $3^{10}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 33$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Divide both sides by $3$: $x = 33\\div 3 = 11$."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $42$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $42\\equiv 0 \\pmod 7$. Moving $0$ days forward from Thursday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $9$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "9"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $9\\div 3 = 3$ weights."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $11:30$ and arrives at $12:25$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $11:30$ to $12:25$ is $55$ minutes."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "8/15",
+      "solutionLatex": "There are $8$ favorable outcomes out of $15$ equally likely marbles, so the probability is $\\frac{8}{15} = 8/15$."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $29$. Three of the numbers are $13$, $26$, and $20$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "57",
+      "solutionLatex": "The four numbers must have total $4\\cdot 29 = 116$. The three known numbers sum to $59$, so the fourth is $116 - 59 = 57$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $96$ and $36$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Factor both numbers and take the shared factors: $96 = 2^{5} \\cdot 3^{1}$ and $36 = 2^{2} \\cdot 3^{2}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $4^3 = 64$ cm³."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $44^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -132.01042240995554
+            ]
+          ],
+          "angleLabels": [
+            "44°",
+            "68°",
+            "68°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "68",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-44}{2} = 68^\\circ$."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $9$ cm and $11$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "The third side $c$ must satisfy $|9-11| < c < 9+11$, so $2 < c < 20$. The integer values are $3$ through $19$, giving $17$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $13$ and $15$?",
+      "answerType": "integer",
+      "correctAnswer": "195",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $13$. That value is $195$. Equivalently, $\\operatorname{lcm}(13,15) = \\frac{13\\cdot 15}{\\gcd(13,15)} = 195$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $4$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $4^2 = 16$. The cube’s surface area is $6\\cdot 16 = 96$ cm²."
+    },
+    {
+      "id": "imc-grade-6-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $12$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 12$. Thus $s = 4$ and the brother is $8$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    }
+  ]
+}

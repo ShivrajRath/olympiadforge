@@ -1,0 +1,82 @@
+{
+  "id": "g7-8-logic",
+  "gradeBand": "g7-8",
+  "topic": "logic",
+  "title": "Invariants, Extremes & Rigorous Deduction",
+  "tagline": "Prove it, do not just believe it.",
+  "readingMinutes": 9,
+  "overview": "Olympiad logic asks for certainty. Invariants rule out impossible states, the pigeonhole principle forces collisions, and the extremal principle examines the largest or smallest object in a configuration.",
+  "sections": [
+    {
+      "heading": "Invariants and monovariants",
+      "body": [
+        "An invariant never changes; a monovariant changes in one direction. Either can prove that a process cannot reach a target.",
+        "Colourings are useful invariants. Colour a grid like a chessboard; a domino always covers one black and one white square, so a board with unequal colour counts cannot be tiled by dominoes."
+      ]
+    },
+    {
+      "heading": "Pigeonhole and extremal",
+      "body": [
+        "If n+1 objects occupy n boxes, one box has at least two. The art is choosing the boxes and objects.",
+        "For an extremal argument, choose the largest or smallest example. If a larger or smaller one can be constructed, the assumed extremum was not extreme."
+      ]
+    },
+    {
+      "heading": "Deduction and contradiction",
+      "body": [
+        "To prove a statement, assume its negation and derive an impossibility. To solve a truth-teller puzzle, test each assignment and eliminate contradictions.",
+        "A single verified contradiction is stronger than many confirming examples."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Pigeonhole",
+      "latex": "n+1\\text{ objects},\\ n\\text{ boxes}\\Rightarrow\\text{collision}"
+    },
+    {
+      "label": "Chessboard invariant",
+      "latex": "\\text{domino covers one black and one white square}"
+    },
+    {
+      "label": "Knight parity",
+      "latex": "\\text{each knight move changes square colour}"
+    },
+    {
+      "label": "Extremal principle",
+      "latex": "\\text{choose the largest or smallest object}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A $3\\times3$ board has its centre square removed. Can the remaining 8 squares be tiled by dominoes?",
+      "hints": [
+        "Colour the board like a chessboard.",
+        "How many black and white squares remain?"
+      ],
+      "solutionLatex": "A $3\\times3$ board has 5 squares of one colour and 4 of the other. Removing the centre (the majority colour) leaves 4 and 4, so a domino tiling is not immediately ruled out by colour. In fact the remaining shape can be tiled: place four dominoes around the hole.",
+      "trick": "Colour counts give a necessary condition, not always a sufficient one."
+    },
+    {
+      "promptLatex": "Among any $13$ people, must two share a birth month?",
+      "hints": [
+        "How many birth months are there?",
+        "Apply pigeonhole."
+      ],
+      "solutionLatex": "There are $12$ months and $13$ people, so by the pigeonhole principle two people share a birth month."
+    },
+    {
+      "promptLatex": "A knight starts on a white square. After $7$ legal moves, is it on a white or black square?",
+      "hints": [
+        "What happens to the colour after one move?",
+        "After an odd number of moves?"
+      ],
+      "solutionLatex": "Each knight move changes the colour, so after an odd number of moves the knight is on a black square."
+    }
+  ],
+  "pitfalls": [
+    "A colouring argument that rules out a tiling does not automatically construct one when the counts match.",
+    "Do not confuse “at least two” with “exactly two” in a pigeonhole conclusion.",
+    "An example is not a proof; use a general argument for an “always” claim."
+  ]
+}

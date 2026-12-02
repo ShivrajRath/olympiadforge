@@ -1,0 +1,283 @@
+{
+  "id": "imc-grade-3-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-3",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G3-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-3-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $9$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Each of the $9$ people shakes $8$ hands, but every handshake is counted twice. The total is $\\frac{9\\cdot 8}{2} = 36$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $9$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "9"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If $3$ apples balance $9$ stars, one apple balances $9\\div 3 = 3$ stars."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $669$?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Add the digits: $6 + 6 + 9 = 21$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 12,\\ 17,\\ 22,\\ 27, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "The pattern grows by $5$ each time. The next term is $27 + 5 = 32$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Wednesday. What day of the week will it be $41$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Tuesday",
+      "solutionLatex": "Reduce the offset modulo $7$: $41\\equiv 6 \\pmod 7$. Moving $6$ days forward from Wednesday lands on Tuesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a rectangle have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a rectangle is a right angle. A rectangle has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $4$ and $14$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Factor both numbers and take the shared factors: $4 = 2^{2}$ and $14 = 2^{1} \\cdot 7^{1}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $2$. If the output is $32$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Reverse the operations. Subtract first: $32 - 2 = 30$. Then divide by $6$: $30\\div 6 = 5$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $2,\\ 7,\\ 12,\\ 17,\\ 22, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The pattern grows by $5$ each time. The next term is $22 + 5 = 27$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Nina has $24$ erasers. Nina gives $\\frac{7}{8}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $24\\div 8 = 3$. Take $7$ of those groups: $7\\times 3 = 21$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $921$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "The digit in the tens place is $2$. Its value is $2 \\times 10 = 20$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $7$ cm long and $3$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(7+3) = 20$ cm."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a triangle has $3$ sides."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a isosceles triangle (not equilateral) have?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Fold the shape so that the two halves match. A isosceles triangle (not equilateral) has $1$ such fold lines."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 3 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "The coins contribute $2^{3} = 8$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $8\\times 6 = 48$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Tessa finished before Zara; Lina finished before Tessa; Nina finished before Lina. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Nina",
+      "solutionLatex": "Chain the clues: Nina finished before Lina, who finished before Tessa, who finished before Zara. The order is Nina, Lina, Tessa, Zara. Nina finished first."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $645$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "The digit in the hundreds place is $6$. Its value is $6 \\times 100 = 600$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 2 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "The coins contribute $2^{2} = 4$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $4\\times 6 = 24$."
+    },
+    {
+      "id": "imc-grade-3-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $1$? $$\\begin{array}{cccc}7 & 2 & 3 & 7 \\\\ 1 & 8 & 5 & 8 \\\\ 7 & 6 & 4 & 1 \\\\ 7 & 5 & 8 & 5\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "Add the entries of row $1$: $7 + 2 + 3 + 7 = 19$."
+    }
+  ]
+}

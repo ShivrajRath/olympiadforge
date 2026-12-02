@@ -1,0 +1,322 @@
+{
+  "id": "imc-grade-10-paper-03",
+  "olympiadId": "imc",
+  "gradeId": "grade-10",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 10",
+  "gradeLabel": "Grade 10",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G10-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-10-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{18}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $18 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $14\\cdot 44$ is divided by $7$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Reduce each factor first: $14\\equiv 0 \\pmod{7}$ and $44\\equiv 2 \\pmod{7}$. Then $14\\cdot 44 \\equiv 0\\cdot 2 = 0 \\equiv 0 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(2, 2)$ and $(8, 10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            11
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 8,
+              "y": 10,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                2
+              ],
+              "to": [
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/12",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $9$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "81",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $9\\cdot 9 = 81$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $63$ and $45$?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Factor both numbers and take the shared factors: $63 = 3^{2} \\cdot 7^{1}$ and $45 = 3^{2} \\cdot 5^{1}$. Their greatest common divisor is $9$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 11$ such that $4x \\equiv 1 \\pmod{11}$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $4\\cdot 3 = 12 = 1\\cdot 11 + 1$, the inverse is $x=3$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 5$?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{5+3}{3} = 56$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $2$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "4π",
+      "acceptedAliases": [
+        "4 pi"
+      ],
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 2^2 = 4π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $3$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+3) = 7$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 + 2x - 6$, what is $f(-2)$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Substitute $x=-2$: $4(-2)^2 + 2(-2) - 6 = 16 - 4 - 6 = 6$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 13 = 33$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Subtract $13$ from both sides: $2x = 20$. Divide by $2$: $x = 10$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $6$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+6) = 22$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Quadratic roots",
+      "stemLatex": "The equation $x^2 + 6x = 0$ has two roots. What is their sum?",
+      "answerType": "integer",
+      "correctAnswer": "-6",
+      "solutionLatex": "By Vieta’s formulas, the sum of the roots is $-b/a = -6$ and the product is $c/a = 0$. The requested value is $-6$.",
+      "olympiadTrick": "For $ax^2+bx+c=0$, the sum of roots is $-b/a$ and the product is $c/a$."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $3$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "75π",
+      "acceptedAliases": [
+        "75 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 3 = 75\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $3$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{3}\\right\\rfloor + \\left\\lfloor\\frac{80}{7}\\right\\rfloor - \\left\\lfloor\\frac{80}{21}\\right\\rfloor = 26 + 11 - 3 = 34$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $4$ and common ratio $4$. What is its $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "4096",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 4\\cdot 4^{5} = 4096$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "imc-grade-10-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Elif and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Elif",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Elif and I are liars” is therefore false. Since Tessa is a liar, Elif must not be a liar, so Elif is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    }
+  ]
+}

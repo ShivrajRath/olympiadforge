@@ -1,0 +1,606 @@
+{
+  "id": "amc-amc-12-paper-10",
+  "olympiadId": "amc",
+  "gradeId": "amc-12",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "AMC 12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 4,
+  "seed": "AMC-12-10",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-12-paper-10-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 17$ such that $13x \\equiv 1 \\pmod{17}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "13",
+        "4",
+        "14",
+        "16"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $13\\cdot 4 = 52 = 3\\cdot 17 + 1$, the inverse is $x=4$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $27$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "4",
+        "5",
+        "9",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 27$. The smallest such $w$ is $4$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "0/6",
+        "5/36",
+        "1/5",
+        "2/6",
+        "1/6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(2, -2)$ and $(5, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            6
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": 2,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                -2
+              ],
+              "to": [
+                5,
+                2
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "6",
+        "5",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $12$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "24π",
+        "12π",
+        "144π",
+        "25π",
+        "48π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 12 = 24π$ cm."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $8$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "336",
+        "56",
+        "346",
+        "334"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose the offices in order: $8$ choices for president, $7$ for vice-president, and $6$ for treasurer. The total is $8\\cdot 7\\cdot 6 = 336$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-12, -2)$ and $(-4, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -13,
+            3
+          ],
+          "points": [
+            {
+              "x": -12,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": -8,
+              "y": 0,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-16,0)",
+        "(-7,-1)",
+        "(-8,0)",
+        "(8,0)",
+        "(8,4)"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-12+-4}{2}, \\frac{-2+2}{2}\\right) = (-8, 0)$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(1, -2)$ and $(5, 2)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "0",
+        "2",
+        "11",
+        "0.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Slope is rise over run: $\\frac{2 - (-2)}{5 - (1)} = \\frac{4}{4} = 1$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $11!$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "0.5",
+        "2",
+        "-1",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8\\cdot 9\\cdot 10\\cdot 11 \\bmod 13 = 1$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $8$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "58",
+        "112",
+        "280",
+        "56"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "255",
+        "512",
+        "1",
+        "257",
+        "256"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "14",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "14",
+        "8",
+        "17",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $28$. Three of the numbers are $24$, $16$, and $26$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "46",
+        "92",
+        "28",
+        "47"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The four numbers must have total $4\\cdot 28 = 112$. The three known numbers sum to $66$, so the fourth is $112 - 66 = 46$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $9261$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "17",
+        "9",
+        "16",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor: $9261 = 7^{3}\\cdot 3^{3}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $7$ and $3+1=4$ choices for $3$, so the number of divisors is $4\\cdot 4 = 16$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-6, -2)$ and $(-4, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -7,
+            9
+          ],
+          "points": [
+            {
+              "x": -6,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 8,
+              "label": "B"
+            },
+            {
+              "x": -5,
+              "y": 3,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(2,10)",
+        "(-5,3)",
+        "(5,-3)",
+        "(-10,6)",
+        "(-4,2)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-6+-4}{2}, \\frac{-2+8}{2}\\right) = (-5, 3)$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (1)| < 2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1.5",
+        "3",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The inequality means $-1 < x < 3$. The integers strictly between these bounds are $0, \\ldots, 2$, a total of $3$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $21$ is divided between two people in the ratio $4:3$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "21",
+        "12",
+        "13",
+        "11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The ratio has $4+3=7$ equal parts, so each part is $21\\div 7 = 3$. The larger share is $4\\times 3 = 12$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $40$, inclusive, are divisible by $4$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "26",
+        "14",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{40}{4}\\right\\rfloor + \\left\\lfloor\\frac{40}{7}\\right\\rfloor - \\left\\lfloor\\frac{40}{28}\\right\\rfloor = 10 + 5 - 1 = 14$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $8575$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "13",
+        "12",
+        "10",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor: $8575 = 7^{3}\\cdot 5^{2}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $7$ and $2+1=3$ choices for $5$, so the number of divisors is $4\\cdot 3 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $7$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "177π",
+        "70π",
+        "175π",
+        "350π",
+        "175"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 7 = 175\\pi$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Jonas says: “Both Leo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Jonas",
+        "Leo",
+        "Neither is a truth-teller",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If Jonas were truthful, then Jonas would be a liar, a contradiction. So Jonas is a liar. The statement “both Leo and I are liars” is therefore false. Since Jonas is a liar, Leo must not be a liar, so Leo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (0)| < 3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "5",
+        "15",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The inequality means $-3 < x < 3$. The integers strictly between these bounds are $-2, \\ldots, 2$, a total of $5$."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $6$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "36π",
+        "72π",
+        "216π",
+        "215π",
+        "216"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 6^2\\cdot 6 = 216\\pi$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-10-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $10!$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "8",
+        "5",
+        "0",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Compute the product modulo $11$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8\\cdot 9\\cdot 10 \\bmod 11 = 10$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    }
+  ]
+}

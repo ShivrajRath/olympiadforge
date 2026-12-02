@@ -1,0 +1,149 @@
+{
+  "id": "moems-div-e-paper-02",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-02-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $24$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 24$. Thus $s = 6$ and the brother is $18$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "moems-div-e-paper-02-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "moems-div-e-paper-02-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 3,
+          "cols": 4,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $4$ units by $3$ units. Its perimeter is $2(4+3) = 14$ units."
+    },
+    {
+      "id": "moems-div-e-paper-02-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $5$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The number is $85$ and its reversal is $58$. Their difference is $85 - 58 = 27$, which also equals $9(8 - 5) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "moems-div-e-paper-02-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{OOOH} \\\\ + \\text{FOOD} \\\\ \\hline \\text{FIGHT}\\end{array}$$ What is the value of $\\text{FOOD}$?",
+      "answerType": "integer",
+      "correctAnswer": "1883",
+      "solutionLatex": "The consistent assignment is $\\text{D}=3,\\ \\text{F}=1,\\ \\text{G}=7,\\ \\text{H}=6,\\ \\text{I}=0,\\ \\text{O}=8,\\ \\text{T}=9$. The addition is $8886 + 1883=10769$, so the value of FOOD is $1883$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

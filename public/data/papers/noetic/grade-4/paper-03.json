@@ -1,0 +1,309 @@
+{
+  "id": "noetic-grade-4-paper-03",
+  "olympiadId": "noetic",
+  "gradeId": "grade-4",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G4-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-4-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $44$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "121",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $44\\div 4 = 11$ cm. The area is $11^2 = 121$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $8$ cm long and $3$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(8+3) = 22$ cm."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $5$, then adds $9$. If the output is $69$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reverse the operations. Subtract first: $69 - 9 = 60$. Then divide by $5$: $60\\div 5 = 12$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $92$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "remainder",
+      "solutionLatex": "$9\\times 10 = 90$, and $92 - 90 = 2$. So the quotient is $10$ with remainder $2$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $9$ to $20$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "List the odd numbers from $9$ to $20$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $12$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "84",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $12\\times 7 = 84$ cm²."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $1$ to $13$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "List the odd numbers from $1$ to $13$: they form an equally spaced list. Counting them gives $7$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $9$. If the output is $45$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Reverse the operations. Subtract first: $45 - 9 = 36$. Then divide by $6$: $36\\div 6 = 6$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $1$. If the input is $6$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "First multiply: $3\\times 6 = 18$. Then add: $18 + 1 = 19$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $10$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Friday",
+      "solutionLatex": "Reduce the offset modulo $7$: $10\\equiv 3 \\pmod 7$. Moving $3$ days forward from Tuesday lands on Friday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}2 & 4 & 1 & 1 \\\\ 2 & 7 & 7 & 6 \\\\ 3 & 7 & 6 & 9 \\\\ 4 & 1 & 3 & 4\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $2$: $2 + 7 + 7 + 6 = 22$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "students",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $9$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $9\\times 7 = 63$ cm²."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $1$ to $12$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "List the even numbers from $1$ to $12$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $5$. If the output is $77$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reverse the operations. Subtract first: $77 - 5 = 72$. Then divide by $6$: $72\\div 6 = 12$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $9$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "9"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "apples",
+      "solutionLatex": "If $3$ apples balance $9$ stars, one apple balances $9\\div 3 = 3$ stars."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $15$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "apples",
+      "solutionLatex": "If $3$ apples balance $15$ stars, one apple balances $15\\div 3 = 5$ stars."
+    },
+    {
+      "id": "noetic-grade-4-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $7$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. There are $6$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    }
+  ]
+}

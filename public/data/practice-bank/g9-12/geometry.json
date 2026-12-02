@@ -1,0 +1,627 @@
+{
+  "gradeBand": "g9-12",
+  "topic": "geometry",
+  "problems": [
+    {
+      "id": "practice-g9-12-geometry-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $9$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $9\\cdot 4 = 36$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $3$ cm and height $5$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "45π",
+      "acceptedAliases": [
+        "45 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 3^2\\cdot 5 = 45\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $2$ cm and height $5$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "20π",
+      "acceptedAliases": [
+        "20 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 2^2\\cdot 5 = 20\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(0, -4)$ and $(8, 0)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -5,
+            9
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": -4,
+              "label": "A"
+            },
+            {
+              "x": 8,
+              "y": 0,
+              "label": "B"
+            },
+            {
+              "x": 4,
+              "y": -2,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(4,-2)",
+      "acceptedAliases": [
+        "4, -2",
+        "4,-2"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{0+8}{2}, \\frac{-4+0}{2}\\right) = (4, -2)$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $11$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "99",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $11\\cdot 9 = 99$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $4$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "100π",
+      "acceptedAliases": [
+        "100 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 4 = 100\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $75$ and one leg of length $21$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 75^2 - 21^2 = 5625 - 441 = 5184$, so $x = 72$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "50π",
+      "acceptedAliases": [
+        "50 pi"
+      ],
+      "solutionLatex": "A full circle has area $\\pi r^2 = 100\\pi$. A semicircle is half of that: $\\frac{100\\pi}{2} = 50\\pi$ cm²."
+    },
+    {
+      "id": "practice-g9-12-geometry-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $12$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "108",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $12\\cdot 9 = 108$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $3$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $3$-gon, each is $360\\div 3 = 120^\\circ$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $5$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "25π",
+      "acceptedAliases": [
+        "25 pi"
+      ],
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 5^2 = 25π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $16$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 16 = 96$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $6$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $6\\cdot 4 = 24$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $7\\cdot 9 = 63$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $2$ cm and height $8$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "32π",
+        "64π",
+        "31π",
+        "34π",
+        "32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 2^2\\cdot 8 = 32\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "111",
+        "112",
+        "11",
+        "113"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $7\\cdot 16 = 112$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "200π",
+        "50π",
+        "100π",
+        "20π",
+        "100"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 10^2 = 100π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $3$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "96π",
+        "50π",
+        "12π",
+        "24π",
+        "48π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 3 = 48\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $7$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "87.5π",
+        "175π",
+        "175",
+        "35π",
+        "350π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 7 = 175\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $4$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "14",
+        "18",
+        "8",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $4$ multiplies the area by $4\\cdot 4 = 16$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(4, -4)$ and $(14, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -5,
+            15
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": -4,
+              "label": "A"
+            },
+            {
+              "x": 14,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": 9,
+              "y": -1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-9,1)",
+        "(9,-1)",
+        "(10,6)",
+        "(18,-2)",
+        "(10,-2)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{4+14}{2}, \\frac{-4+2}{2}\\right) = (9, -1)$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $9$ and $12$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "7.5",
+        "15",
+        "25",
+        "13",
+        "21"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 9^2 + 12^2 = 81 + 144 = 225$, so $c = 15$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "practice-g9-12-geometry-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $6$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "216π",
+        "108π",
+        "36π",
+        "218π",
+        "217π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 6^2\\cdot 6 = 216\\pi$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(0, -2)$ and $(6, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            9
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 8,
+              "label": "B"
+            },
+            {
+              "x": 3,
+              "y": 3,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(6,6)",
+        "(3,3)",
+        "(4,2)",
+        "(-3,-3)",
+        "(6,10)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{0+6}{2}, \\frac{-2+8}{2}\\right) = (3, 3)$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $10$ cm and $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "68",
+        "72",
+        "24",
+        "80",
+        "70"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 10\\cdot 14 = 70$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(0, -1)$ and $(3, 3)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -2,
+            4
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": -1,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 3,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                -1
+              ],
+              "to": [
+                3,
+                3
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "10",
+        "2.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $4$ cm, width $3$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "94",
+        "14",
+        "84",
+        "82",
+        "122"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $4\\cdot 3\\cdot 7 = 84$ cm³."
+    },
+    {
+      "id": "practice-g9-12-geometry-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $9$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "81",
+        "18π",
+        "81π",
+        "82π",
+        "162π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 9^2 = 81π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "practice-g9-12-geometry-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "6",
+        "8",
+        "11",
+        "4.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    }
+  ]
+}

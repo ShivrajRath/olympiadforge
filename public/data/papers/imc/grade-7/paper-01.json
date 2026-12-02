@@ -1,0 +1,562 @@
+{
+  "id": "imc-grade-7-paper-01",
+  "olympiadId": "imc",
+  "gradeId": "grade-7",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G7-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-7-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $778\\square$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $7780$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $24$ heads and $72$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "If all $24$ animals were chickens, there would be $2\\cdot 24 = 48$ legs. The extra $24$ legs come in pairs from rabbits, so there are $12$ rabbits and $12$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 - 4x + 3$, what is $f(-3)$?",
+      "answerType": "integer",
+      "correctAnswer": "51",
+      "solutionLatex": "Substitute $x=-3$: $4(-3)^2 - 4(-3) + 3 = 36 + 12 + 3 = 51$."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $10$ cm has a square of side $8$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 10,
+          "cols": 10,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $10^2 = 100$. Cut-out area: $8^2 = 64$. Remaining area: $100 - 64 = 36$ cm²."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $43\\cdot 48$ is divided by $5$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Reduce each factor first: $43\\equiv 3 \\pmod{5}$ and $48\\equiv 3 \\pmod{5}$. Then $43\\cdot 48 \\equiv 3\\cdot 3 = 9 \\equiv 4 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $27$ years old and his son is $10$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Let $x$ be the number of years. Then $27+x = 2(10+x)$. Solving gives $x = 27 - 2\\cdot 10 = 7$. Check: $34$ and $17$, and $17\\cdot 2 = 34$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "625",
+      "solutionLatex": "Each of the $4$ positions has $5$ independent choices, so the number of codes is $5^{4} = 625$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $8$ terms of the arithmetic sequence with first term $3$ and common difference $5$?",
+      "answerType": "integer",
+      "correctAnswer": "164",
+      "solutionLatex": "The $8th$ term is $3 + 7\\cdot 5 = 38$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{8}{2}(3+38) = 164$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $39^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "141",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 39 = 141^\\circ$."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $34$ and one leg of length $16$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 34^2 - 16^2 = 1156 - 256 = 900$, so $x = 30$."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$400$. Its price is increased by $10\\%$, and the new price is then decreased by $10\\%$. What is the final price?",
+      "answerType": "integer",
+      "correctAnswer": "396",
+      "solutionLatex": "After the increase: $400(1+10/100) = 440$. After the decrease: $440(1-10/100) = 396$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $2$ or $5$?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{2}\\right\\rfloor + \\left\\lfloor\\frac{80}{5}\\right\\rfloor - \\left\\lfloor\\frac{80}{10}\\right\\rfloor = 40 + 16 - 8 = 48$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "solutionLatex": "The number is $61$ and its reversal is $16$. Their difference is $61 - 16 = 45$, which also equals $9(6 - 1) = 9\\cdot 5$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $8$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "5/12",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $8$ or more gives $15$ favorable pairs, so the probability is $\\frac{15}{36} = 5/12$."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 4,
+          "both": 6
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $11 + 6 = 17$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $6$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "The number is $86$ and its reversal is $68$. Their difference is $86 - 68 = 18$, which also equals $9(8 - 6) = 9\\cdot 2$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $4$. The result is $72$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $72\\div 4 = 18$. Then subtract $3$: $18 - 3 = 15$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $8, 14, 20, \\ldots$ with common difference $6$. What is the $11th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "68",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $8 + 10\\cdot 6 = 68$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-7-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $7$ cm, width $6$ cm, and height $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "168",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $7\\cdot 6\\cdot 4 = 168$ cm³."
+    }
+  ]
+}

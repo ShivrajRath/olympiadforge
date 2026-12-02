@@ -1,0 +1,832 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-07",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $5$, then adds $2$. If the output is $32$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "7",
+        "16",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reverse the operations. Subtract first: $32 - 2 = 30$. Then divide by $5$: $30\\div 5 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $50\\%$ of $200$?",
+      "answerType": "mcq5",
+      "choices": [
+        "200",
+        "110",
+        "102",
+        "100",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Translate to a product: $50\\%$ of $200$ is $\\frac{50}{100}\\cdot 200 = 100$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $43$ is divided by $3$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "0.5",
+        "1",
+        "11",
+        "2",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "$3\\times 14 = 42$, and $43 - 42 = 1$. So the quotient is $14$ with remainder $1$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{2}{4} + \\frac{1}{3}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "10/6",
+        "5/6",
+        "5/5",
+        "1",
+        "4/6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the common denominator $4\\cdot 3 = 12$: $\\frac{6}{12} + \\frac{4}{12} = \\frac{10}{12} = 5/6$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $15$ to $141$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "9",
+        "4",
+        "16",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The smallest square at least $15$ is $4^2 = 16$, and the largest at most $141$ is $11^2 = 121$. The square roots run from $4$ to $11$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $41^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "140",
+        "69.5",
+        "278",
+        "319",
+        "139"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 41 = 139^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "27",
+        "26",
+        "29",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "2",
+        "13",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $108$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "11",
+        "22",
+        "10",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Since area is length times width, the length is $108\\div 9 = 12$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 0
+        },
+        "caption": "The clock reads 8:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "121",
+        "119",
+        "118",
+        "120"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 0\\cdot 0.5 = 240^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $20$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "23",
+        "12.5",
+        "35",
+        "27",
+        "25"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each side is $20\\div 4 = 5$ cm. The area is $5^2 = 25$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $5$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "42",
+        "13",
+        "39",
+        "26"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $5\\times 8 = 40$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $8 + 8.3$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16.3",
+        "17.3",
+        "14.3",
+        "26.3",
+        "8.15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Line up the decimal points and add: $8 + 8.3 = 16.3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Elif has $18$ cards. Elif gives $\\frac{4}{6}$ of them to a friend. How many cards does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "12",
+        "22",
+        "11",
+        "4.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $6$ equal groups: $18\\div 6 = 3$. Take $4$ of those groups: $4\\times 3 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "70",
+        "12",
+        "35",
+        "45"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $19$ is divided by $4$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "1",
+        "3",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$4\\times 4 = 16$, and $19 - 16 = 3$. So the quotient is $4$ with remainder $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $38$ years old and his son is $10$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "16",
+        "17",
+        "9",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $x$ be the number of years. Then $38+x = 2(10+x)$. Solving gives $x = 38 - 2\\cdot 10 = 18$. Check: $56$ and $28$, and $28\\cdot 2 = 56$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $24$ cm² and width $4$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "3",
+        "6",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Since area is length times width, the length is $24\\div 4 = 6$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $12$ and $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "22",
+        "6",
+        "24",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List multiples of the larger number, $12$, and stop at the first one divisible by $6$. That value is $12$. Equivalently, $\\operatorname{lcm}(12,6) = \\frac{12\\cdot 6}{\\gcd(12,6)} = 12$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $928\\square$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "0",
+        "-2",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $9280$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "720",
+        "719",
+        "718",
+        "1440",
+        "730"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "5",
+        "10",
+        "2.5",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=8$: $(2,6), (3,5), (4,4), (5,3), (6,2)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $10$ cm has a square of side $7$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 10,
+          "cols": 10,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "51",
+        "61",
+        "52",
+        "53",
+        "49"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $10^2 = 100$. Cut-out area: $7^2 = 49$. Remaining area: $100 - 49 = 51$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $10\\%$ of $800$?",
+      "answerType": "mcq5",
+      "choices": [
+        "81",
+        "40",
+        "78",
+        "80",
+        "79"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Translate to a product: $10\\%$ of $800$ is $\\frac{10}{100}\\cdot 800 = 80$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $8$ odd numbers is added to the even number $18$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "even",
+        "Both",
+        "odd",
+        "None of these",
+        "Neither"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Nina says: “Both Lina and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are truth-tellers",
+        "Lina",
+        "Nina",
+        "Neither is a truth-teller",
+        "Both are liars"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If Nina were truthful, then Nina would be a liar, a contradiction. So Nina is a liar. The statement “both Lina and I are liars” is therefore false. Since Nina is a liar, Lina must not be a liar, so Lina is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $4$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "66",
+        "28",
+        "18",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The number is $42$ and its reversal is $24$. Their difference is $42 - 24 = 18$, which also equals $9(4 - 2) = 9\\cdot 2$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $4$ odd numbers is added to the even number $36$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither",
+        "even",
+        "odd",
+        "Both",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $3$ cm and $9$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "10",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|3-9| < c < 3+9$, so $6 < c < 12$. The integer values are $7$ through $11$, giving $5$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-07-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $9$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "46",
+        "36",
+        "18",
+        "72"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{9}{2} = 36$."
+    }
+  ]
+}

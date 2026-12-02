@@ -1,0 +1,571 @@
+{
+  "id": "amc-amc-8-paper-02",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-02-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $11$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "88",
+        "176",
+        "19",
+        "44"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $11\\times 8 = 88$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 17, 22, \\ldots$ with common difference $5$. What is the $10th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "59",
+        "28.5",
+        "58",
+        "114",
+        "57"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 9\\cdot 5 = 57$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "32",
+        "18",
+        "15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $40$ is divided by $7$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "5",
+        "2.5",
+        "10",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "$7\\times 5 = 35$, and $40 - 35 = 5$. So the quotient is $5$ with remainder $5$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $72^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -0.16583045654078887
+            ]
+          ],
+          "angleLabels": [
+            "72°",
+            "54°",
+            "54°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "54",
+        "72",
+        "108",
+        "64",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-72}{2} = 54^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-12, -10)$ and $(-4, -6)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -13,
+            -3
+          ],
+          "points": [
+            {
+              "x": -12,
+              "y": -10,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": -6,
+              "label": "B"
+            },
+            {
+              "x": -8,
+              "y": -8,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-7,-9)",
+        "(8,8)",
+        "(8,4)",
+        "(-16,-16)",
+        "(-8,-8)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-12+-4}{2}, \\frac{-10+-6}{2}\\right) = (-8, -8)$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "34",
+        "32",
+        "16",
+        "42"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $12$ and $27$?",
+      "answerType": "mcq5",
+      "choices": [
+        "108",
+        "13",
+        "5",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $12 = 2^{2} \\cdot 3^{1}$ and $27 = 3^{3}$. Their greatest common divisor is $3$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $16$ to $42$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "26",
+        "6",
+        "14",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $17, 19, 23, 29, 31, 37, 41$, for a total of $7$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $5$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "3",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $5$ colours without a pair. The next sock must match one of them, so $5+1 = 6$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $7$ cm and width $5$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "36",
+        "42",
+        "35",
+        "34"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $7\\times 5 = 35$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-3, 5)$ and $(2, 7)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4/5",
+        "5/2",
+        "2/5",
+        "-2/5",
+        "1/5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Slope is rise over run: $\\frac{7 - (5)}{2 - (-3)} = \\frac{2}{5} = 2/5$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "294",
+        "343",
+        "353",
+        "345",
+        "171.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Volume of a cube is $s^3$: $7^3 = 343$ cm³."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $2$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6π",
+        "5π",
+        "4π",
+        "2π",
+        "8π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 2^2 = 4π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $324$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "30",
+        "6",
+        "15",
+        "7.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor: $324 = 3^{4}\\cdot 2^{2}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $3$ and $2+1=3$ choices for $2$, so the number of divisors is $5\\cdot 3 = 15$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $8$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "12",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 8$. The smallest such $w$ is $2$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $32$ and $24$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "18",
+        "9",
+        "7",
+        "56"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $32 = 2^{5}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $8$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$200$. Its price is increased by $20\\%$, and the new price is then decreased by $20\\%$. What is the final price?",
+      "answerType": "mcq5",
+      "choices": [
+        "240",
+        "160",
+        "200",
+        "192",
+        "96"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "After the increase: $200(1+20/100) = 240$. After the decrease: $240(1-20/100) = 192$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "8/12",
+        "1/2",
+        "7/11",
+        "1/6",
+        "7/12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $7.9 + 6.8$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16.7",
+        "14.8",
+        "53.7",
+        "1.1",
+        "14.7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Line up the decimal points and add: $7.9 + 6.8 = 14.7$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $3$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $3$ colours without a pair. The next sock must match one of them, so $3+1 = 4$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $4$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "88",
+        "180",
+        "360",
+        "100"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $4$-gon, each is $360\\div 4 = 90^\\circ$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $5$ hours; a second painter can finish the same wall in $20$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "25",
+        "5",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Their combined rate is $\\frac{1}{5} + \\frac{1}{20} = \\frac{25}{100}$ of the wall per hour. The time is the reciprocal, $\\frac{100}{25} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "amc-amc-8-paper-02-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "57",
+        "55",
+        "66",
+        "70"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $3$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    }
+  ]
+}

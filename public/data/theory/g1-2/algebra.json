@@ -1,0 +1,86 @@
+{
+  "id": "g1-2-algebra",
+  "gradeBand": "g1-2",
+  "topic": "algebra",
+  "title": "Patterns & Number Machines",
+  "tagline": "Find the rule, then use it.",
+  "readingMinutes": 6,
+  "overview": "Algebra starts as pattern thinking. A sequence has a rule, a number machine has operations, and a balance scale has equal quantities on both sides. Each idea becomes an equation later.",
+  "sections": [
+    {
+      "heading": "Growing patterns",
+      "body": [
+        "The sequence $4,7,10,13,\\ldots$ grows by $3$ each time. The next term is $13+3=16$.",
+        "Look at differences between neighbouring terms before guessing. If the differences are constant, the rule is “add the same amount.” If the terms double, the rule is multiplicative."
+      ]
+    },
+    {
+      "heading": "Number machines",
+      "body": [
+        "A machine applies operations in order. “Multiply by 2, then add 1” sends $5$ to $2\times 5+1=11$.",
+        "To reverse a machine, undo the last operation first. If the output is $11$, subtract $1$ to get $10$, then divide by $2$ to recover $5$."
+      ]
+    },
+    {
+      "heading": "Balance and missing numbers",
+      "body": [
+        "An equation such as $\\square+6=14$ says two quantities balance. Remove $6$ from both sides to find $\\square=8$.",
+        "Whatever you do to one side of a balance, do to the other. This single idea is the foundation of solving equations."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Constant-difference pattern",
+      "latex": "a,\\ a+d,\\ a+2d,\\ a+3d,\\ldots"
+    },
+    {
+      "label": "Next term",
+      "latex": "\\text{next} = \\text{current}+d"
+    },
+    {
+      "label": "Number machine",
+      "latex": "x\\mapsto ax+b"
+    },
+    {
+      "label": "Reverse a machine",
+      "latex": "\\text{subtract }b,\\ \\text{then divide by }a"
+    },
+    {
+      "label": "Balance rule",
+      "latex": "x+b=c \\iff x=c-b"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "What number comes next: $2,5,8,11,\\ldots$?",
+      "hints": [
+        "How much is added each time?",
+        "$5-2=3$ and $8-5=3$."
+      ],
+      "solutionLatex": "The rule is “add $3$,” so the next term is $11+3=14$."
+    },
+    {
+      "promptLatex": "A machine doubles its input and then adds $1$. If the input is $6$, what is the output?",
+      "hints": [
+        "Double first.",
+        "Then add one."
+      ],
+      "solutionLatex": "Double: $6\\times 2=12$. Add: $12+1=13$."
+    },
+    {
+      "promptLatex": "Solve $\\square+9=16$.",
+      "hints": [
+        "What operation undoes adding 9?",
+        "Subtract 9 from both sides."
+      ],
+      "solutionLatex": "Subtract $9$ from both sides: $\\square=16-9=7$. Check: $7+9=16$.",
+      "trick": "Undo an addition by subtracting the same amount from both sides."
+    }
+  ],
+  "pitfalls": [
+    "Do not assume a pattern is “add 2” after seeing only two terms; three or more terms reveal more.",
+    "In a number machine, the order of operations matters: doubling then adding is not the same as adding then doubling.",
+    "When balancing an equation, change both sides equally."
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "imc-grade-5-paper-04",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $6$ and $15$?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "List multiples of the larger number, $15$, and stop at the first one divisible by $6$. That value is $30$. Equivalently, $\\operatorname{lcm}(6,15) = \\frac{6\\cdot 15}{\\gcd(6,15)} = 30$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $8$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(8+5) = 26$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{8} + 8^{15}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{8}$ ends in $6$ and $8^{15}$ ends in $2$. Their sum ends in $(6 + 2) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $136^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 136 = 44^\\circ$."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{1}{3} + \\frac{3}{4}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "13/12",
+      "solutionLatex": "Use the common denominator $3\\cdot 4 = 12$: $\\frac{4}{12} + \\frac{9}{12} = \\frac{13}{12} = 13/12$."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $9:15$ and arrives at $9:35$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $9:15$ to $9:35$ is $20$ minutes."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $3$ up moves, for $5$ moves total. Choose the positions of the right moves: $\\binom{5}{2} = 10$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $21$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 21$. Thus $s = 7$ and the brother is $14$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111_2$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 7$."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $25$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 25$. Thus $s = 5$ and the brother is $20$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $16$ to $204$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "The smallest square at least $16$ is $4^2 = 16$, and the largest at most $204$ is $14^2 = 196$. The square roots run from $4$ to $14$, giving $11$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $40$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $40\\div 4 = 10$ cm. The area is $10^2 = 100$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Sofia finished before Priya; Mia finished before Sofia; Mateo finished before Mia. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Mateo",
+      "solutionLatex": "Chain the clues: Mateo finished before Mia, who finished before Sofia, who finished before Priya. The order is Mateo, Mia, Sofia, Priya. Mateo finished first."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Tessa, Ravi, and Lina each have a different pet: a dog, a cat, or a rabbit. Tessa has the dog. Ravi does not have the cat. Lina does not have the dog. What pet does Lina have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Tessa has the dog. The cat and rabbit remain for Ravi and Lina. Since Ravi does not have the cat, Ravi has the rabbit and Lina has the cat."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 3,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $3$ units by $4$ units. Its perimeter is $2(3+4) = 14$ units."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $4$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $25\\%$ of $400$?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "solutionLatex": "Translate to a product: $25\\%$ of $400$ is $\\frac{25}{100}\\cdot 400 = 100$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "imc-grade-5-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $7$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $50$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If all $7$ coins were $5$-cent coins, the value would be $35$ cents. The extra $15$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $3$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    }
+  ]
+}

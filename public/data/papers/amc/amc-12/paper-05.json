@@ -1,0 +1,536 @@
+{
+  "id": "amc-amc-12-paper-05",
+  "olympiadId": "amc",
+  "gradeId": "amc-12",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "AMC 12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 4,
+  "seed": "AMC-12-05",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-12-paper-05-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $4$ cm and $3$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 4,
+          "r2": 3
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "13π",
+        "16π",
+        "7π",
+        "14",
+        "14π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The circumferences are $2\\pi(4)$ and $2\\pi(3)$. Their sum is $2\\pi(4+3) = 14\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $25$ tickets. Adult tickets cost $\\$12$ each and child tickets cost $\\$9$ each. The total revenue is $\\$255$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "15",
+        "11",
+        "17",
+        "25"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let $c$ be the number of child tickets and $25-c$ the number of adult tickets. Then $9c + 12(25-c) = 255$. Solving gives $c = 15$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $6$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "60",
+        "59",
+        "360",
+        "62"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $6$-gon, each is $360\\div 6 = 60^\\circ$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $4$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "26",
+        "16",
+        "14",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $4\\cdot 4 = 16$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $75$ and one leg of length $21$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "54",
+        "144",
+        "70",
+        "72",
+        "82"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 75^2 - 21^2 = 5625 - 441 = 5184$, so $x = 72$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $10$ cm and $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "79",
+        "160",
+        "80",
+        "81",
+        "90"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 10\\cdot 16 = 80$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $1 < 5n - 4 < 11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "-1",
+        "10",
+        "0.5",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Solve the inequality: $1 + 4 < 5n < 11 + 4$. Dividing by $5$ gives an interval of length $\\frac{10}{5}$; counting the integers in it gives $1$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Jonas says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Jonas",
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Both are liars",
+        "Priya"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Jonas were truthful, then Jonas would be a liar, a contradiction. So Jonas is a liar. The statement “both Priya and I are liars” is therefore false. Since Jonas is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $7$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "722",
+        "719",
+        "720",
+        "721",
+        "5040"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $6$ people can be arranged in $(6)! = 720$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $6!$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "15",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Compute the product modulo $11$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6 \\bmod 11 = 5$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $3$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $3$ colours without a pair. The next sock must match one of them, so $3+1 = 4$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $18$ and $12$?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "36",
+        "72",
+        "216",
+        "37"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List multiples of the larger number, $18$, and stop at the first one divisible by $12$. That value is $36$. Equivalently, $\\operatorname{lcm}(18,12) = \\frac{18\\cdot 12}{\\gcd(18,12)} = 36$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $2$ cm, and height $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "24",
+        "34",
+        "22",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 2\\cdot 2 = 24$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{11} + 8^{12}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "2",
+        "9",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{11}$ ends in $2$ and $8^{12}$ ends in $6$. Their sum ends in $(2 + 6) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/7",
+        "3/7",
+        "3/6",
+        "1/2",
+        "3/8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $6$ favorable outcomes out of $14$ equally likely marbles, so the probability is $\\frac{6}{14} = 3/7$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$1100$ is invested at a simple annual interest rate of $4\\%$ for $3$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "4400",
+        "1232",
+        "132",
+        "44",
+        "131"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Simple interest is $I=Prt$: $1100\\cdot 4\\%\\cdot 3 = 1100\\cdot 0.04\\cdot 3 = 132$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $47$ tickets. Adult tickets cost $\\$12$ each and child tickets cost $\\$7$ each. The total revenue is $\\$469$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "17",
+        "28",
+        "18",
+        "19"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $c$ be the number of child tickets and $47-c$ the number of adult tickets. Then $7c + 12(47-c) = 469$. Solving gives $c = 19$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $4$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "13",
+        "31",
+        "29",
+        "15.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=4$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=3$, $b=1$, and the number is $31$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "730",
+        "719",
+        "720",
+        "1440",
+        "360"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $30$, inclusive, are divisible by $2$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "22",
+        "18",
+        "21",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{30}{2}\\right\\rfloor + \\left\\lfloor\\frac{30}{3}\\right\\rfloor - \\left\\lfloor\\frac{30}{6}\\right\\rfloor = 15 + 10 - 5 = 20$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $2$ cm and $6$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 2,
+          "r2": 6
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15π",
+        "17π",
+        "16π",
+        "8π",
+        "12π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The circumferences are $2\\pi(2)$ and $2\\pi(6)$. Their sum is $2\\pi(2+6) = 16\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "83",
+        "85",
+        "86",
+        "84",
+        "210"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{6+3}{3} = 84$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $75!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "19",
+        "9",
+        "15",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 75/5\\right\\rfloor + \\left\\lfloor 75/25\\right\\rfloor + \\left\\lfloor 75/125\\right\\rfloor = 15 + 3 + 0 = 18$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $1 < 5n + 0 < 18$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "2",
+        "13",
+        "5",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Solve the inequality: $1 - 0 < 5n < 18 - 0$. Dividing by $5$ gives an interval of length $\\frac{17}{5}$; counting the integers in it gives $3$."
+    },
+    {
+      "id": "amc-amc-12-paper-05-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $30!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "3.5",
+        "8",
+        "9",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 30/5\\right\\rfloor + \\left\\lfloor 30/25\\right\\rfloor + \\left\\lfloor 30/125\\right\\rfloor = 6 + 1 + 0 = 7$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    }
+  ]
+}

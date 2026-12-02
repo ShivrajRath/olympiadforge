@@ -1,0 +1,746 @@
+{
+  "gradeBand": "g7-8",
+  "topic": "geometry",
+  "problems": [
+    {
+      "id": "practice-g7-8-geometry-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $2^2 = 4$. Remaining area: $36 - 4 = 32$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $5$ cm and width $4$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $5\\times 4 = 20$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $93^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "87",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 93 = 87^\\circ$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $5$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $5^2 = 25$. The cube’s surface area is $6\\cdot 25 = 150$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $7$ and $24$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 7^2 + 24^2 = 49 + 576 = 625$, so $c = 25$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "practice-g7-8-geometry-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $7$ cm and $8$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "The third side $c$ must satisfy $|7-8| < c < 7+8$, so $1 < c < 15$. The integer values are $2$ through $14$, giving $13$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "practice-g7-8-geometry-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $7$ cm and $11$ cm, and height $14$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{7+11}{2}\\cdot 14 = 126$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $40$ and $42$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 40^2 + 42^2 = 1600 + 1764 = 3364$, so $c = 58$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "practice-g7-8-geometry-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $6$ and $8$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 6^2 + 8^2 = 36 + 64 = 100$, so $c = 10$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "practice-g7-8-geometry-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $6$ cm and $14$ cm, and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{6+14}{2}\\cdot 8 = 80$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $6$ cm and $13$ cm, and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "57",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{6+13}{2}\\cdot 6 = 57$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $9$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 9,
+          "cols": 9,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "65",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $9^2 = 81$. Cut-out area: $4^2 = 16$. Remaining area: $81 - 16 = 65$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $64^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -27.040143484926062
+            ]
+          ],
+          "angleLabels": [
+            "64°",
+            "58°",
+            "58°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-64}{2} = 58^\\circ$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $4$ cm and width $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $4\\times 12 = 48$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $6$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "12π",
+      "acceptedAliases": [
+        "12 pi"
+      ],
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 6 = 12π$ cm."
+    },
+    {
+      "id": "practice-g7-8-geometry-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $5$ cm and $11$ cm, and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "65",
+        "128",
+        "64",
+        "32"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{5+11}{2}\\cdot 8 = 64$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-1, 3)$ and $(5, 11)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -2,
+            12
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -1,
+                3
+              ],
+              "to": [
+                5,
+                11
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "12",
+        "2",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $12$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "29",
+        "60",
+        "15",
+        "360"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $12$-gon, each is $360\\div 12 = 30^\\circ$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $7$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "50π",
+        "49π",
+        "51π",
+        "98π",
+        "14π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 7^2 = 49π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $3$ cm and $8$ cm, and height $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "77",
+        "75",
+        "38.5",
+        "87",
+        "79"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{3+8}{2}\\cdot 14 = 77$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $10$ cm and $13$ cm, and height $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "69",
+        "137",
+        "138",
+        "120",
+        "140"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{10+13}{2}\\cdot 12 = 138$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 0
+        },
+        "caption": "The clock reads 10:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "300",
+        "58",
+        "61",
+        "60",
+        "62"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 0\\cdot 0.5 = 300^\\circ$. The smaller difference is $60^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "practice-g7-8-geometry-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $9$ cm and width $4$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "45",
+        "36",
+        "37",
+        "72"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area of a rectangle is length times width: $9\\times 4 = 36$ cm²."
+    },
+    {
+      "id": "practice-g7-8-geometry-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $4$ cm and $5$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "9",
+        "6",
+        "7",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|4-5| < c < 4+5$, so $1 < c < 9$. The integer values are $2$ through $8$, giving $7$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "practice-g7-8-geometry-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $10$ cm and $18$ cm, and height $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "140",
+        "98",
+        "197",
+        "196",
+        "206"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{10+18}{2}\\cdot 14 = 196$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "practice-g7-8-geometry-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $24$ cm² and width $4$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "28",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Since area is length times width, the length is $24\\div 4 = 6$ cm."
+    },
+    {
+      "id": "practice-g7-8-geometry-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $75^\\circ$ and $35^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              67.9151656018395,
+              23.498675596547173
+            ]
+          ],
+          "angleLabels": [
+            "75°",
+            "35°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "71",
+        "90",
+        "70",
+        "110"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 75 - 35 = 70^\\circ$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $56^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -60.68717584155982
+            ]
+          ],
+          "angleLabels": [
+            "56°",
+            "62°",
+            "62°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "31",
+        "72",
+        "63",
+        "62"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-56}{2} = 62^\\circ$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "3",
+        "19",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "practice-g7-8-geometry-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $8:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 8,
+          "minute": 0
+        },
+        "caption": "The clock reads 8:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "121",
+        "122",
+        "119",
+        "240"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $8\\cdot 30 + 0\\cdot 0.5 = 240^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

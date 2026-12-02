@@ -1,0 +1,90 @@
+{
+  "id": "g7-8-algebra",
+  "gradeBand": "g7-8",
+  "topic": "algebra",
+  "title": "Quadratics, Systems & Sequences",
+  "tagline": "Structure first, arithmetic second.",
+  "readingMinutes": 9,
+  "overview": "Algebra at this level is about recognizing forms. Systems can be added or subtracted, quadratics can be factored or analyzed with Vieta, and sequences can be summed by pairing.",
+  "sections": [
+    {
+      "heading": "Systems of equations",
+      "body": [
+        "For $x+y=S$ and $x-y=D$, adding gives $2x=S+D$ and subtracting gives $2y=S-D$. This is often faster than substitution.",
+        "For general systems, eliminate one variable by multiplying an equation so the coefficients match, then add or subtract."
+      ]
+    },
+    {
+      "heading": "Quadratics",
+      "body": [
+        "A quadratic $ax^2+bx+c$ can sometimes be factored. For $x^2-5x+6$, find two numbers with product 6 and sum −5: −2 and −3, so $x^2-5x+6=(x-2)(x-3)$.",
+        "Vieta’s formulas give the sum and product of roots without solving: sum $=-b/a$, product $=c/a$."
+      ]
+    },
+    {
+      "heading": "Sequences and series",
+      "body": [
+        "An arithmetic sequence adds a constant d; a geometric sequence multiplies by a constant r.",
+        "The sum of an arithmetic series is the number of terms times the average of the first and last terms: $S_n=\\frac n2(a_1+a_n)$."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Arithmetic nth term",
+      "latex": "a_n=a_1+(n-1)d"
+    },
+    {
+      "label": "Arithmetic sum",
+      "latex": "S_n=\\frac n2(a_1+a_n)"
+    },
+    {
+      "label": "Geometric nth term",
+      "latex": "a_n=a_1r^{n-1}"
+    },
+    {
+      "label": "Vieta: sum and product",
+      "latex": "r_1+r_2=-\\frac ba,\\quad r_1r_2=\\frac ca"
+    },
+    {
+      "label": "Factoring pattern",
+      "latex": "x^2+(p+q)x+pq=(x+p)(x+q)"
+    },
+    {
+      "label": "Exponent rules",
+      "latex": "a^ma^n=a^{m+n},\\quad \\frac{a^m}{a^n}=a^{m-n}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Solve the system $x+y=17$, $x-y=5$.",
+      "hints": [
+        "Add the two equations.",
+        "Then solve for x and substitute."
+      ],
+      "solutionLatex": "Adding gives $2x=22$, so $x=11$. Then $11+y=17$, so $y=6$."
+    },
+    {
+      "promptLatex": "Factor $x^2-7x+12$.",
+      "hints": [
+        "Find two numbers with product 12 and sum −7.",
+        "They are −3 and −4."
+      ],
+      "solutionLatex": "$x^2-7x+12=(x-3)(x-4)$."
+    },
+    {
+      "promptLatex": "What is the sum of the first $20$ terms of $3,7,11,15,\\ldots$?",
+      "hints": [
+        "Find the 20th term.",
+        "Use the average of the first and last terms."
+      ],
+      "solutionLatex": "The 20th term is $3+19\\cdot4=79$. The sum is $\\frac{20}{2}(3+79)=10\\cdot82=820$.",
+      "trick": "Pair the first and last terms; every pair has the same sum."
+    }
+  ],
+  "pitfalls": [
+    "When factoring, the two numbers must multiply to the constant and add to the coefficient of x.",
+    "The sum of roots is $-b/a$, not $b/a$.",
+    "In an arithmetic series, the number of gaps is one less than the number of terms."
+  ]
+}

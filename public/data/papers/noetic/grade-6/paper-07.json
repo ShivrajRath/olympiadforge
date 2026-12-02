@@ -1,0 +1,326 @@
+{
+  "id": "noetic-grade-6-paper-07",
+  "olympiadId": "noetic",
+  "gradeId": "grade-6",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G6-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-6-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $8x + 14 = 30$.",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Subtract $14$ from both sides: $8x = 16$. Divide by $8$: $x = 2$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 0
+        },
+        "caption": "The clock reads 3:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 0\\cdot 0.5 = 90^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $772\\square$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $2$, giving $7722$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $4$. The result is $44$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $44\\div 4 = 11$. Then subtract $7$: $11 - 7 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "5040",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $46^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "134",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 46 = 134^\\circ$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $2$ of the $4$ positions show heads: $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $16$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 16$. Thus $s = 4$ and the brother is $12$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $110_2$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 6$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $18$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $135$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $18$ coins were $5$-cent coins, the value would be $90$ cents. The extra $45$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $9$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 24$.",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Divide both sides by $2$: $x = 24\\div 2 = 12$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $33$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Sunday",
+      "solutionLatex": "Reduce the offset modulo $7$: $33\\equiv 5 \\pmod 7$. Moving $5$ days forward from Tuesday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{60}{25}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2.4",
+      "acceptedAliases": [
+        "12/5"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $60\\div 25 = 2.4$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $10$?",
+      "answerType": "integer",
+      "correctAnswer": "110",
+      "solutionLatex": "List multiples of the larger number, $11$, and stop at the first one divisible by $10$. That value is $110$. Equivalently, $\\operatorname{lcm}(11,10) = \\frac{11\\cdot 10}{\\gcd(11,10)} = 110$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $2$ up moves, for $4$ moves total. Choose the positions of the right moves: $\\binom{4}{2} = 6$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $6$ cm and $10$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|6-10| < c < 6+10$, so $4 < c < 16$. The integer values are $5$ through $15$, giving $11$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $2^2 = 4$. Remaining area: $49 - 4 = 45$ cm²."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Priya, Amara, and Mia each have a different pet: a dog, a cat, or a rabbit. Priya has the dog. Amara does not have the cat. Mia does not have the dog. What pet does Mia have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Priya has the dog. The cat and rabbit remain for Amara and Mia. Since Amara does not have the cat, Amara has the rabbit and Mia has the cat."
+    },
+    {
+      "id": "noetic-grade-6-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{20}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $20 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    }
+  ]
+}

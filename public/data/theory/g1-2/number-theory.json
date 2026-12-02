@@ -1,0 +1,90 @@
+{
+  "id": "g1-2-number-theory",
+  "gradeBand": "g1-2",
+  "topic": "number-theory",
+  "title": "Counting, Place Value & Parity",
+  "tagline": "Build number sense before the tricks arrive.",
+  "readingMinutes": 6,
+  "overview": "Early olympiad problems reward flexible counting: breaking numbers into tens and ones, noticing even and odd patterns, and choosing an addition strategy that avoids carrying mistakes.",
+  "sections": [
+    {
+      "heading": "Place value is a promise",
+      "body": [
+        "In a two-digit number, the left digit counts tens and the right digit counts ones. In $47$, the $4$ means four tens, or $40$, and the $7$ means seven ones.",
+        "This is why $47 + 20$ changes only the tens digit: $47 + 20 = 67$. Adding $3$ changes only the ones digit until it passes $9$, at which point ten ones are exchanged for one ten."
+      ]
+    },
+    {
+      "heading": "Even and odd",
+      "body": [
+        "An even number can be split into two equal whole groups; an odd number leaves one left over. The ones digit decides: 0, 2, 4, 6, 8 are even, while 1, 3, 5, 7, 9 are odd.",
+        "Adding two even numbers gives an even number. Adding two odd numbers also gives an even number, because the two leftovers pair up. Adding one even and one odd leaves an unpaired leftover, so the sum is odd."
+      ]
+    },
+    {
+      "heading": "Make ten first",
+      "body": [
+        "For $8+7$, split $7$ into $2+5$. Then $8+2=10$ and $10+5=15$. The same idea works for $9+6$: $9+1=10$, then $10+5=15$.",
+        "When a problem has several small additions, look for pairs that make ten. This reduces the number of facts you must hold in your head."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Two-digit place value",
+      "latex": "\\overline{ab} = 10a + b",
+      "note": "The digits a and b each stand for 0 through 9."
+    },
+    {
+      "label": "Even number",
+      "latex": "2k",
+      "note": "Twice any whole number is even."
+    },
+    {
+      "label": "Odd number",
+      "latex": "2k+1",
+      "note": "One more than an even number is odd."
+    },
+    {
+      "label": "Make-ten split",
+      "latex": "8+7 = (8+2)+5 = 15"
+    },
+    {
+      "label": "Sum of an odd and an even",
+      "latex": "\\text{odd} + \\text{even} = \\text{odd}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "In the number $362$, what is the value of the digit $6$?",
+      "hints": [
+        "Which place is the 6 in — ones, tens, or hundreds?",
+        "The 6 is in the tens place, so it counts groups of $10$."
+      ],
+      "solutionLatex": "The digit $6$ is in the tens place, so its value is $6\\times 10 = 60$.",
+      "trick": "Read a three-digit number as hundreds + tens + ones."
+    },
+    {
+      "promptLatex": "Is the sum $17+24$ even or odd?",
+      "hints": [
+        "You do not need the exact sum to answer. Look at the ones digits.",
+        "$17$ is odd and $24$ is even."
+      ],
+      "solutionLatex": "An odd number plus an even number is odd. Indeed, $17+24=41$, which is odd.",
+      "trick": "Parity only depends on the ones digits."
+    },
+    {
+      "promptLatex": "A jar has $8$ red marbles and $7$ blue marbles. How many marbles are in the jar?",
+      "hints": [
+        "Split the 7 into 2 and 5 to make a ten.",
+        "$8+2=10$, and then add the remaining $5$."
+      ],
+      "solutionLatex": "Make ten: $8+7 = 8+2+5 = 10+5 = 15$. There are $15$ marbles."
+    }
+  ],
+  "pitfalls": [
+    "Do not confuse the digit in a place with its value: the 6 in 362 is worth 60, not 6.",
+    "A sum of two odd numbers is even, not odd — the two leftovers pair up.",
+    "When counting a collection, touch or cross out each object once so nothing is counted twice."
+  ]
+}

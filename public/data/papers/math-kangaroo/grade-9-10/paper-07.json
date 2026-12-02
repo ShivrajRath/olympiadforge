@@ -1,0 +1,651 @@
+{
+  "id": "math-kangaroo-grade-9-10-paper-07",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-9-10",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grades 9–10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G910-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-3, 2)$ and $(3, 10)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            11
+          ],
+          "points": [
+            {
+              "x": -3,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 10,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -3,
+                2
+              ],
+              "to": [
+                3,
+                10
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "20",
+        "12",
+        "14",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 3x - 40 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "7",
+        "6",
+        "3",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $(x + 5)(x - 8) = 0$. The roots are $-5$ and $8$; the larger is $8$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $8$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "41",
+        "20",
+        "40",
+        "38"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 8\\cdot 10 = 40$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "17.5",
+        "45",
+        "34",
+        "21",
+        "35"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $8$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "80π",
+        "199π",
+        "200π",
+        "40π",
+        "100π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 8 = 200\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $160$. If one of the integers is $32$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "39",
+        "40",
+        "41",
+        "8",
+        "48"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 160}{32} = 40$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $176$ km at an average speed of $44$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "14",
+        "4",
+        "6",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use $t=d/r$: $176\\div 44 = 4$ hours."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "512",
+        "128",
+        "254",
+        "258",
+        "256"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $5$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "black",
+        "It depends on the route",
+        "Neither colour",
+        "white",
+        "None of these"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/11",
+        "7/12",
+        "1/6",
+        "1/2",
+        "7/13"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $7$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "49π",
+        "16π",
+        "14",
+        "28π",
+        "14π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 7 = 14π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "1440",
+        "730",
+        "720",
+        "719",
+        "721"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $16^2 - 4^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "240",
+        "239",
+        "272",
+        "120"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (16-4)(16+4) = 12\\cdot 20 = 240$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Leo says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Leo",
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Priya"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Leo were truthful, then Leo would be a liar, a contradiction. So Leo is a liar. The statement “both Priya and I are liars” is therefore false. Since Leo is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $120!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "26",
+        "38",
+        "56",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 120/5\\right\\rfloor + \\left\\lfloor 120/25\\right\\rfloor + \\left\\lfloor 120/125\\right\\rfloor = 24 + 4 + 0 = 28$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $2$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "33π",
+        "32π",
+        "34π",
+        "32",
+        "64π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 2 = 32\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $5$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "16",
+        "26",
+        "15",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+5) = 16$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $968$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "14",
+        "5",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $968 = 11^{2}\\cdot 2^{3}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $11$ and $3+1=4$ choices for $2$, so the number of divisors is $3\\cdot 4 = 12$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{14} + 8^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "-2",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{14}$ ends in $4$ and $8^{8}$ ends in $6$. Their sum ends in $(4 + 6) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $9$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "52",
+        "27",
+        "54",
+        "45",
+        "55"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=9$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=5$, $b=4$, and the number is $54$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $12$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "202",
+        "190",
+        "192",
+        "194"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $12\\cdot 16 = 192$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-4, 4)$ and $(-2, 9)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "-5/2",
+        "2/5",
+        "5/2",
+        "5/1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Slope is rise over run: $\\frac{9 - (4)}{-2 - (-4)} = \\frac{5}{2} = 5/2$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "15/16",
+        "30/16",
+        "16/16",
+        "1/4",
+        "1/16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $484$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "19",
+        "4",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor: $484 = 2^{2}\\cdot 11^{2}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $2$ and $2+1=3$ choices for $11$, so the number of divisors is $3\\cdot 3 = 9$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $14$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "49π",
+        "100π",
+        "14π",
+        "98π",
+        "97π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 196\\pi$. A semicircle is half of that: $\\frac{196\\pi}{2} = 98\\pi$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 1x - 6 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "13",
+        "-3",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Factor: $(x + 2)(x - 3) = 0$. The roots are $-2$ and $3$; the larger is $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $5$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "43",
+        "55",
+        "8",
+        "46",
+        "45"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $5\\cdot 9 = 45$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "22",
+        "21",
+        "10.5",
+        "19"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{5+2}{2} = 21$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 7$ such that $5x \\equiv 1 \\pmod{7}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "3",
+        "4",
+        "2",
+        "1.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $5\\cdot 3 = 15 = 2\\cdot 7 + 1$, the inverse is $x=3$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "math-kangaroo-grade-9-10-paper-07-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-4 < 3n - 2 < 9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "2",
+        "8",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Solve the inequality: $-4 + 2 < 3n < 9 + 2$. Dividing by $3$ gives an interval of length $\\frac{13}{3}$; counting the integers in it gives $4$."
+    }
+  ]
+}

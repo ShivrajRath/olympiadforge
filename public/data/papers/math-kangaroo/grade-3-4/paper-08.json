@@ -1,0 +1,490 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-08",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $984\\square$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "-2",
+        "0",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $0$, giving $9840$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $6$ cm long and $3$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "18",
+        "36",
+        "16",
+        "28"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(6+3) = 18$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Leo has $24$ shells. Leo gives $\\frac{3}{4}$ of them to a friend. How many shells does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "9",
+        "17",
+        "28",
+        "18"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the collection into $4$ equal groups: $24\\div 4 = 6$. Take $3$ of those groups: $3\\times 6 = 18$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $8$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "21",
+        "22",
+        "19",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(8+2) = 20$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $414$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "4000",
+        "414",
+        "800",
+        "400",
+        "399"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The digit in the hundreds place is $4$. Its value is $4 \\times 100 = 400$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $4$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "16",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $4$ colors there are $2$ shapes: $4\\times 2 = 8$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "9",
+        "4.5",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each side is $12\\div 4 = 3$ cm. The area is $3^2 = 9$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $235$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "201",
+        "235",
+        "400",
+        "200",
+        "199"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The digit in the hundreds place is $2$. Its value is $2 \\times 100 = 200$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a heptagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "14",
+        "7",
+        "17",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a heptagon has $7$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "17",
+        "16",
+        "64",
+        "7.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $4$ of the $6$ positions show heads: $\\binom{6}{4} = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 3 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "48",
+        "24",
+        "4",
+        "49"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The coins contribute $2^{3} = 8$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $8\\times 6 = 48$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $5$, then multiply by $4$. The result is $68$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "10",
+        "63",
+        "12",
+        "17"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $68\\div 4 = 17$. Then subtract $5$: $17 - 5 = 12$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $24$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "even",
+        "Neither",
+        "None of these",
+        "Both",
+        "odd"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Mateo has some coins. After adding $11$ more, Mateo has $30$. How many did Mateo start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "11",
+        "41",
+        "21",
+        "30"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Work backwards: $30 - 11 = 19$. Mateo started with $19$ coins."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "10",
+        "9",
+        "20",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $5$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "150",
+        "76",
+        "25",
+        "77",
+        "75"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 5\\times 3 = 75$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $4$? $$\\begin{array}{cccc}7 & 1 & 1 & 6 \\\\ 8 & 1 & 9 & 8 \\\\ 4 & 2 & 1 & 7 \\\\ 7 & 8 & 3 & 5\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "23",
+        "21",
+        "15",
+        "25"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Add the entries of row $4$: $7 + 8 + 3 + 5 = 23$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{5}{2}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "1.5",
+        "1.25",
+        "0.5",
+        "5",
+        "2.5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the numerator by the denominator: $5\\div 2 = 2.5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $2,\\ 8,\\ 14,\\ 20,\\ 26, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "31",
+        "30",
+        "32",
+        "52"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $26 + 6 = 32$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $6$ cm and width $11$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "66",
+        "65",
+        "67",
+        "76",
+        "132"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Area of a rectangle is length times width: $6\\times 11 = 66$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $27$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "20",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The middle integer is the average: $27\\div 3 = 9$. The three integers are $8, 9, 10$, so the largest is $10$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $3$. If the output is $51$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "16",
+        "7",
+        "54",
+        "48"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reverse the operations. Subtract first: $51 - 3 = 48$. Then divide by $6$: $48\\div 6 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $13$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "89",
+        "101",
+        "182",
+        "91",
+        "45.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a rectangle is length times width: $13\\times 7 = 91$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-08-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $944$?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "4",
+        "18",
+        "16",
+        "17"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the digits: $9 + 4 + 4 = 17$."
+    }
+  ]
+}

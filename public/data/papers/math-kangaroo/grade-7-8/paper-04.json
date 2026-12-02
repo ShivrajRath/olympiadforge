@@ -1,0 +1,750 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "30",
+        "21",
+        "2",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $4^2 = 16$. Remaining area: $36 - 16 = 20$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $8$ cm and $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "42",
+        "32",
+        "64",
+        "31"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 8\\cdot 8 = 32$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $3:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 3,
+          "minute": 0
+        },
+        "caption": "The clock reads 3:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "89",
+        "180",
+        "90",
+        "100"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $3\\cdot 30 + 0\\cdot 0.5 = 90^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100110_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "39",
+        "48",
+        "40",
+        "36",
+        "38"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 38$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $5$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "33",
+        "28",
+        "56",
+        "26"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{5}\\right\\rfloor + \\left\\lfloor\\frac{60}{3}\\right\\rfloor - \\left\\lfloor\\frac{60}{15}\\right\\rfloor = 12 + 20 - 4 = 28$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $4$ and least common multiple $168$. If one of the integers is $24$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "42",
+        "26",
+        "30",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{4\\cdot 168}{24} = 28$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $50$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "18",
+        "32",
+        "26",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{50}{5}\\right\\rfloor + \\left\\lfloor\\frac{50}{7}\\right\\rfloor - \\left\\lfloor\\frac{50}{35}\\right\\rfloor = 10 + 7 - 1 = 16$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $28$ is divided between two people in the ratio $2:5$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "20",
+        "8",
+        "18",
+        "21"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The ratio has $2+5=7$ equal parts, so each part is $28\\div 7 = 4$. The larger share is $5\\times 4 = 20$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $25$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "25"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "7",
+        "20",
+        "2.5",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $25\\div 5 = 5$ weights."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{14} + 7^{5}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "8",
+        "1",
+        "3",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{14}$ ends in $9$ and $7^{5}$ ends in $7$. Their sum ends in $(9 + 7) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $73\\square4$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "0",
+        "0.5",
+        "2",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $7314$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $48^\\circ$ and $36^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              124.91316881576316,
+              59.588246891117535
+            ]
+          ],
+          "angleLabels": [
+            "48°",
+            "36°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "192",
+        "97",
+        "96",
+        "94"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 48 - 36 = 96^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $72$ and $16$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "6",
+        "16",
+        "9",
+        "88"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $72 = 2^{3} \\cdot 3^{2}$ and $16 = 2^{4}$. Their greatest common divisor is $8$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $10$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "142",
+        "288",
+        "154",
+        "1440",
+        "144"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((10)-2)180 = 1440^\\circ$. Each angle of the regular polygon is $1440\\div 10 = 144^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "122",
+        "240",
+        "25",
+        "60"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $9x + 2 = 74$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "9",
+        "8.22",
+        "8.44",
+        "72"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $2$ from both sides: $9x = 72$. Divide by $9$: $x = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{9} = \\frac{15}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "135",
+        "43",
+        "47",
+        "45",
+        "55"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Cross-multiply: $3x = 9\\cdot 15 = 135$, so $x = 135\\div 3 = 45$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $15$ and $36$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "540",
+        "39",
+        "49",
+        "19.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 15^2 + 36^2 = 225 + 1296 = 1521$, so $c = 39$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $9$ and $17$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "153",
+        "151",
+        "152",
+        "306"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $9$. That value is $153$. Equivalently, $\\operatorname{lcm}(9,17) = \\frac{9\\cdot 17}{\\gcd(9,17)} = 153$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $2$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "white",
+        "It depends on the route",
+        "None of these",
+        "Neither colour",
+        "black"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $8$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "42",
+        "20",
+        "40",
+        "39"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 8\\cdot 10 = 40$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Priya, Omar, and Leo each have a different pet: a dog, a cat, or a rabbit. Priya has the dog. Omar does not have the cat. Leo does not have the dog. What pet does Leo have?",
+      "answerType": "mcq5",
+      "choices": [
+        "dog",
+        "None of these",
+        "rabbit",
+        "cat",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Priya has the dog. The cat and rabbit remain for Omar and Leo. Since Omar does not have the cat, Omar has the rabbit and Leo has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "11/35",
+        "1/3",
+        "1/2",
+        "1/6",
+        "11/36"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $27$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "14",
+        "8",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 27$. The smallest such $w$ is $4$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 12,
+          "rightOnly": 7,
+          "both": 2
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "15",
+        "14",
+        "19",
+        "13"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $12 + 2 = 14$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "25",
+        "10",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $5$ and one leg of length $3$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "8",
+        "2",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 5^2 - 3^2 = 25 - 9 = 16$, so $x = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $4$ and common ratio $3$. What is its $7th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "1458",
+        "2918",
+        "2916",
+        "8748",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 4\\cdot 3^{6} = 2916$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{5}{25} = \\frac{20}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "110",
+        "50",
+        "500",
+        "25",
+        "100"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Cross-multiply: $5x = 25\\cdot 20 = 500$, so $x = 500\\div 5 = 100$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-04-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $21$ is divided between two people in the ratio $2:1$. How much does the person with the smaller share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "7",
+        "5",
+        "21",
+        "17"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The ratio has $2+1=3$ equal parts, so each part is $21\\div 3 = 7$. The smaller share is $1\\times 7 = 7$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    }
+  ]
+}

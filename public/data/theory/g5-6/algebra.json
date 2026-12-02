@@ -1,0 +1,90 @@
+{
+  "id": "g5-6-algebra",
+  "gradeBand": "g5-6",
+  "topic": "algebra",
+  "title": "Fractions, Ratios & Linear Equations",
+  "tagline": "Turn words into one unknown, then undo it.",
+  "readingMinutes": 8,
+  "overview": "This band moves from arithmetic to structure: fraction operations, percent as a rate, ratio as equal shares, and linear equations as balanced statements.",
+  "sections": [
+    {
+      "heading": "Fraction arithmetic",
+      "body": [
+        "To add fractions, use a common denominator. To multiply, multiply numerators and denominators; to divide by a fraction, multiply by its reciprocal.",
+        "Simplify before multiplying when possible; this keeps numbers small and reduces arithmetic errors."
+      ]
+    },
+    {
+      "heading": "Percent, ratio, and rate",
+      "body": [
+        "Percent means “per 100.” Twenty percent of 80 is $0.20\\cdot80=16$. A ratio $a:b$ divides a total into $a+b$ equal parts.",
+        "Rates compare different units. A speed of 60 km/h means 60 kilometres per hour; distance equals rate times time."
+      ]
+    },
+    {
+      "heading": "Linear equations",
+      "body": [
+        "Undo operations in reverse order. For $3x+7=22$, subtract 7 to get $3x=15$, then divide by 3 to get $x=5$.",
+        "Check by substitution. If both sides agree, the solution is correct; if not, find the step where the balance broke."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Adding fractions",
+      "latex": "\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}"
+    },
+    {
+      "label": "Dividing fractions",
+      "latex": "\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}"
+    },
+    {
+      "label": "Percent of a number",
+      "latex": "p\\%\\text{ of }N=\\frac{p}{100}N"
+    },
+    {
+      "label": "Ratio sharing",
+      "latex": "a:b \\Rightarrow \\text{parts }a+b"
+    },
+    {
+      "label": "Distance",
+      "latex": "d=rt"
+    },
+    {
+      "label": "Two-step equation",
+      "latex": "ax+b=c \\Rightarrow x=\\frac{c-b}{a}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Solve $5x-8=27$.",
+      "hints": [
+        "Add 8 to both sides first.",
+        "Then divide by 5."
+      ],
+      "solutionLatex": "$5x=35$, so $x=7$. Check: $5\\cdot7-8=27$."
+    },
+    {
+      "promptLatex": "What is $35\\%$ of $240$?",
+      "hints": [
+        "Write the percent as a decimal.",
+        "$0.35\\cdot240$."
+      ],
+      "solutionLatex": "$35\\%=\\frac{35}{100}=0.35$, and $0.35\\cdot240=84$."
+    },
+    {
+      "promptLatex": "A $90$ cm ribbon is divided in the ratio $2:3$. How long is the longer piece?",
+      "hints": [
+        "How many equal parts are in the ratio?",
+        "Divide the total by 5, then multiply by 3."
+      ],
+      "solutionLatex": "The ratio has $2+3=5$ equal parts, each $90\\div5=18$ cm. The longer piece is $3\\cdot18=54$ cm.",
+      "trick": "Add the ratio parts to find the size of one part."
+    }
+  ],
+  "pitfalls": [
+    "Do not add denominators when adding fractions; only numerators combine over a common denominator.",
+    "A 20% increase followed by a 20% decrease does not return to the original price.",
+    "When solving an equation, apply each inverse operation to the entire side, not just one term."
+  ]
+}

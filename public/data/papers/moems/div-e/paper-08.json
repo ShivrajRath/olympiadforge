@@ -1,0 +1,89 @@
+{
+  "id": "moems-div-e-paper-08",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-08-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $7$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. There are $6$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "moems-div-e-paper-08-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $68$ km at an average speed of $34$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Use $t=d/r$: $68\\div 34 = 2$ hours."
+    },
+    {
+      "id": "moems-div-e-paper-08-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $392$?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Add the digits: $3 + 9 + 2 = 14$."
+    },
+    {
+      "id": "moems-div-e-paper-08-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $7$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $7\\times 9 = 63$ cm²."
+    },
+    {
+      "id": "moems-div-e-paper-08-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{ADAM} \\\\ + \\text{AND} \\\\ + \\text{EVE} \\\\ \\hline \\text{MOVED}\\end{array}$$ What is the value of $\\text{MOVED}$?",
+      "answerType": "integer",
+      "correctAnswer": "10395",
+      "solutionLatex": "The consistent assignment is $\\text{A}=8,\\ \\text{D}=5,\\ \\text{E}=9,\\ \\text{M}=1,\\ \\text{N}=7,\\ \\text{O}=0,\\ \\text{V}=3$. The addition is $8581 + 875 + 939=10395$, so the value of MOVED is $10395$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

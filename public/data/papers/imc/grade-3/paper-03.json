@@ -1,0 +1,303 @@
+{
+  "id": "imc-grade-3-paper-03",
+  "olympiadId": "imc",
+  "gradeId": "grade-3",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G3-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-3-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "128",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $929$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "900",
+      "solutionLatex": "The digit in the hundreds place is $9$. Its value is $9 \\times 100 = 900$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ava is $10$ years old. How old will Ava be in $3$ years?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Add the years that pass: $10 + 3 = 13$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $16$ and $18$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Factor both numbers and take the shared factors: $16 = 2^{4}$ and $18 = 2^{1} \\cdot 3^{2}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $190$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "The digit in the tens place is $9$. Its value is $9 \\times 10 = 90$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $5$, then multiply by $3$. The result is $51$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $51\\div 3 = 17$. Then subtract $5$: $17 - 5 = 12$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $2$. The result is $20$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $20\\div 2 = 10$. Then subtract $3$: $10 - 3 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Choose which $1$ of the $4$ positions show heads: $\\binom{4}{1} = 4$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{53}{20}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2.65",
+      "acceptedAliases": [
+        "53/20"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $53\\div 20 = 2.65$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $167$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "solutionLatex": "The digit in the hundreds place is $1$. Its value is $1 \\times 100 = 100$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $9x = 36$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Divide both sides by $9$: $x = 36\\div 9 = 4$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a square is a right angle. A square has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Nina is taller than Sofia. Sofia is taller than Omar. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Nina",
+      "solutionLatex": "Order the heights: Nina > Sofia > Omar. Therefore Nina is the tallest."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Fold the shape so that the two halves match. A square has $4$ such fold lines."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $1$? $$\\begin{array}{cccc}8 & 5 & 3 & 9 \\\\ 7 & 4 & 6 & 3 \\\\ 6 & 6 & 1 & 4 \\\\ 1 & 5 & 5 & 6\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "solutionLatex": "Add the entries of row $1$: $8 + 5 + 3 + 9 = 25$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $14$ cm and width $5$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $14\\times 5 = 70$ cm²."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 3,
+          "shaded": [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $4$ of them, so the area is $4$ square units."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 27$.",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Divide both sides by $3$: $x = 27\\div 3 = 9$."
+    },
+    {
+      "id": "imc-grade-3-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $8$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=8$: $(2,6), (3,5), (4,4), (5,3), (6,2)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    }
+  ]
+}

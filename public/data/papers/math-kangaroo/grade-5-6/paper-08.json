@@ -1,0 +1,676 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-08",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{4}{5} + \\frac{2}{8}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "21/21",
+        "21/20",
+        "6/13",
+        "11/10",
+        "22/20"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the common denominator $5\\cdot 8 = 40$: $\\frac{32}{40} + \\frac{10}{40} = \\frac{42}{40} = 21/20$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "7",
+        "5",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. There are $6$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $8$ cm and $7$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "15",
+        "11",
+        "26",
+        "23"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The third side $c$ must satisfy $|8-7| < c < 8+7$, so $1 < c < 15$. The integer values are $2$ through $14$, giving $13$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $5$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "10/13",
+        "1/2",
+        "4/13",
+        "8/13",
+        "5/13"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $5$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{5}{13} = 5/13$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{5}{2}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "2.5",
+        "1.25",
+        "4.5",
+        "0.4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the numerator by the denominator: $5\\div 2 = 2.5$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $40\\%$ of $800$?",
+      "answerType": "mcq5",
+      "choices": [
+        "320",
+        "319",
+        "640",
+        "318",
+        "330"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Translate to a product: $40\\%$ of $800$ is $\\frac{40}{100}\\cdot 800 = 320$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose which $2$ of the $5$ positions show heads: $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $22$ heads and $68$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "6",
+        "12",
+        "34",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If all $22$ animals were chickens, there would be $2\\cdot 22 = 44$ legs. The extra $24$ legs come in pairs from rabbits, so there are $12$ rabbits and $10$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1011_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "11",
+        "12",
+        "22",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 1\\cdot 2^{0} = 11$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $36$ cm² and width $3$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "24",
+        "13",
+        "12",
+        "22"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Since area is length times width, the length is $36\\div 3 = 12$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $3$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "8",
+        "7",
+        "18",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The number is $32$ and its reversal is $23$. Their difference is $32 - 23 = 9$, which also equals $9(3 - 2) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "11",
+        "10",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $55$. How old is the brother?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "15",
+        "88",
+        "22",
+        "44"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 55$. Thus $s = 11$ and the brother is $44$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $20^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -515.5538183541248
+            ]
+          ],
+          "angleLabels": [
+            "20°",
+            "80°",
+            "80°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "40",
+        "81",
+        "78",
+        "90"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-20}{2} = 80^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "7",
+        "6",
+        "18",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Volume of a cube is $s^3$: $2^3 = 8$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Felix, Kenji, and Nina each have a different pet: a dog, a cat, or a rabbit. Felix has the dog. Kenji does not have the cat. Nina does not have the dog. What pet does Nina have?",
+      "answerType": "mcq5",
+      "choices": [
+        "dog",
+        "None of these",
+        "cat",
+        "Cannot be determined",
+        "rabbit"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Felix has the dog. The cat and rabbit remain for Kenji and Nina. Since Kenji does not have the cat, Kenji has the rabbit and Nina has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $84$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "54",
+        "28",
+        "27",
+        "13.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The middle integer is the average: $84\\div 3 = 28$. The three integers are $27, 28, 29$, so the smallest is $27$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $13$ cm and height $2$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "26",
+        "25",
+        "52",
+        "27"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $13\\times 2 = 26$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $4.5 + 1.8$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8.1",
+        "2.7",
+        "3.15",
+        "6.3",
+        "12.6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Line up the decimal points and add: $4.5 + 1.8 = 6.3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "74",
+        "62",
+        "32",
+        "66"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $14\\square0$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "6",
+        "3",
+        "8",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $4$, giving $1440$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{14} + 7^{6}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "20",
+        "8",
+        "16",
+        "18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{14}$ ends in $9$ and $7^{6}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{4}{8} + \\frac{1}{3}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "5/11",
+        "10/6",
+        "4/6",
+        "5/6",
+        "6/6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use the common denominator $8\\cdot 3 = 24$: $\\frac{12}{24} + \\frac{8}{24} = \\frac{20}{24} = 5/6$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $22$ heads and $64$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "11",
+        "24",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If all $22$ animals were chickens, there would be $2\\cdot 22 = 44$ legs. The extra $20$ legs come in pairs from rabbits, so there are $10$ rabbits and $12$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/1",
+        "0/2",
+        "1/3",
+        "1/2",
+        "2/2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $7$ favorable outcomes out of $14$ equally likely marbles, so the probability is $\\frac{7}{14} = 1/2$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $14$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither",
+        "Both",
+        "odd",
+        "None of these",
+        "even"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $8$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 8,
+          "cols": 8,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "6",
+        "64",
+        "120",
+        "70"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $8^2 = 64$. Cut-out area: $2^2 = 4$. Remaining area: $64 - 4 = 60$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $2:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 2,
+          "minute": 0
+        },
+        "caption": "The clock reads 2:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "62",
+        "60",
+        "61",
+        "120",
+        "70"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $2\\cdot 30 + 0\\cdot 0.5 = 60^\\circ$. The smaller difference is $60^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $14$ to $141$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "4",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The smallest square at least $14$ is $4^2 = 16$, and the largest at most $141$ is $11^2 = 121$. The square roots run from $4$ to $11$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-08-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $24$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "74",
+        "70",
+        "30",
+        "72",
+        "73"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 24\\cdot 6 = 72$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    }
+  ]
+}

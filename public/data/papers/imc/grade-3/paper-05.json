@@ -1,0 +1,322 @@
+{
+  "id": "imc-grade-3-paper-05",
+  "olympiadId": "imc",
+  "gradeId": "grade-3",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G3-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-3-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $2$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "For each of the $2$ colors there are $5$ shapes: $2\\times 5 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $4$ to $14$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "List the even numbers from $4$ to $14$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Leo is $8$ years old. How old will Leo be in $4$ years?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Add the years that pass: $8 + 4 = 12$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Jonas is taller than Lina. Lina is taller than Noah. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Jonas",
+      "solutionLatex": "Order the heights: Jonas > Lina > Noah. Therefore Jonas is the tallest."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $12$ cm and width $11$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "132",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $12\\times 11 = 132$ cm²."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $10:40$ and arrives at $11:05$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $10:40$ to $11:05$ is $25$ minutes."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a equilateral triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Fold the shape so that the two halves match. A equilateral triangle has $3$ such fold lines."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $322$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "300",
+      "solutionLatex": "The digit in the hundreds place is $3$. Its value is $3 \\times 100 = 300$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "For each of the $3$ colors there are $3$ shapes: $3\\times 3 = 9$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $3$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 3,
+          "shaded": [
+            [
+              5,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $9$ of them, so the area is $9$ square units."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $410$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Add the digits: $4 + 1 + 0 = 5$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $5$. If the input is $4$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "solutionLatex": "First multiply: $5\\times 4 = 20$. Then add: $20 + 5 = 25$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a pentagon have?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a pentagon has $5$ sides."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $48$ and $72$?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "Factor both numbers and take the shared factors: $48 = 2^{4} \\cdot 3^{1}$ and $72 = 2^{3} \\cdot 3^{2}$. Their greatest common divisor is $24$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "For each of the $6$ colors there are $5$ shapes: $6\\times 5 = 30$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Hugo has $35$ stickers. Hugo gives $\\frac{2}{5}$ of them to a friend. How many stickers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $35\\div 5 = 7$. Take $2$ of those groups: $2\\times 7 = 14$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Priya has $25$ erasers. Priya gives $\\frac{4}{5}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $25\\div 5 = 5$. Take $4$ of those groups: $4\\times 5 = 20$."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Wednesday. What day of the week will it be $12$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Monday",
+      "solutionLatex": "Reduce the offset modulo $7$: $12\\equiv 5 \\pmod 7$. Moving $5$ days forward from Wednesday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-3-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $13$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $95$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "If all $13$ coins were $5$-cent coins, the value would be $65$ cents. The extra $30$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $6$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "g5-6-logic",
+  "gradeBand": "g5-6",
+  "topic": "logic",
+  "title": "Invariants, Pigeonholes & Deduction",
+  "tagline": "Track what cannot change.",
+  "readingMinutes": 8,
+  "overview": "Hard-looking problems often collapse once you track parity or another invariant, or count objects against containers. These strategies turn guessing into proof.",
+  "sections": [
+    {
+      "heading": "Invariants and parity",
+      "body": [
+        "An invariant is a quantity that does not change under the allowed moves. If the starting position and the goal disagree on an invariant, the goal is impossible.",
+        "Parity is the most common invariant. A knight always changes square colour; a move that flips two coins preserves the parity of the number of heads."
+      ]
+    },
+    {
+      "heading": "The pigeonhole principle",
+      "body": [
+        "If more than $n$ objects are placed into $n$ boxes, some box contains at least two objects. With 13 people and 12 birth months, two share a birth month.",
+        "The principle proves existence; it does not identify which box is crowded. Look for the “boxes” hidden in the problem statement."
+      ]
+    },
+    {
+      "heading": "Truth-tellers and deduction",
+      "body": [
+        "Assume a statement is true and follow the consequences. If a contradiction appears, that assumption was false. Test the remaining possibility.",
+        "A person who says “I am a liar” cannot be a truth-teller, because that would make the statement true and the speaker a liar. Such self-reference often resolves quickly."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Pigeonhole principle",
+      "latex": "n+1\\text{ objects in }n\\text{ boxes}\\Rightarrow\\text{a collision}"
+    },
+    {
+      "label": "Parity of a sum",
+      "latex": "\\text{odd}+\\text{odd}=\\text{even}"
+    },
+    {
+      "label": "Knight colour change",
+      "latex": "\\text{every knight move flips square colour}"
+    },
+    {
+      "label": "Self-reference test",
+      "latex": "\\text{“I am a liar” cannot be true}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A drawer has socks in $4$ colours. In the dark, how many socks guarantee a matching pair?",
+      "hints": [
+        "What is the worst case without a pair?",
+        "Take one sock of each colour first."
+      ],
+      "solutionLatex": "You could draw one sock of each of the $4$ colours without a pair. The fifth sock must match one of them, so $5$ socks guarantee a pair."
+    },
+    {
+      "promptLatex": "A number is doubled, then $7$ is added. The result is $31$. What was the number?",
+      "hints": [
+        "Undo the addition first.",
+        "$31-7=24$, then halve."
+      ],
+      "solutionLatex": "$31-7=24$ and $24\\div2=12$. Check: $2\\cdot12+7=31$."
+    },
+    {
+      "promptLatex": "A says: “Both B and I are liars.” Who is the truth-teller?",
+      "hints": [
+        "Can A be truthful?",
+        "If A is a liar, is the statement true or false?"
+      ],
+      "solutionLatex": "If A were truthful, A would be a liar, impossible. So A is a liar. A’s statement is false, so B is not a liar; B is the truth-teller.",
+      "trick": "A statement that would make the speaker a liar cannot be true."
+    }
+  ],
+  "pitfalls": [
+    "An invariant proves impossibility only when it differs between start and finish; a matching invariant does not prove possibility.",
+    "Pigeonhole gives existence, not a construction or a count.",
+    "Do not assume a person is truthful just because their statement is convenient; test both possibilities."
+  ]
+}

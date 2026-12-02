@@ -1,0 +1,90 @@
+{
+  "id": "moems-div-e-paper-10",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-10-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $42$ is divided between two people in the ratio $5:2$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The ratio has $5+2=7$ equal parts, so each part is $42\\div 7 = 6$. The smaller share is $2\\times 6 = 12$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "moems-div-e-paper-10-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $13$ to $108$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The smallest square at least $13$ is $4^2 = 16$, and the largest at most $108$ is $10^2 = 100$. The square roots run from $4$ to $10$, giving $7$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "moems-div-e-paper-10-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a decagon have?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a decagon has $10$ sides."
+    },
+    {
+      "id": "moems-div-e-paper-10-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "256",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "moems-div-e-paper-10-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{ADAM} \\\\ + \\text{AND} \\\\ + \\text{EVE} \\\\ \\hline \\text{MOVED}\\end{array}$$ What is the value of $\\text{ADAM}$?",
+      "answerType": "integer",
+      "correctAnswer": "8581",
+      "solutionLatex": "The consistent assignment is $\\text{A}=8,\\ \\text{D}=5,\\ \\text{E}=9,\\ \\text{M}=1,\\ \\text{N}=7,\\ \\text{O}=0,\\ \\text{V}=3$. The addition is $8581 + 875 + 939=10395$, so the value of ADAM is $8581$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

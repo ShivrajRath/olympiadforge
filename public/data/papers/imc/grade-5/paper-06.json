@@ -1,0 +1,292 @@
+{
+  "id": "imc-grade-5-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $9$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "9"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $9\\div 3 = 3$ weights."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $9$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(9+5) = 28$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Mia has $42$ stickers. Mia gives $\\frac{3}{6}$ of them to a friend. How many stickers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Divide the collection into $6$ equal groups: $42\\div 6 = 7$. Take $3$ of those groups: $3\\times 7 = 21$."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $90$ is divided by $7$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "$7\\times 12 = 84$, and $90 - 84 = 6$. So the quotient is $12$ with remainder $6$."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $84$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The middle integer is the average: $84\\div 3 = 28$. The three integers are $27, 28, 29$, so the smallest is $27$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $288$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "144",
+      "solutionLatex": "After the first removal, $288 - \\frac{288}{4} = 216$ remain. After the second, $216 - \\frac{216}{3} = 144$ remain. Equivalently, $288\\cdot\\frac{3}{4}\\cdot\\frac{2}{3} = 144$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "5040",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $10$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $45$ cm² and width $5$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $45\\div 5 = 9$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $10$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "solutionLatex": "Each of the $10$ people shakes $9$ hands, but every handshake is counted twice. The total is $\\frac{10\\cdot 9}{2} = 45$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $8, 17, 26, \\ldots$ with common difference $9$. What is the $8th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "71",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $8 + 7\\cdot 9 = 71$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $16$ cm and width $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "192",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $16\\times 12 = 192$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $36$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $36\\div 9 = 4$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $7$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{7}{2} = 21$."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Mia, Kenji, and Zara each have a different pet: a dog, a cat, or a rabbit. Mia has the dog. Kenji does not have the cat. Zara does not have the dog. What pet does Zara have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Mia has the dog. The cat and rabbit remain for Kenji and Zara. Since Kenji does not have the cat, Kenji has the rabbit and Zara has the cat."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $79\\square7$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $4$, giving $7947$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $11$ odd numbers is added to the even number $28$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-5-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $219$ km at an average speed of $73$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Use $t=d/r$: $219\\div 73 = 3$ hours."
+    }
+  ]
+}

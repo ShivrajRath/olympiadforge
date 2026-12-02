@@ -1,0 +1,299 @@
+{
+  "id": "imc-grade-11-paper-03",
+  "olympiadId": "imc",
+  "gradeId": "grade-11",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 11",
+  "gradeLabel": "Grade 11",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G11-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-11-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $2$ fair six-sided dice are rolled?",
+      "answerType": "decimal",
+      "correctAnswer": "7",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $2$ dice have expected sum $2\\cdot 3.5 = 7$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $5x \\equiv 1 \\pmod{13}$.",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $5\\cdot 8 = 40 = 3\\cdot 13 + 1$, the inverse is $x=8$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $8$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "128π",
+      "acceptedAliases": [
+        "128 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 8 = 128\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Quadratic roots",
+      "stemLatex": "The equation $x^2 - 36 = 0$ has two roots. What is their product?",
+      "answerType": "integer",
+      "correctAnswer": "-36",
+      "solutionLatex": "By Vieta’s formulas, the sum of the roots is $-b/a = 0$ and the product is $c/a = -36$. The requested value is $-36$.",
+      "olympiadTrick": "For $ax^2+bx+c=0$, the sum of roots is $-b/a$ and the product is $c/a$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{5} + 8^{11}$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{5}$ ends in $8$ and $8^{11}$ ends in $2$. Their sum ends in $(8 + 2) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $4$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "white",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Felix says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Kenji",
+      "solutionLatex": "If Felix were truthful, then Felix would be a liar, a contradiction. So Felix is a liar. The statement “both Kenji and I are liars” is therefore false. Since Felix is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $2$ cm and $2$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 2,
+          "r2": 2
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "text",
+      "correctAnswer": "8π",
+      "acceptedAliases": [
+        "8 pi"
+      ],
+      "solutionLatex": "The circumferences are $2\\pi(2)$ and $2\\pi(2)$. Their sum is $2\\pi(2+2) = 8\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$300$ is invested at a simple annual interest rate of $2\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Simple interest is $I=Prt$: $300\\cdot 2\\%\\cdot 2 = 300\\cdot 0.02\\cdot 2 = 12$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $5$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "solutionLatex": "There are $5$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{5}{10} = 1/2$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 11$ such that $10x \\equiv 1 \\pmod{11}$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $10\\cdot 10 = 100 = 9\\cdot 11 + 1$, the inverse is $x=10$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "cm²",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $7\\cdot 4 = 28$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (1)| < 5$?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The inequality means $-4 < x < 6$. The integers strictly between these bounds are $-3, \\ldots, 5$, a total of $9$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $6x \\equiv 1 \\pmod{13}$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $6\\cdot 11 = 66 = 5\\cdot 13 + 1$, the inverse is $x=11$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $6$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "It is possible to draw one sock of each of the $6$ colours without a pair. The next sock must match one of them, so $6+1 = 7$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 7$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Use stars and bars: distribute $7$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{7+1}{1} = 8$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $6$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "18π",
+      "acceptedAliases": [
+        "18 pi"
+      ],
+      "solutionLatex": "A full circle has area $\\pi r^2 = 36\\pi$. A semicircle is half of that: $\\frac{36\\pi}{2} = 18\\pi$ cm²."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Quadratic roots",
+      "stemLatex": "The equation $x^2 - 9x + 20 = 0$ has two roots. What is their sum?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "By Vieta’s formulas, the sum of the roots is $-b/a = 9$ and the product is $c/a = 20$. The requested value is $9$.",
+      "olympiadTrick": "For $ax^2+bx+c=0$, the sum of roots is $-b/a$ and the product is $c/a$."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $6$. Reversing its digits decreases the number by $36$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "51",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=6$ and $9(a-b)=36$, so $a-b=4$. Solving gives $a=5$, $b=1$, and the number is $51$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-11-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "31/32",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    }
+  ]
+}

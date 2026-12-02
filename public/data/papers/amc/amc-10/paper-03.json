@@ -1,0 +1,582 @@
+{
+  "id": "amc-amc-10-paper-03",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-03-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $50\\square0$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "0",
+        "6",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $5000$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 10,
+          "rightOnly": 5,
+          "both": 5
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "7.5",
+        "13",
+        "15",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $10 + 5 = 15$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $60$ cm² and width $5$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "24",
+        "22",
+        "65",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Since area is length times width, the length is $60\\div 5 = 12$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $12$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "1320",
+        "1330",
+        "1321",
+        "220",
+        "2640"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose the offices in order: $12$ choices for president, $11$ for vice-president, and $10$ for treasurer. The total is $12\\cdot 11\\cdot 10 = 1320$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $6$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither colour",
+        "black",
+        "None of these",
+        "white",
+        "It depends on the route"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $5$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "25",
+        "23",
+        "26",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $5$ multiplies the area by $5\\cdot 5 = 25$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $12$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "14",
+        "24",
+        "50",
+        "96"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $12\\cdot 4 = 48$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{5}{25} = \\frac{25}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "125",
+        "123",
+        "625",
+        "250"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Cross-multiply: $5x = 25\\cdot 25 = 625$, so $x = 625\\div 5 = 125$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-2, 3)$ and $(1, 7)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            8
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 1,
+              "y": 7,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -2,
+                3
+              ],
+              "to": [
+                1,
+                7
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "5",
+        "2.5",
+        "10",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "19",
+        "38",
+        "29",
+        "17"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{5}\\right\\rfloor + \\left\\lfloor\\frac{60}{7}\\right\\rfloor - \\left\\lfloor\\frac{60}{35}\\right\\rfloor = 12 + 8 - 1 = 19$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $3$. The result is $24$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "15",
+        "4",
+        "5",
+        "2.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $24\\div 3 = 8$. Then subtract $3$: $8 - 3 = 5$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $4$ identical bags on the left and $36$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "36"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "36",
+        "11",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide both sides by $4$: one bag balances $36\\div 4 = 9$ weights."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $120$. If one of the integers is $40$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "26",
+        "15",
+        "8",
+        "48"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 120}{40} = 24$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $66$ cm² and width $6$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "22",
+        "11",
+        "9",
+        "13"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Since area is length times width, the length is $66\\div 6 = 11$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $9$ terms of the arithmetic sequence with first term $1$ and common difference $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "225",
+        "235",
+        "227",
+        "223",
+        "441"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $9th$ term is $1 + 8\\cdot 6 = 49$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{9}{2}(1+49) = 225$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $6$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/64",
+        "3/32",
+        "63/65",
+        "62/64",
+        "63/64"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{64}$. Therefore the desired probability is $1-\\frac{1}{64} = \\frac{63}{64}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100100_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "36",
+        "72",
+        "18",
+        "37"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 36$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $212$ km at an average speed of $53$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "14",
+        "6",
+        "8",
+        "11236"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $t=d/r$: $212\\div 53 = 4$ hours."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $4$ and least common multiple $48$. If one of the integers is $12$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "18",
+        "26",
+        "12",
+        "32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{4\\cdot 48}{12} = 16$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $8$ cm and $7$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 8,
+          "r2": 7
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "56π",
+        "30",
+        "30π",
+        "31π",
+        "15π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The circumferences are $2\\pi(8)$ and $2\\pi(7)$. Their sum is $2\\pi(8+7) = 30\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $75$ and one leg of length $21$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "54",
+        "70",
+        "82",
+        "96",
+        "72"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 75^2 - 21^2 = 5625 - 441 = 5184$, so $x = 72$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{9} = \\frac{18}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "54",
+        "18",
+        "108",
+        "64"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Cross-multiply: $3x = 9\\cdot 18 = 162$, so $x = 162\\div 3 = 54$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{6}{30} = \\frac{24}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "121",
+        "120",
+        "24",
+        "30",
+        "60"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Cross-multiply: $6x = 30\\cdot 24 = 720$, so $x = 720\\div 6 = 120$."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $23\\cdot 37$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1",
+        "3",
+        "4",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $23\\equiv 3 \\pmod{5}$ and $37\\equiv 2 \\pmod{5}$. Then $23\\cdot 37 \\equiv 3\\cdot 2 = 6 \\equiv 1 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-10-paper-03-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $5$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "96",
+        "58",
+        "50",
+        "120"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $3$ people give $4$ objects, arranged in $(4)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 4! = 48$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    }
+  ]
+}

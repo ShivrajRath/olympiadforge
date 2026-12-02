@@ -1,0 +1,651 @@
+{
+  "id": "math-kangaroo-grade-11-12-paper-02",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-11-12",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grades 11–12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G1112-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "0",
+        "6",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $7$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "37",
+        "70",
+        "35",
+        "140"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{7}{4} = 35$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $7$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "212",
+        "105",
+        "210",
+        "211",
+        "343"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose the offices in order: $7$ choices for president, $6$ for vice-president, and $5$ for treasurer. The total is $7\\cdot 6\\cdot 5 = 210$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $35$ tickets. Adult tickets cost $\\$12$ each and child tickets cost $\\$9$ each. The total revenue is $\\$384$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "10",
+        "13",
+        "24",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $c$ be the number of child tickets and $35-c$ the number of adult tickets. Then $9c + 12(35-c) = 384$. Solving gives $c = 12$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $3$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "2",
+        "14",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "It is possible to draw one sock of each of the $3$ colours without a pair. The next sock must match one of them, so $3+1 = 4$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{21}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "1",
+        "8",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $21 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{8} \\frac{1}{k(k+1)}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16/9",
+        "9/9",
+        "7/9",
+        "9/10",
+        "8/9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{9} = \\frac{8}{9}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $3$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "9",
+        "14",
+        "3.5",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+3) = 7$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "46",
+        "36",
+        "72",
+        "120"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $7$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{7+2}{2} = 36$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(2, -8)$ and $(12, -2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            13
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": 12,
+              "y": -2,
+              "label": "B"
+            },
+            {
+              "x": 7,
+              "y": -5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(8,-6)",
+        "(10,6)",
+        "(14,-10)",
+        "(-7,5)",
+        "(7,-5)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{2+12}{2}, \\frac{-8+-2}{2}\\right) = (7, -5)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "4.5",
+        "9",
+        "6",
+        "11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $15$ and $18$?",
+      "answerType": "mcq5",
+      "choices": [
+        "88",
+        "92",
+        "90",
+        "3",
+        "270"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List multiples of the larger number, $18$, and stop at the first one divisible by $15$. That value is $90$. Equivalently, $\\operatorname{lcm}(15,18) = \\frac{15\\cdot 18}{\\gcd(15,18)} = 90$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $5$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "90",
+        "47",
+        "46",
+        "45"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $5\\cdot 9 = 45$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $5$ hours; a second painter can finish the same wall in $20$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "2",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Their combined rate is $\\frac{1}{5} + \\frac{1}{20} = \\frac{25}{100}$ of the wall per hour. The time is the reciprocal, $\\frac{100}{25} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $7$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "719",
+        "5040",
+        "721",
+        "720"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $6$ people can be arranged in $(6)! = 720$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $38\\cdot 45$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "3",
+        "10",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce each factor first: $38\\equiv 5 \\pmod{11}$ and $45\\equiv 1 \\pmod{11}$. Then $38\\cdot 45 \\equiv 5\\cdot 1 = 5 \\equiv 5 \\pmod{11}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Ivan, Jonas, and Noah — sit in a row of three seats. Ivan sits at an end. Jonas does not sit next to Ivan. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Cannot be determined",
+        "Jonas",
+        "Noah",
+        "Ivan"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Ivan occupies one end. Jonas cannot be next to Ivan, so Jonas must occupy the other end. The middle seat therefore belongs to Noah."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Expected value",
+      "stemLatex": "What is the expected value of the sum when $3$ fair six-sided dice are rolled?",
+      "answerType": "mcq5",
+      "choices": [
+        "10.5",
+        "20.5",
+        "12.5",
+        "3.5",
+        "11.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each die has expected value $\\frac{1+2+3+4+5+6}{6} = 3.5$. Expectation is additive, so $3$ dice have expected sum $3\\cdot 3.5 = 10.5$.",
+      "olympiadTrick": "Expectation is linear even when the dice are not independent."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$200$. Its price is increased by $20\\%$, and the new price is then decreased by $20\\%$. What is the final price?",
+      "answerType": "mcq5",
+      "choices": [
+        "191",
+        "190",
+        "192",
+        "384",
+        "96"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "After the increase: $200(1+20/100) = 240$. After the decrease: $240(1-20/100) = 192$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 17$ such that $6x \\equiv 1 \\pmod{17}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "3",
+        "5",
+        "1.5",
+        "7"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $6\\cdot 3 = 18 = 1\\cdot 17 + 1$, the inverse is $x=3$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $16$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "129π",
+        "256π",
+        "64π",
+        "128π",
+        "128"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 256\\pi$. A semicircle is half of that: $\\frac{256\\pi}{2} = 128\\pi$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $120!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "26",
+        "27",
+        "56",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 120/5\\right\\rfloor + \\left\\lfloor 120/25\\right\\rfloor + \\left\\lfloor 120/125\\right\\rfloor = 24 + 4 + 0 = 28$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $9$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "144",
+        "36π",
+        "143π",
+        "288π",
+        "144π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 9 = 144\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $9$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "35",
+        "38",
+        "36",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $9\\cdot 4 = 36$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $1$ and common ratio $4$. What is its $7th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "4097",
+        "16384",
+        "4106",
+        "4096",
+        "8192"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 1\\cdot 4^{6} = 4096$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $12$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "324",
+        "54",
+        "107",
+        "216",
+        "108"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $12\\cdot 9 = 108$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $5$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "It is possible to draw one sock of each of the $5$ colours without a pair. The next sock must match one of them, so $5+1 = 6$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $8$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "10",
+        "31",
+        "33",
+        "32"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $8\\cdot 4 = 32$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "330",
+        "166",
+        "660",
+        "165",
+        "175"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{8+3}{3} = 165$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-02-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{10} \\frac{1}{k(k+1)}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "9/10",
+        "11/11",
+        "1/11",
+        "10/10",
+        "10/11"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{11} = \\frac{10}{11}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    }
+  ]
+}

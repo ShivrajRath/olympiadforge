@@ -1,0 +1,480 @@
+{
+  "gradeBand": "g3-4",
+  "topic": "number-theory",
+  "problems": [
+    {
+      "id": "practice-g3-4-number-theory-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $10$ to $21$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "List the odd numbers from $10$ to $21$: they form an equally spaced list. Counting them gives $6$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $94\\square0$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $5$, giving $9450$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $290$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "The digit in the tens place is $9$. Its value is $9 \\times 10 = 90$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $3$ to $12$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List the odd numbers from $3$ to $12$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $125$ is divided by $8$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "$8\\times 15 = 120$, and $125 - 120 = 5$. So the quotient is $15$ with remainder $5$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $39$ is divided by $5$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "$5\\times 7 = 35$, and $39 - 35 = 4$. So the quotient is $7$ with remainder $4$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $49$ is divided by $4$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$4\\times 12 = 48$, and $49 - 48 = 1$. So the quotient is $12$ with remainder $1$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $102$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "$9\\times 11 = 99$, and $102 - 99 = 3$. So the quotient is $11$ with remainder $3$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $290$?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Add the digits: $2 + 9 + 0 = 11$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $459$?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Add the digits: $4 + 5 + 9 = 18$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $81$ is divided by $8$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$8\\times 10 = 80$, and $81 - 80 = 1$. So the quotient is $10$ with remainder $1$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $847$?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "Add the digits: $8 + 4 + 7 = 19$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $63$ and $63$?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "solutionLatex": "Factor both numbers and take the shared factors: $63 = 3^{2} \\cdot 7^{1}$ and $63 = 3^{2} \\cdot 7^{1}$. Their greatest common divisor is $63$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $380\\square$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $1$, giving $3801$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $88\\square0$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $2$, giving $8820$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $585$, what is the value of the digit in the tens place?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "160",
+        "78",
+        "90",
+        "82"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The digit in the tens place is $8$. Its value is $8 \\times 10 = 80$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $17\\square3$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "7",
+        "5",
+        "3.5",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $7$, giving $1773$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $20$?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "20",
+        "19",
+        "10",
+        "1"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $20 = 2^{2} \\cdot 5^{1}$. Their greatest common divisor is $20$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $338$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "15",
+        "12",
+        "14",
+        "16"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the digits: $3 + 3 + 8 = 14$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $677$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "600",
+        "300",
+        "610",
+        "602",
+        "601"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The digit in the hundreds place is $6$. Its value is $6 \\times 100 = 600$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $27$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "20",
+        "8",
+        "5",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The middle integer is the average: $27\\div 3 = 9$. The three integers are $8, 9, 10$, so the largest is $10$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $78$ is divided by $7$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "-1",
+        "7",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$7\\times 11 = 77$, and $78 - 77 = 1$. So the quotient is $11$ with remainder $1$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $87$ is divided by $9$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "5",
+        "3",
+        "12",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "$9\\times 9 = 81$, and $87 - 81 = 6$. So the quotient is $9$ with remainder $6$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $971$?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "26",
+        "8.5",
+        "18",
+        "17"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the digits: $9 + 7 + 1 = 17$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $690$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "1200",
+        "6",
+        "600",
+        "610",
+        "602"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The digit in the hundreds place is $6$. Its value is $6 \\times 100 = 600$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $779$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "350",
+        "1400",
+        "779",
+        "700",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The digit in the hundreds place is $7$. Its value is $7 \\times 100 = 700$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $13\\square9$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "5",
+        "4",
+        "2.5",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $5$, giving $1359$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $18$ and $54$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "18",
+        "19",
+        "54",
+        "20"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Factor both numbers and take the shared factors: $18 = 2^{1} \\cdot 3^{2}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $18$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $665$?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "5",
+        "17",
+        "27",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the digits: $6 + 6 + 5 = 17$."
+    },
+    {
+      "id": "practice-g3-4-number-theory-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $6$ to $15$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "2.5",
+        "4",
+        "5",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List the even numbers from $6$ to $15$: they form an equally spaced list. Counting them gives $5$."
+    }
+  ]
+}

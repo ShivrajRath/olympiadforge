@@ -1,0 +1,313 @@
+{
+  "id": "imc-grade-9-paper-08",
+  "olympiadId": "imc",
+  "gradeId": "grade-9",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 9",
+  "gradeLabel": "Grade 9",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G9-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-9-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $7$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "5040",
+      "solutionLatex": "There are $7$ choices for the first position, $6$ for the second, and so on: $7! = 5040$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $6!$ is divided by $11$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Compute the product modulo $11$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6 \\bmod 11 = 5$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $395307$ have?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Factor: $395307 = 11^{4}\\cdot 3^{3}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $11$ and $3+1=4$ choices for $3$, so the number of divisors is $5\\cdot 4 = 20$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $142$ km at an average speed of $71$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Use $t=d/r$: $142\\div 71 = 2$ hours."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 8 = 48$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "solutionLatex": "There are $7$ favorable outcomes out of $14$ equally likely marbles, so the probability is $\\frac{7}{14} = 1/2$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $7$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $6$ people: $\\binom{6}{4} = 15$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Tessa says: “Both Ava and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "If Tessa were truthful, then Tessa would be a liar, a contradiction. So Tessa is a liar. The statement “both Ava and I are liars” is therefore false. Since Tessa is a liar, Ava must not be a liar, so Ava is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $13$ terms of the arithmetic sequence with first term $7$ and common difference $7$?",
+      "answerType": "integer",
+      "correctAnswer": "637",
+      "solutionLatex": "The $13th$ term is $7 + 12\\cdot 7 = 91$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{13}{2}(7+91) = 637$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $18$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 18$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 2x - 24 = 0$. What is the larger root?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Factor: $(x + 4)(x - 6) = 0$. The roots are $-4$ and $6$; the larger is $6$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $16$ and $30$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 16^2 + 30^2 = 256 + 900 = 1156$, so $c = 34$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $19$ and difference $7$. What is the smaller number?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Add the equations: $2x = 26$, so $x = 13$. Then $y = 19 - 13 = 6$. The smaller number is $6$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Felix, Nina, and Ravi — sit in a row of three seats. Felix sits at an end. Nina does not sit next to Felix. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Ravi",
+      "solutionLatex": "Felix occupies one end. Nina cannot be next to Felix, so Nina must occupy the other end. The middle seat therefore belongs to Ravi."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(0, 2)$ and $(10, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            11
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 10,
+              "y": 8,
+              "label": "B"
+            },
+            {
+              "x": 5,
+              "y": 5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(5,5)",
+      "acceptedAliases": [
+        "5, 5",
+        "5,5"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{0+10}{2}, \\frac{2+8}{2}\\right) = (5, 5)$."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 7$ such that $6x \\equiv 1 \\pmod{7}$.",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $6\\cdot 6 = 36 = 5\\cdot 7 + 1$, the inverse is $x=6$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-9-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $7$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "43",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=7$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=4$, $b=3$, and the number is $43$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    }
+  ]
+}

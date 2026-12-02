@@ -1,0 +1,367 @@
+{
+  "id": "purple-comet-ms-paper-10",
+  "olympiadId": "purple-comet",
+  "gradeId": "ms",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Middle School",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 60,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "PURPLE-MS-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "This is a team paper. One answer sheet is submitted for the team.",
+    "Give exact answers: integers, reduced fractions, or simplified radical expressions.",
+    "Only the final answer is graded; no partial credit is awarded.",
+    "Calculators, computers, and internet access are not permitted."
+  ],
+  "questions": [
+    {
+      "id": "purple-comet-ms-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $60$ and $63$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "87",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 60^2 + 63^2 = 3600 + 3969 = 7569$, so $c = 87$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $50\\%$ of $300$?",
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "solutionLatex": "Translate to a product: $50\\%$ of $300$ is $\\frac{50}{100}\\cdot 300 = 150$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $4$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "33",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $4^2 = 16$. Remaining area: $49 - 16 = 33$ cm²."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $121^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "59",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 121 = 59^\\circ$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $62$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "$6\\times 10 = 60$, and $62 - 60 = 2$. So the quotient is $10$ with remainder $2$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Choose which $4$ of the $6$ positions show heads: $\\binom{6}{4} = 15$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $9$ odd numbers is added to the even number $4$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $8x = 24$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Divide both sides by $8$: $x = 24\\div 8 = 3$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $72$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "solutionLatex": "The middle even integer is the average, $72\\div 3 = 24$. The three are $22, 24, 26$, so the largest is $26$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 6$?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{6+2}{2} = 28$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $17$ heads and $58$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "If all $17$ animals were chickens, there would be $2\\cdot 17 = 34$ legs. The extra $24$ legs come in pairs from rabbits, so there are $12$ rabbits and $5$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $37$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$9\\times 4 = 36$, and $37 - 36 = 1$. So the quotient is $4$ with remainder $1$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $28$ tickets. Adult tickets cost $\\$14$ each and child tickets cost $\\$10$ each. The total revenue is $\\$348$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Let $c$ be the number of child tickets and $28-c$ the number of adult tickets. Then $10c + 14(28-c) = 348$. Solving gives $c = 11$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{13} + 9^{9}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{13}$ ends in $9$ and $9^{9}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 5,
+          "both": 4
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Add the three regions: $11 + 5 + 4 = 20$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Friday. What day of the week will it be $13$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $13\\equiv 6 \\pmod 7$. Moving $6$ days forward from Friday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $21$ to $41$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $23, 29, 31, 37, 41$, for a total of $5$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $26$ and one leg of length $10$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 26^2 - 10^2 = 676 - 100 = 576$, so $x = 24$."
+    },
+    {
+      "id": "purple-comet-ms-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mateo says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Kenji",
+      "solutionLatex": "If Mateo were truthful, then Mateo would be a liar, a contradiction. So Mateo is a liar. The statement “both Kenji and I are liars” is therefore false. Since Mateo is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    }
+  ]
+}

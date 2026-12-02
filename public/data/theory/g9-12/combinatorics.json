@@ -1,0 +1,90 @@
+{
+  "id": "g9-12-combinatorics",
+  "gradeBand": "g9-12",
+  "topic": "combinatorics",
+  "title": "Bijections, Inclusion–Exclusion & Expectation",
+  "tagline": "Count smarter, not harder.",
+  "readingMinutes": 10,
+  "overview": "Advanced counting is about choosing the right representation. Stars and bars turns solutions into arrangements; inclusion–exclusion repairs overcounts; linearity of expectation turns a random sum into a sum of expectations.",
+  "sections": [
+    {
+      "heading": "Stars and bars and bijections",
+      "body": [
+        "Nonnegative solutions of $x_1+\\cdots+x_k=n$ are in bijection with arrangements of $n$ stars and $k-1$ bars: $\\binom{n+k-1}{k-1}$.",
+        "For positive solutions, set $y_i=x_i-1$; then $y_1+\\cdots+y_k=n-k$ is nonnegative, giving $\\binom{n-1}{k-1}$."
+      ]
+    },
+    {
+      "heading": "Inclusion–exclusion",
+      "body": [
+        "For events, add individual counts, subtract pairwise overlaps, add triple overlaps, and continue alternating. The pattern corrects each element by the number of sets containing it.",
+        "For three sets, $|A\\cup B\\cup C|=\\sum|A|-\\sum|A\\cap B|+|A\\cap B\\cap C|$."
+      ]
+    },
+    {
+      "heading": "Probability and expectation",
+      "body": [
+        "Probability is favorable over total when outcomes are equally likely. The complement is often the fastest route for “at least one.”",
+        "Expectation is linear: $E[X+Y]=E[X]+E[Y]$ even when X and Y are dependent. This is why the expected sum of two dice is 7 without listing all 36 outcomes."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Combinations",
+      "latex": "\\binom{n}{k}=\\frac{n!}{k!(n-k)!}"
+    },
+    {
+      "label": "Stars and bars",
+      "latex": "x_1+\\cdots+x_k=n\\Rightarrow\\binom{n+k-1}{k-1}"
+    },
+    {
+      "label": "Positive solutions",
+      "latex": "x_i\\ge1\\Rightarrow\\binom{n-1}{k-1}"
+    },
+    {
+      "label": "Complement",
+      "latex": "P(\\text{at least one})=1-P(\\text{none})"
+    },
+    {
+      "label": "Linearity of expectation",
+      "latex": "E[X+Y]=E[X]+E[Y]"
+    },
+    {
+      "label": "Circular arrangements",
+      "latex": "(n-1)!"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "How many nonnegative integer solutions does $x+y+z=10$ have?",
+      "hints": [
+        "Use 10 stars and 2 bars.",
+        "$\\binom{10+3-1}{3-1}$."
+      ],
+      "solutionLatex": "$\\binom{12}{2}=66$ solutions."
+    },
+    {
+      "promptLatex": "A fair coin is flipped $4$ times. What is the probability of at least one head?",
+      "hints": [
+        "Use the complement.",
+        "The only way to have no heads is TTTT."
+      ],
+      "solutionLatex": "$P(\\text{no heads})=\\frac{1}{16}$, so $P(\\text{at least one head})=1-\\frac{1}{16}=\\frac{15}{16}$."
+    },
+    {
+      "promptLatex": "What is the expected sum when two fair dice are rolled?",
+      "hints": [
+        "Find the expected value of one die.",
+        "Expectation is additive."
+      ],
+      "solutionLatex": "One die has expected value $\\frac{1+2+3+4+5+6}{6}=3.5$, so two dice have expected sum $7$.",
+      "trick": "You do not need the 36-outcome distribution to use linearity of expectation."
+    }
+  ],
+  "pitfalls": [
+    "Stars and bars counts nonnegative solutions; adding “at least one” restrictions requires a shift first.",
+    "In inclusion–exclusion, the signs alternate; a common error is to subtract the triple intersection.",
+    "Linearity of expectation does not require independence, but computing a product expectation does."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "g5-6-geometry",
+  "gradeBand": "g5-6",
+  "topic": "geometry",
+  "title": "Triangles, Circles & Solids",
+  "tagline": "Angle sums, area formulas, and a first look at π.",
+  "readingMinutes": 8,
+  "overview": "Geometry in the middle grades connects angle reasoning to area and volume. The triangle angle sum unlocks angle chasing; circle formulas introduce π as a ratio; nets turn flat patterns into solids.",
+  "sections": [
+    {
+      "heading": "Triangles and angles",
+      "body": [
+        "The three interior angles of a triangle sum to $180^\\circ$. In an isosceles triangle, the two base angles are equal. In an equilateral triangle, all three angles are $60^\\circ$.",
+        "An exterior angle of a triangle equals the sum of the two remote interior angles. This is a fast way to avoid subtracting from 180 twice."
+      ]
+    },
+    {
+      "heading": "Area",
+      "body": [
+        "A triangle’s area is half its base times its height: $A=\\frac12bh$. A parallelogram’s area is base times height. A trapezoid averages its parallel bases and multiplies by the height.",
+        "For composite figures, split into rectangles and triangles, or subtract a missing piece from a larger rectangle. Never count an overlap twice."
+      ]
+    },
+    {
+      "heading": "Circles and solids",
+      "body": [
+        "A circle’s circumference is $2\\pi r$ and its area is $\\pi r^2$. Leave answers in terms of π unless a decimal approximation is requested.",
+        "Volume counts cubic units. A rectangular prism has volume $\\ell wh$; a cube has volume $s^3$; a cylinder has volume $\\pi r^2h$. A net’s total area is the solid’s surface area."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Triangle angle sum",
+      "latex": "A+B+C=180^\\circ"
+    },
+    {
+      "label": "Triangle area",
+      "latex": "A=\\frac12bh"
+    },
+    {
+      "label": "Parallelogram area",
+      "latex": "A=bh"
+    },
+    {
+      "label": "Trapezoid area",
+      "latex": "A=\\frac{b_1+b_2}{2}h"
+    },
+    {
+      "label": "Circle circumference and area",
+      "latex": "C=2\\pi r,\\quad A=\\pi r^2"
+    },
+    {
+      "label": "Prism volume",
+      "latex": "V=\\ell wh"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Two angles of a triangle measure $72^\\circ$ and $58^\\circ$. What is the third angle?",
+      "hints": [
+        "What is the sum of all three angles?",
+        "Subtract the two known angles from 180."
+      ],
+      "solutionLatex": "$180-72-58=50^\\circ$."
+    },
+    {
+      "promptLatex": "A triangle has base $14$ cm and height $9$ cm. What is its area?",
+      "hints": [
+        "Use half the base times the height.",
+        "$\\frac12\\cdot14\\cdot9$."
+      ],
+      "solutionLatex": "$A=\\frac12(14)(9)=63$ cm².",
+      "trick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "promptLatex": "A circle has radius $6$ cm. What is its circumference, in terms of $\\pi$?",
+      "hints": [
+        "Circumference is $2pi r$.",
+        "Multiply $2\\cdot6$."
+      ],
+      "solutionLatex": "$C=2\\pi(6)=12\\pi$ cm."
+    }
+  ],
+  "pitfalls": [
+    "The slant height of a parallelogram is not its height; use the perpendicular distance between bases.",
+    "Circumference uses $2r$ while area uses $r^2$; they are not interchangeable.",
+    "When subtracting a cut-out region, subtract its area, not its side length."
+  ]
+}

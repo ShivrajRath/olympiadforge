@@ -1,0 +1,704 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-08",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $10$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "719",
+        "722",
+        "720",
+        "1440",
+        "1000"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Choose the offices in order: $10$ choices for president, $9$ for vice-president, and $8$ for treasurer. The total is $10\\cdot 9\\cdot 8 = 720$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $76^\\circ$ and $44^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              76.57223283508576,
+              -21.791023487154007
+            ]
+          ],
+          "angleLabels": [
+            "76°",
+            "44°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "62",
+        "61",
+        "70",
+        "60"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 76 - 44 = 60^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{6} + 7^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "-2",
+        "0",
+        "2",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{6}$ ends in $9$ and $7^{8}$ ends in $1$. Their sum ends in $(9 + 1) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $36$ years old and his son is $11$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "25",
+        "15",
+        "13",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $x$ be the number of years. Then $36+x = 2(11+x)$. Solving gives $x = 36 - 2\\cdot 11 = 14$. Check: $50$ and $25$, and $25\\cdot 2 = 50$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Omar says: “Both Elif and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither is a truth-teller",
+        "Omar",
+        "Both are truth-tellers",
+        "Both are liars",
+        "Elif"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Omar were truthful, then Omar would be a liar, a contradiction. So Omar is a liar. The statement “both Elif and I are liars” is therefore false. Since Omar is a liar, Elif must not be a liar, so Elif is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $56$ cm² and width $7$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "49",
+        "10",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Since area is length times width, the length is $56\\div 7 = 8$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{19}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "9",
+        "7",
+        "8",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $19 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $9$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $17\\cdot 47$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "3",
+        "1",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $17\\equiv 2 \\pmod{5}$ and $47\\equiv 2 \\pmod{5}$. Then $17\\cdot 47 \\equiv 2\\cdot 2 = 4 \\equiv 4 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{21}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "0",
+        "4",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $21 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $2$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{10} + 2^{14}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "7",
+        "4",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{10}$ ends in $4$ and $2^{14}$ ends in $4$. Their sum ends in $(4 + 4) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $57$ km/h for $2$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "mcq5",
+      "choices": [
+        "115",
+        "57",
+        "228",
+        "113",
+        "114"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Distance is rate times time: $57\\times 2 = 114$ km."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, 0)$ and $(6, 4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            7
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 4,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                0
+              ],
+              "to": [
+                6,
+                4
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "7",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{15} = \\frac{6}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "32",
+        "40",
+        "28",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Cross-multiply: $3x = 15\\cdot 6 = 90$, so $x = 90\\div 3 = 30$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "8/9",
+        "9/17",
+        "16/17",
+        "8/17",
+        "7/17"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $8$ favorable outcomes out of $17$ equally likely marbles, so the probability is $\\frac{8}{17} = 8/17$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $70$ is divided between two people in the ratio $3:4$. How much does the person with the smaller share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "60",
+        "10",
+        "32",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The ratio has $3+4=7$ equal parts, so each part is $70\\div 7 = 10$. The smaller share is $3\\times 10 = 30$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $6$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/32",
+        "64/64",
+        "63/64",
+        "63/65",
+        "63/63"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{64}$. Therefore the desired probability is $1-\\frac{1}{64} = \\frac{63}{64}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $20$ and $21$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "28",
+        "31",
+        "29",
+        "14.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 20^2 + 21^2 = 400 + 441 = 841$, so $c = 29$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $4$ and $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "38",
+        "56",
+        "14",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List multiples of the larger number, $7$, and stop at the first one divisible by $4$. That value is $28$. Equivalently, $\\operatorname{lcm}(4,7) = \\frac{4\\cdot 7}{\\gcd(4,7)} = 28$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "27",
+        "19",
+        "9",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{12} = \\frac{12}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "48",
+        "12",
+        "144",
+        "96"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Cross-multiply: $3x = 12\\cdot 12 = 144$, so $x = 144\\div 3 = 48$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $4$ cm and $8$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "17",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|4-8| < c < 4+8$, so $4 < c < 12$. The integer values are $5$ through $11$, giving $7$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $6$ cm and $9$ cm, and height $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "75",
+        "37.5",
+        "77",
+        "73"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{6+9}{2}\\cdot 10 = 75$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Omar, Ravi, and Nina — sit in a row of three seats. Omar sits at an end. Ravi does not sit next to Omar. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "None of these",
+        "Nina",
+        "Ravi",
+        "Omar"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Omar occupies one end. Ravi cannot be next to Omar, so Ravi must occupy the other end. The middle seat therefore belongs to Nina."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-2, -2)$ and $(2, 4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            5
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": 2,
+              "y": 4,
+              "label": "B"
+            },
+            {
+              "x": 0,
+              "y": 1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(0,2)",
+        "(0,1)",
+        "(4,6)",
+        "(0,-1)",
+        "(1,0)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-2+2}{2}, \\frac{-2+4}{2}\\right) = (0, 1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $6x + 2 = 14$.",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "3",
+        "0",
+        "12",
+        "2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Subtract $2$ from both sides: $6x = 12$. Divide by $6$: $x = 2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $48$ is divided between two people in the ratio $2:4$. How much does the person with the smaller share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "48",
+        "16",
+        "15",
+        "26"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The ratio has $2+4=6$ equal parts, so each part is $48\\div 6 = 8$. The smaller share is $2\\times 8 = 16$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Omar, Felix, and Sofia — sit in a row of three seats. Omar sits at an end. Felix does not sit next to Omar. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Omar",
+        "Felix",
+        "None of these",
+        "Cannot be determined",
+        "Sofia"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Omar occupies one end. Felix cannot be next to Omar, so Felix must occupy the other end. The middle seat therefore belongs to Sofia."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "6/8",
+        "7/8",
+        "3/8",
+        "8/8",
+        "1/2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $100$, inclusive, are divisible by $4$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "39",
+        "40",
+        "38",
+        "60"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{100}{4}\\right\\rfloor + \\left\\lfloor\\frac{100}{5}\\right\\rfloor - \\left\\lfloor\\frac{100}{20}\\right\\rfloor = 25 + 20 - 5 = 40$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-08-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $3$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "26",
+        "84",
+        "28",
+        "27"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $2$ members from the other $8$ people: $\\binom{8}{2} = 28$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    }
+  ]
+}

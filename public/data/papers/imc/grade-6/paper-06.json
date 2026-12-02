@@ -1,0 +1,317 @@
+{
+  "id": "imc-grade-6-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $20$ km/h for $2$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "Distance is rate times time: $20\\times 2 = 40$ km."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $8$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $8\\times 6 = 48$ cm²."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $5$ cm and $11$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The third side $c$ must satisfy $|5-11| < c < 5+11$, so $6 < c < 16$. The integer values are $7$ through $15$, giving $9$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $12$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "66",
+      "solutionLatex": "Each of the $12$ people shakes $11$ hands, but every handshake is counted twice. The total is $\\frac{12\\cdot 11}{2} = 66$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $11110_2$?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 30$."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $46^\\circ$ and $40^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              137.42595466541582,
+              53.75716745607045
+            ]
+          ],
+          "angleLabels": [
+            "46°",
+            "40°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "94",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 46 - 40 = 94^\\circ$."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Kenji finished before Omar; Amara finished before Kenji; Lina finished before Amara. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Lina",
+      "solutionLatex": "Chain the clues: Lina finished before Amara, who finished before Kenji, who finished before Omar. The order is Lina, Amara, Kenji, Omar. Lina finished first."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $5$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $65$ and its reversal is $56$. Their difference is $65 - 56 = 9$, which also equals $9(6 - 5) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $32$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $72$ is divided by $5$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "$5\\times 14 = 70$, and $72 - 70 = 2$. So the quotient is $14$ with remainder $2$."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $14$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "91",
+      "solutionLatex": "Each of the $14$ people shakes $13$ hands, but every handshake is counted twice. The total is $\\frac{14\\cdot 13}{2} = 91$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Kenji, Noah, and Ivan each have a different pet: a dog, a cat, or a rabbit. Kenji has the dog. Noah does not have the cat. Ivan does not have the dog. What pet does Ivan have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Kenji has the dog. The cat and rabbit remain for Noah and Ivan. Since Noah does not have the cat, Noah has the rabbit and Ivan has the cat."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $55$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 55$. Thus $s = 11$ and the brother is $44$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $8$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "512",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $8^3 = 512$ cm³."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $21$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "21"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $21\\div 3 = 7$ weights."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $162$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "After the first removal, $162 - \\frac{162}{3} = 108$ remain. After the second, $108 - \\frac{108}{3} = 72$ remain. Equivalently, $162\\cdot\\frac{2}{3}\\cdot\\frac{2}{3} = 72$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{23}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $23 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $8$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-6-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $7$. If the output is $21$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Reverse the operations. Subtract first: $21 - 7 = 14$. Then divide by $2$: $14\\div 2 = 7$."
+    }
+  ]
+}

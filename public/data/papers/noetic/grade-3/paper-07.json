@@ -1,0 +1,320 @@
+{
+  "id": "noetic-grade-3-paper-07",
+  "olympiadId": "noetic",
+  "gradeId": "grade-3",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 3",
+  "gradeLabel": "Grade 3",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G3-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-3-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $43$ is divided by $3$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "unitLabel": "remainder",
+      "solutionLatex": "$3\\times 14 = 42$, and $43 - 42 = 1$. So the quotient is $14$ with remainder $1$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Elif finished before Mia; Zara finished before Elif; Kenji finished before Zara. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Kenji",
+      "solutionLatex": "Chain the clues: Kenji finished before Zara, who finished before Elif, who finished before Mia. The order is Kenji, Zara, Elif, Mia. Kenji finished first."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{34}{25}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "1.36",
+      "acceptedAliases": [
+        "34/25"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $34\\div 25 = 1.36$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Nina has $72$ erasers. Nina gives $\\frac{7}{8}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "unitLabel": "erasers",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $72\\div 8 = 9$. Take $7$ of those groups: $7\\times 9 = 63$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a pentagon have?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a pentagon has $5$ sides."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Ava has $9$ erasers. Ava gives $\\frac{2}{3}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "erasers",
+      "solutionLatex": "Divide the collection into $3$ equal groups: $9\\div 3 = 3$. Take $2$ of those groups: $2\\times 3 = 6$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $4$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=4$: $(1,3), (2,2), (3,1)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $52$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $52\\equiv 3 \\pmod 7$. Moving $3$ days forward from Monday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $62\\square2$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $1$, giving $6212$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $6.2 + 7.2$.",
+      "answerType": "decimal",
+      "correctAnswer": "13.4",
+      "solutionLatex": "Line up the decimal points and add: $6.2 + 7.2 = 13.4$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Jonas has $5$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Jonas make?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $5$ shirts there are $2$ choices of trousers: $5\\times 2 = 10$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:20$ and arrives at $8:55$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:20$ to $8:55$ is $35$ minutes."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 2 = 8$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $12$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "66",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $12$ people shakes $11$ hands, but every handshake is counted twice. The total is $\\frac{12\\cdot 11}{2} = 66$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $13$ cm and width $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "104",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $13\\times 8 = 104$ cm²."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $549$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "500",
+      "solutionLatex": "The digit in the hundreds place is $5$. Its value is $5 \\times 100 = 500$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $539$?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the digits: $5 + 3 + 9 = 17$."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a rectangle (not a square) have?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "units",
+      "solutionLatex": "Fold the shape so that the two halves match. A rectangle (not a square) has $2$ such fold lines."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $10$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $65$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $10$ coins were $5$-cent coins, the value would be $50$ cents. The extra $15$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $3$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-3-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $5$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 5,
+          "shaded": [
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $5$ of them, so the area is $5$ square units."
+    }
+  ]
+}

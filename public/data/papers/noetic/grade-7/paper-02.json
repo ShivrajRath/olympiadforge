@@ -1,0 +1,355 @@
+{
+  "id": "noetic-grade-7-paper-02",
+  "olympiadId": "noetic",
+  "gradeId": "grade-7",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G7-02",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-7-paper-02-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $4^{19}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The units digits of powers of $4$ repeat in a cycle. Since $19 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{2}{5} + \\frac{2}{4}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "9/10",
+      "solutionLatex": "Use the common denominator $5\\cdot 4 = 20$: $\\frac{8}{20} + \\frac{10}{20} = \\frac{18}{20} = 9/10$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $14$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "91",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $14$ people shakes $13$ hands, but every handshake is counted twice. The total is $\\frac{14\\cdot 13}{2} = 91$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $52$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "remainder",
+      "solutionLatex": "$9\\times 5 = 45$, and $52 - 45 = 7$. So the quotient is $5$ with remainder $7$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $10$ heads and $30$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "If all $10$ animals were chickens, there would be $2\\cdot 10 = 20$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $5$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $81$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $81\\div 3 = 27$. The three integers are $26, 27, 28$, so the smallest is $26$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Kenji, Mia, and Elif — sit in a row of three seats. Kenji sits at an end. Mia does not sit next to Kenji. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Elif",
+      "solutionLatex": "Kenji occupies one end. Mia cannot be next to Kenji, so Mia must occupy the other end. The middle seat therefore belongs to Elif."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $6$ terms of the arithmetic sequence with first term $1$ and common difference $1$?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "sum",
+      "solutionLatex": "The $6th$ term is $1 + 5\\cdot 1 = 6$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{6}{2}(1+6) = 21$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{3}{12} = \\frac{12}{x}$, what is $x$?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "Cross-multiply: $3x = 12\\cdot 12 = 144$, so $x = 144\\div 3 = 48$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-6, -2)$ and $(-4, 4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -7,
+            5
+          ],
+          "points": [
+            {
+              "x": -6,
+              "y": -2,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 4,
+              "label": "B"
+            },
+            {
+              "x": -5,
+              "y": 1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-5,1)",
+      "acceptedAliases": [
+        "-5, 1",
+        "-5,1"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-6+-4}{2}, \\frac{-2+4}{2}\\right) = (-5, 1)$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements belong to exactly one of the sets?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 2,
+            "bOnly": 2,
+            "cOnly": 6,
+            "abOnly": 2,
+            "acOnly": 3,
+            "bcOnly": 2,
+            "abc": 3
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "units",
+      "solutionLatex": "Add the three single-set regions: $2+2+6 = 10$. The numbered overlaps do not belong to exactly one set.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $110100_2$?",
+      "answerType": "integer",
+      "correctAnswer": "52",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 52$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 18, 24, \\ldots$ with common difference $6$. What is the $11th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 10\\cdot 6 = 72$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $8$. Reversing its digits decreases the number by $36$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "62",
+      "unitLabel": "sum",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=8$ and $9(a-b)=36$, so $a-b=4$. Solving gives $a=6$, $b=2$, and the number is $62$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $9:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 9,
+          "minute": 0
+        },
+        "caption": "The clock reads 9:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $9\\cdot 30 + 0\\cdot 0.5 = 270^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $6$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "36π",
+      "acceptedAliases": [
+        "36 pi"
+      ],
+      "unitLabel": "cm²",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 6^2 = 36π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $9$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "504",
+      "unitLabel": "ways",
+      "solutionLatex": "Choose the offices in order: $9$ choices for president, $8$ for vice-president, and $7$ for treasurer. The total is $9\\cdot 8\\cdot 7 = 504$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $17$ heads and $50$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "If all $17$ animals were chickens, there would be $2\\cdot 17 = 34$ legs. The extra $16$ legs come in pairs from rabbits, so there are $8$ rabbits and $9$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $16$ and $30$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "34",
+      "unitLabel": "units",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 16^2 + 30^2 = 256 + 900 = 1156$, so $c = 34$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "noetic-grade-7-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/8",
+      "unitLabel": "coins",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    }
+  ]
+}

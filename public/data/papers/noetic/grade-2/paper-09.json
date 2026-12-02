@@ -1,0 +1,293 @@
+{
+  "id": "noetic-grade-2-paper-09",
+  "olympiadId": "noetic",
+  "gradeId": "grade-2",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 2",
+  "gradeLabel": "Grade 2",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 1,
+  "seed": "NOETIC-G2-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-2-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $11$ to $18$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "units",
+      "solutionLatex": "List the odd numbers from $11$ to $18$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: square or heptagon?",
+      "answerType": "text",
+      "correctAnswer": "heptagon",
+      "solutionLatex": "A square has $4$ sides and a heptagon has $7$ sides. The heptagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $3$. If the input is $7$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "38",
+      "solutionLatex": "First multiply: $5\\times 7 = 35$. Then add: $35 + 3 = 38$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: octagon or pentagon?",
+      "answerType": "text",
+      "correctAnswer": "octagon",
+      "solutionLatex": "A octagon has $8$ sides and a pentagon has $5$ sides. The octagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a octagon have?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a octagon has $8$ sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Nina has $6$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Nina make?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $6$ shirts there are $4$ choices of trousers: $6\\times 4 = 24$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $2$ rows, with $7$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "square units",
+      "solutionLatex": "There are $2$ rows of $7$ squares: $2\\times 7 = 14$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Elif has $10$ buttons and finds $7$ more. How many buttons does Elif have now?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "buttons",
+      "solutionLatex": "Add the two groups: $10 + 7 = 17$. Elif now has $17$ buttons."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $2$ identical apples balance $10$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "10"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "apples",
+      "solutionLatex": "If $2$ apples balance $10$ stars, one apple balances $10\\div 2 = 5$ stars."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Tessa has $4$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Tessa make?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $4$ shirts there are $2$ choices of trousers: $4\\times 2 = 8$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Nina has some stickers. After adding $8$ more, Nina has $28$. How many did Nina start with?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "stickers",
+      "solutionLatex": "Work backwards: $28 - 8 = 20$. Nina started with $20$ stickers."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $9$ to $18$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "List the even numbers from $9$ to $18$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Kenji has $48$ buttons and gives half of them away. How many does Kenji give away?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "buttons",
+      "solutionLatex": "Split $48$ into 2 equal groups: $48\\div 2 = 24$. Kenji gives away $24$ buttons."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Ava is taller than Elif. Elif is taller than Jonas. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "Order the heights: Ava > Elif > Jonas. Therefore Ava is the tallest."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $15,\\ 18,\\ 21,\\ 24$. If the pattern continues by adding $3$ each time, what is the next number?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "Each term is $3$ more than the one before. The last term is $24$, so the next is $24 + 3 = 27$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Priya is taller than Hugo. Hugo is taller than Mia. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "Order the heights: Priya > Hugo > Mia. Therefore Priya is the tallest."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $7$. If the input is $10$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "37",
+      "solutionLatex": "First multiply: $3\\times 10 = 30$. Then add: $30 + 7 = 37$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Jonas is taller than Priya. Priya is taller than Tessa. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Jonas",
+      "solutionLatex": "Order the heights: Jonas > Priya > Tessa. Therefore Jonas is the tallest."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $5$ sandwiches, $4$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $5\\times 4\\times 1 = 20$."
+    },
+    {
+      "id": "noetic-grade-2-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 2 = 16$."
+    }
+  ]
+}

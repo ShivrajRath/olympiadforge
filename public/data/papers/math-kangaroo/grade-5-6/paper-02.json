@@ -1,0 +1,681 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-02",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "15",
+        "26",
+        "16",
+        "32"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $17$. Three of the numbers are $23$, $19$, and $13$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "11",
+        "26",
+        "17",
+        "55"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The four numbers must have total $4\\cdot 17 = 68$. The three known numbers sum to $55$, so the fourth is $68 - 55 = 13$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "217",
+        "432",
+        "216",
+        "18"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Volume of a cube is $s^3$: $6^3 = 216$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $6$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "214",
+        "216",
+        "432",
+        "144",
+        "217"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The net has $6$ squares, each of area $6^2 = 36$. The cube’s surface area is $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "1294",
+        "24",
+        "1298",
+        "1297",
+        "1296"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $20$ cm and height $11$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "109",
+        "112",
+        "55",
+        "110"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 20\\cdot 11 = 110$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Tessa has $16$ erasers. Tessa gives $\\frac{1}{4}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "16",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $4$ equal groups: $16\\div 4 = 4$. Take $1$ of those groups: $1\\times 4 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $60$ cm² and width $6$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "12",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Since area is length times width, the length is $60\\div 6 = 10$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "7",
+        "5",
+        "15",
+        "4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=6$: $(1,5), (2,4), (3,3), (4,2), (5,1)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Zara finished before Sofia; Amara finished before Zara; Mia finished before Amara. Who finished first?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Amara",
+        "Sofia",
+        "Mia",
+        "Zara"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Chain the clues: Mia finished before Amara, who finished before Zara, who finished before Sofia. The order is Mia, Amara, Zara, Sofia. Mia finished first."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "42",
+        "32",
+        "64",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $46$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "8",
+        "10",
+        "16",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $16$ legs come in pairs from rabbits, so there are $8$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $7$ cm long and $2$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "18",
+        "14",
+        "16",
+        "28"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(7+2) = 18$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "40",
+        "4",
+        "16",
+        "34"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $2^2 = 4$. Remaining area: $36 - 4 = 32$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "214",
+        "216",
+        "20",
+        "720",
+        "108"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $32$. How old is the brother?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "24",
+        "23",
+        "16",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 32$. Thus $s = 8$ and the brother is $24$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $8$ heads and $26$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If all $8$ animals were chickens, there would be $2\\cdot 8 = 16$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 8$.",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "8",
+        "14",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Divide both sides by $2$: $x = 8\\div 2 = 4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $13^{7}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "3.5",
+        "17",
+        "6",
+        "14"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The units digits of powers of $13$ repeat in a cycle. Since $7 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $35$ and $21$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "5",
+        "3.5",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $35 = 5^{1} \\cdot 7^{1}$ and $21 = 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $7$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Amara has $10$ pencils. Amara gives $\\frac{1}{5}$ of them to a friend. How many pencils does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $10\\div 5 = 2$. Take $1$ of those groups: $1\\times 2 = 2$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "255",
+        "254",
+        "256",
+        "512",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $46$ is divided by $5$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "11",
+        "2",
+        "5",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "$5\\times 9 = 45$, and $46 - 45 = 1$. So the quotient is $9$ with remainder $1$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $324$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "146",
+        "144",
+        "216",
+        "72",
+        "108"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "After the first removal, $324 - \\frac{324}{3} = 216$ remain. After the second, $216 - \\frac{216}{3} = 144$ remain. Equivalently, $324\\cdot\\frac{2}{3}\\cdot\\frac{2}{3} = 144$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $9$, then multiply by $2$. The result is $44$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "15",
+        "11",
+        "22",
+        "6.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $44\\div 2 = 22$. Then subtract $9$: $22 - 9 = 13$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $2$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "16",
+        "34",
+        "22",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The net has $6$ squares, each of area $2^2 = 4$. The cube’s surface area is $6\\cdot 4 = 24$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $96$ and $24$?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "25",
+        "24",
+        "1",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor both numbers and take the shared factors: $96 = 2^{5} \\cdot 3^{1}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $24$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $81$ and $54$?",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "1",
+        "162",
+        "37",
+        "54"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $81 = 3^{4}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $27$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{8}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "0",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-02-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 0
+        },
+        "caption": "The clock reads 5:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "152",
+        "150",
+        "148",
+        "149",
+        "210"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 0\\cdot 0.5 = 150^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

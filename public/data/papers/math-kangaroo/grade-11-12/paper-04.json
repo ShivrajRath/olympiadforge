@@ -1,0 +1,620 @@
+{
+  "id": "math-kangaroo-grade-11-12-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-11-12",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 11–12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G1112-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Elif says: “Both Sofia and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Sofia",
+        "Elif",
+        "Neither is a truth-teller",
+        "Both are liars",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "If Elif were truthful, then Elif would be a liar, a contradiction. So Elif is a liar. The statement “both Sofia and I are liars” is therefore false. Since Elif is a liar, Sofia must not be a liar, so Sofia is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $9$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/4",
+        "4/18",
+        "5/18",
+        "1/2",
+        "10/18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $9$ or more gives $10$ favorable pairs, so the probability is $\\frac{10}{36} = 5/18$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $6$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "32",
+        "22",
+        "23",
+        "20"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+6) = 22$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "53",
+        "54",
+        "55",
+        "110"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List multiples of the larger number, $11$, and stop at the first one divisible by $5$. That value is $55$. Equivalently, $\\operatorname{lcm}(11,5) = \\frac{11\\cdot 5}{\\gcd(11,5)} = 55$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $13$ terms of the arithmetic sequence with first term $8$ and common difference $1$?",
+      "answerType": "mcq5",
+      "choices": [
+        "91",
+        "183",
+        "180",
+        "182",
+        "28"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The $13th$ term is $8 + 12\\cdot 1 = 20$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{13}{2}(8+20) = 182$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $6$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "30",
+        "16",
+        "29",
+        "40"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 6\\cdot 10 = 30$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $10$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "38",
+        "360",
+        "72",
+        "36"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $10$-gon, each is $360\\div 10 = 36^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/16",
+        "1/4",
+        "30/16",
+        "15/17",
+        "15/16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $1225$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "8",
+        "10",
+        "19",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $1225 = 7^{2}\\cdot 5^{2}$. A divisor is formed by choosing an exponent for each prime. There are $2+1=3$ choices for $7$ and $2+1=3$ choices for $5$, so the number of divisors is $3\\cdot 3 = 9$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $75$ and one leg of length $21$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "71",
+        "54",
+        "72",
+        "82",
+        "74"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 75^2 - 21^2 = 5625 - 441 = 5184$, so $x = 72$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $17$. Three of the numbers are $17$, $13$, and $16$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "23",
+        "20",
+        "44",
+        "24"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The four numbers must have total $4\\cdot 17 = 68$. The three known numbers sum to $46$, so the fourth is $68 - 46 = 22$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $30$, inclusive, are divisible by $5$ or $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{30}{5}\\right\\rfloor + \\left\\lfloor\\frac{30}{7}\\right\\rfloor - \\left\\lfloor\\frac{30}{35}\\right\\rfloor = 6 + 4 - 0 = 10$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $8$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "5041",
+        "5050",
+        "5039",
+        "5040",
+        "2520"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $7$ people can be arranged in $(7)! = 5040$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $12$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "8",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $12 = 2^{2} \\cdot 3^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $18$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "13",
+        "6",
+        "2",
+        "3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 18$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $8$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "6/12",
+        "7/18",
+        "5/12",
+        "1/6",
+        "10/12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $8$ or more gives $15$ favorable pairs, so the probability is $\\frac{15}{36} = 5/12$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $17$. Three of the numbers are $24$, $14$, and $19$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "12",
+        "22",
+        "17",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The four numbers must have total $4\\cdot 17 = 68$. The three known numbers sum to $57$, so the fourth is $68 - 57 = 11$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $4$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "16",
+        "26",
+        "64",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $4$ multiplies the area by $4\\cdot 4 = 16$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $36\\cdot 40$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "11",
+        "10",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce each factor first: $36\\equiv 3 \\pmod{11}$ and $40\\equiv 7 \\pmod{11}$. Then $36\\cdot 40 \\equiv 3\\cdot 7 = 21 \\equiv 10 \\pmod{11}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$800$. Its price is increased by $10\\%$, and the new price is then decreased by $10\\%$. What is the final price?",
+      "answerType": "mcq5",
+      "choices": [
+        "800",
+        "790",
+        "793",
+        "792",
+        "880"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "After the increase: $800(1+10/100) = 880$. After the decrease: $880(1-10/100) = 792$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $8$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "2",
+        "12",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 8$. The smallest such $w$ is $2$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $40$, inclusive, are divisible by $3$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "38",
+        "17",
+        "22",
+        "19"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{40}{3}\\right\\rfloor + \\left\\lfloor\\frac{40}{5}\\right\\rfloor - \\left\\lfloor\\frac{40}{15}\\right\\rfloor = 13 + 8 - 2 = 19$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $4$ times those of the smaller triangle. If the smaller triangle has area $5$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "320",
+        "90",
+        "79",
+        "80",
+        "40"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $4$ have area scale factor $4^2 = 16$. The larger area is $5\\cdot 16 = 80$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $3$ cm and height $3$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "13.5π",
+        "27π",
+        "54π",
+        "26π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 3^2\\cdot 3 = 27\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $6$ and least common multiple $180$. If one of the integers is $36$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "40",
+        "36",
+        "28",
+        "32"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{6\\cdot 180}{36} = 30$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $5$ cm and height $4$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "99π",
+        "100π",
+        "20π",
+        "100",
+        "200π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 5^2\\cdot 4 = 100\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $28\\cdot 21$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "1",
+        "3",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce each factor first: $28\\equiv 3 \\pmod{5}$ and $21\\equiv 1 \\pmod{5}$. Then $28\\cdot 21 \\equiv 3\\cdot 1 = 3 \\equiv 3 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-4 < 4n - 3 < 9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "1",
+        "2",
+        "13"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Solve the inequality: $-4 + 3 < 4n < 9 + 3$. Dividing by $4$ gives an interval of length $\\frac{13}{4}$; counting the integers in it gives $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $27$ tickets. Adult tickets cost $\\$10$ each and child tickets cost $\\$8$ each. The total revenue is $\\$244$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "11",
+        "13",
+        "14",
+        "6.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let $c$ be the number of child tickets and $27-c$ the number of adult tickets. Then $8c + 10(27-c) = 244$. Solving gives $c = 13$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-04-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $6$ cm and height $7$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "252",
+        "252π",
+        "84π",
+        "42π",
+        "253π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 6^2\\cdot 7 = 252\\pi$ cm³."
+    }
+  ]
+}

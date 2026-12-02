@@ -1,0 +1,314 @@
+{
+  "id": "imc-grade-7-paper-03",
+  "olympiadId": "imc",
+  "gradeId": "grade-7",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G7-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-7-paper-03-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $50$ is divided between two people in the ratio $2:3$. How much does the person with the larger share receive?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "The ratio has $2+3=5$ equal parts, so each part is $50\\div 5 = 10$. The larger share is $3\\times 10 = 30$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $69$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "solutionLatex": "The middle integer is the average: $69\\div 3 = 23$. The three integers are $22, 23, 24$, so the smallest is $22$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $10$ and one leg of length $6$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 10^2 - 6^2 = 100 - 36 = 64$, so $x = 8$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $12$ cm² and width $3$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $12\\div 3 = 4$ cm."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $2$. The result is $22$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $22\\div 2 = 11$. Then subtract $4$: $11 - 4 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Omar, Mateo, and Lina — sit in a row of three seats. Omar sits at an end. Mateo does not sit next to Omar. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Lina",
+      "solutionLatex": "Omar occupies one end. Mateo cannot be next to Omar, so Mateo must occupy the other end. The middle seat therefore belongs to Lina."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $3$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $3$ independent choices, there are $2^{3} = 8$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $39\\cdot 19$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Reduce each factor first: $39\\equiv 0 \\pmod{13}$ and $19\\equiv 6 \\pmod{13}$. Then $39\\cdot 19 \\equiv 0\\cdot 6 = 0 \\equiv 0 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $4$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{14}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $14 \\bmod 4 = 2$, the relevant position in the cycle gives units digit $4$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, 1)$ and $(6, 5)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -1,
+            7
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 5,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                1
+              ],
+              "to": [
+                6,
+                5
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The horizontal change is $3$ and the vertical change is $4$. By the distance formula, $\\sqrt{3^2+4^2} = \\sqrt{9+16} = 5$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $32$ years old and his son is $6$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Let $x$ be the number of years. Then $32+x = 2(6+x)$. Solving gives $x = 32 - 2\\cdot 6 = 20$. Check: $52$ and $26$, and $26\\cdot 2 = 52$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $61^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "119",
+      "unitLabel": "°",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 61 = 119^\\circ$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/6",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $21$ heads and $64$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "If all $21$ animals were chickens, there would be $2\\cdot 21 = 42$ legs. The extra $22$ legs come in pairs from rabbits, so there are $11$ rabbits and $10$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{5^{6}\\cdot 5^{5}}{5^{3}}$ in the form $5^{n}$. What is $n$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $6 + 5 - 3 = 8$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $4$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $24$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 24$. Thus $s = 8$ and the brother is $16$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $13$ and $14$?",
+      "answerType": "integer",
+      "correctAnswer": "182",
+      "solutionLatex": "List multiples of the larger number, $14$, and stop at the first one divisible by $13$. That value is $182$. Equivalently, $\\operatorname{lcm}(13,14) = \\frac{13\\cdot 14}{\\gcd(13,14)} = 182$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-7-paper-03-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $25\\%$ of a number is $150$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{25}{100}N = 150$, so $N = 150\\cdot\\frac{100}{25} = 600$."
+    }
+  ]
+}

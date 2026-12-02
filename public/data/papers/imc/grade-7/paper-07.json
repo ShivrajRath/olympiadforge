@@ -1,0 +1,314 @@
+{
+  "id": "imc-grade-7-paper-07",
+  "olympiadId": "imc",
+  "gradeId": "grade-7",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G7-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-7-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $9$ cm and $12$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "The third side $c$ must satisfy $|9-12| < c < 9+12$, so $3 < c < 21$. The integer values are $4$ through $20$, giving $17$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $10$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "solutionLatex": "Choose the offices in order: $10$ choices for president, $9$ for vice-president, and $8$ for treasurer. The total is $10\\cdot 9\\cdot 8 = 720$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $29$ to $67$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $29, 31, 37, 41, 43, 47, 53, 59, 61, 67$, for a total of $10$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $5$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "41",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=5$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=4$, $b=1$, and the number is $41$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $17$ heads and $54$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "If all $17$ animals were chickens, there would be $2\\cdot 17 = 34$ legs. The extra $20$ legs come in pairs from rabbits, so there are $10$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "128",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 + 3x + 5$, what is $f(2)$?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "Substitute $x=2$: $4(2)^2 + 3(2) + 5 = 16 + 6 + 5 = 27$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $51^\\circ$ and $28^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              102.23468114031431,
+              75.79759765660975
+            ]
+          ],
+          "angleLabels": [
+            "51°",
+            "28°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "101",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 51 - 28 = 101^\\circ$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $12:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 12,
+          "minute": 30
+        },
+        "caption": "The clock reads 12:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $12\\cdot 30 + 30\\cdot 0.5 = 15^\\circ$. The smaller difference is $165^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $3x + 14 = 29$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Subtract $14$ from both sides: $3x = 15$. Divide by $3$: $x = 5$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $10$ and $9$?",
+      "answerType": "integer",
+      "correctAnswer": "90",
+      "solutionLatex": "List multiples of the larger number, $10$, and stop at the first one divisible by $9$. That value is $90$. Equivalently, $\\operatorname{lcm}(10,9) = \\frac{10\\cdot 9}{\\gcd(10,9)} = 90$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $8$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "56",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $20$ and $28$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Factor both numbers and take the shared factors: $20 = 2^{2} \\cdot 5^{1}$ and $28 = 2^{2} \\cdot 7^{1}$. Their greatest common divisor is $4$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $13$ to $221$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "The smallest square at least $13$ is $4^2 = 16$, and the largest at most $221$ is $14^2 = 196$. The square roots run from $4$ to $14$, giving $11$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $13$ and one leg of length $5$. What is the length of the other leg?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 13^2 - 5^2 = 169 - 25 = 144$, so $x = 12$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $32$ and difference $14$. What is the smaller number?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Add the equations: $2x = 46$, so $x = 23$. Then $y = 32 - 23 = 9$. The smaller number is $9$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Amara, Hugo, and Priya — sit in a row of three seats. Amara sits at an end. Hugo does not sit next to Amara. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "Amara occupies one end. Hugo cannot be next to Amara, so Hugo must occupy the other end. The middle seat therefore belongs to Priya."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-5 < 4n - 1 < 4$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Solve the inequality: $-5 + 1 < 4n < 4 + 1$. Dividing by $4$ gives an interval of length $\\frac{9}{4}$; counting the integers in it gives $2$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $8$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{8}{2} = 28$."
+    },
+    {
+      "id": "imc-grade-7-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Priya, Elif, and Omar each have a different pet: a dog, a cat, or a rabbit. Priya has the dog. Elif does not have the cat. Omar does not have the dog. What pet does Omar have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Priya has the dog. The cat and rabbit remain for Elif and Omar. Since Elif does not have the cat, Elif has the rabbit and Omar has the cat."
+    }
+  ]
+}

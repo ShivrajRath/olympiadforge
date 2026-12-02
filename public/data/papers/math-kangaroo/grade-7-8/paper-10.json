@@ -1,0 +1,698 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-10",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-10",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $17$ to $130$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "9",
+        "5",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The smallest square at least $17$ is $5^2 = 25$, and the largest at most $130$ is $11^2 = 121$. The square roots run from $5$ to $11$, giving $7$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $4$ odd numbers is added to the even number $30$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "odd",
+        "Neither",
+        "None of these",
+        "Both",
+        "even"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $22$ to $150$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "6",
+        "18",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The smallest square at least $22$ is $5^2 = 25$, and the largest at most $150$ is $12^2 = 144$. The square roots run from $5$ to $12$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $800$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "482",
+        "960",
+        "240",
+        "479",
+        "480"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "After the first removal, $800 - \\frac{800}{4} = 600$ remain. After the second, $600 - \\frac{600}{5} = 480$ remain. Equivalently, $800\\cdot\\frac{3}{4}\\cdot\\frac{4}{5} = 480$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $967\\square$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $2$, giving $9672$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $29$ km/h for $6$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "mcq5",
+      "choices": [
+        "87",
+        "175",
+        "174",
+        "176",
+        "4.83"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Distance is rate times time: $29\\times 6 = 174$ km."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $4$ cm, width $5$ cm, and height $5$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "102",
+        "100",
+        "50",
+        "99",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $4\\cdot 5\\cdot 5 = 100$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $6$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "15",
+        "30",
+        "36",
+        "7.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $6$ people shakes $5$ hands, but every handshake is counted twice. The total is $\\frac{6\\cdot 5}{2} = 15$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $6$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "130",
+        "120",
+        "121",
+        "216",
+        "240"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose the offices in order: $6$ choices for president, $5$ for vice-president, and $4$ for treasurer. The total is $6\\cdot 5\\cdot 4 = 120$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $4$ and common ratio $3$. What is its $5th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "323",
+        "16",
+        "108",
+        "324",
+        "162"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 4\\cdot 3^{4} = 324$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Priya says: “Both Amara and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither is a truth-teller",
+        "Priya",
+        "Both are liars",
+        "Both are truth-tellers",
+        "Amara"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Priya were truthful, then Priya would be a liar, a contradiction. So Priya is a liar. The statement “both Amara and I are liars” is therefore false. Since Priya is a liar, Amara must not be a liar, so Amara is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $39^\\circ$ and $39^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              67.82591601659915
+            ]
+          ],
+          "angleLabels": [
+            "39°",
+            "39°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "204",
+        "51",
+        "103",
+        "102",
+        "101"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 39 - 39 = 102^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $7$ cm and $9$ cm, and height $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "256",
+        "64",
+        "144",
+        "128",
+        "130"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{7+9}{2}\\cdot 16 = 128$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $39$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Tuesday",
+        "Monday",
+        "None of these",
+        "Saturday",
+        "Thursday"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce the offset modulo $7$: $39\\equiv 4 \\pmod 7$. Moving $4$ days forward from Thursday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "128",
+        "74",
+        "4",
+        "64",
+        "24"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $3$ positions has $4$ independent choices, so the number of codes is $4^{3} = 64$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Sofia, Priya, and Ivan each have a different pet: a dog, a cat, or a rabbit. Sofia has the dog. Priya does not have the cat. Ivan does not have the dog. What pet does Ivan have?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "rabbit",
+        "cat",
+        "Cannot be determined",
+        "dog"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Sofia has the dog. The cat and rabbit remain for Priya and Ivan. Since Priya does not have the cat, Priya has the rabbit and Ivan has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $4 < 2n + 2 < 15$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "2.5",
+        "10",
+        "6",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Solve the inequality: $4 - 2 < 2n < 15 - 2$. Dividing by $2$ gives an interval of length $\\frac{11}{2}$; counting the integers in it gives $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $64\\square1$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "8",
+        "6",
+        "7",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $7$, giving $6471$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $14\\square7$ is divisible by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "5",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $6$, giving $1467$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $9$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "19π",
+        "9π",
+        "18π",
+        "36π",
+        "81π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 9 = 18π$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "6/9",
+        "7/9",
+        "1/2",
+        "2/9",
+        "7/2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $7$ favorable outcomes out of $9$ equally likely marbles, so the probability is $\\frac{7}{9} = 7/9$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $3$ cm and $6$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "2.5",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The third side $c$ must satisfy $|3-6| < c < 3+6$, so $3 < c < 9$. The integer values are $4$ through $8$, giving $5$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1",
+        "64",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-6, -8)$ and $(-2, -6)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            -1
+          ],
+          "points": [
+            {
+              "x": -6,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": -2,
+              "y": -6,
+              "label": "B"
+            },
+            {
+              "x": -4,
+              "y": -7,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-8,-14)",
+        "(4,2)",
+        "(-4,-7)",
+        "(4,7)",
+        "(-3,-8)"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-6+-2}{2}, \\frac{-8+-6}{2}\\right) = (-4, -7)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $3$ and $4$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "15",
+        "5",
+        "2.5",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 3^2 + 4^2 = 9 + 16 = 25$, so $c = 5$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $37$ tickets. Adult tickets cost $\\$8$ each and child tickets cost $\\$4$ each. The total revenue is $\\$232$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "22",
+        "16",
+        "8",
+        "18"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let $c$ be the number of child tickets and $37-c$ the number of adult tickets. Then $4c + 8(37-c) = 232$. Solving gives $c = 16$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $4$ and least common multiple $84$. If one of the integers is $12$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "28",
+        "32",
+        "27",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{4\\cdot 84}{12} = 28$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-2, 0)$ and $(0, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            3
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 0,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": -1,
+              "y": 1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(2,2)",
+        "(-1,1)",
+        "(0,0)",
+        "(-2,2)",
+        "(1,-1)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-2+0}{2}, \\frac{0+2}{2}\\right) = (-1, 1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$800$. Its price is increased by $10\\%$, and the new price is then decreased by $10\\%$. What is the final price?",
+      "answerType": "mcq5",
+      "choices": [
+        "802",
+        "792",
+        "791",
+        "793",
+        "800"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "After the increase: $800(1+10/100) = 880$. After the decrease: $880(1-10/100) = 792$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-10-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "1295",
+        "1296",
+        "1298",
+        "24",
+        "2592"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "id": "amc-amc-10-paper-09",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-09-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $27$ to $70$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "43",
+        "20",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $29, 31, 37, 41, 43, 47, 53, 59, 61, 67$, for a total of $10$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $8$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "64π",
+        "31π",
+        "32",
+        "16π",
+        "32π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 64\\pi$. A semicircle is half of that: $\\frac{64\\pi}{2} = 32\\pi$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{8} + 7^{10}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "18",
+        "-2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{8}$ ends in $1$ and $7^{10}$ ends in $9$. Their sum ends in $(1 + 9) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $6$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "217",
+        "216",
+        "214",
+        "144",
+        "215"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The net has $6$ squares, each of area $6^2 = 36$. The cube’s surface area is $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}? & 3 & 8 \\\\ 9 & 5 & 1 \\\\ 2 & 7 & 6\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "6",
+        "4",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $4$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "6",
+        "3",
+        "2.5",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use stars and bars: distribute $4$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{4+1}{1} = 5$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $11$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "121π",
+        "11π",
+        "22π",
+        "22",
+        "24π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 11 = 22π$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111110_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "62",
+        "6",
+        "64",
+        "124"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 62$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "4/4",
+        "6/4",
+        "2/4",
+        "3/4",
+        "3/5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $9$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{9}{12} = 3/4$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (1)| < 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "13",
+        "11",
+        "6",
+        "21"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The inequality means $-5 < x < 7$. The integers strictly between these bounds are $-4, \\ldots, 6$, a total of $11$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $4, 12, 20, \\ldots$ with common difference $8$. What is the $15th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "115",
+        "58",
+        "116",
+        "126",
+        "232"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $4 + 14\\cdot 8 = 116$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 3 & ? \\\\ 1 & 5 & 9 \\\\ 6 & 7 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "11",
+        "4",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $4$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $32$. How old is the sister?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "18",
+        "10",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 32$. Thus $s = 8$ and the brother is $24$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{12} + 2^{13}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "10",
+        "4",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{12}$ ends in $6$ and $2^{13}$ ends in $2$. Their sum ends in $(6 + 2) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $8$ heads and $24$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "5",
+        "4",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If all $8$ animals were chickens, there would be $2\\cdot 8 = 16$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $4$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $4$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/3",
+        "2/2",
+        "0/2",
+        "1/2",
+        "1/1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $4$ favorable outcomes out of $8$ equally likely marbles, so the probability is $\\frac{4}{8} = 1/2$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Absolute value inequalities",
+      "stemLatex": "How many integers $x$ satisfy $|x - (1)| < 4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "7",
+        "3.5",
+        "9",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The inequality means $-3 < x < 5$. The integers strictly between these bounds are $-2, \\ldots, 4$, a total of $7$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $3$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "126",
+        "162",
+        "16",
+        "125",
+        "252"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 3\\cdot 7 = 126$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $12$ cm and $5$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "9",
+        "7",
+        "11",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The third side $c$ must satisfy $|12-5| < c < 12+5$, so $7 < c < 17$. The integer values are $8$ through $16$, giving $9$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $4$ and least common multiple $56$. If one of the integers is $28$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "8",
+        "16",
+        "18",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{4\\cdot 56}{28} = 8$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $8$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "2520",
+        "5040",
+        "5041",
+        "5042",
+        "5050"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $7$ people can be arranged in $(7)! = 5040$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $12$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "462",
+        "660",
+        "330",
+        "332",
+        "792"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $11$ people: $\\binom{11}{4} = 330$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $4$ cm and $11$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "14",
+        "7",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The third side $c$ must satisfy $|4-11| < c < 4+11$, so $7 < c < 15$. The integer values are $8$ through $14$, giving $7$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $6x + 7 = 67$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "20",
+        "12",
+        "9",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Subtract $7$ from both sides: $6x = 60$. Divide by $6$: $x = 10$."
+    },
+    {
+      "id": "amc-amc-10-paper-09-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $3$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "36",
+        "52",
+        "54",
+        "53"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The net has $6$ squares, each of area $3^2 = 9$. The cube’s surface area is $6\\cdot 9 = 54$ cm²."
+    }
+  ]
+}

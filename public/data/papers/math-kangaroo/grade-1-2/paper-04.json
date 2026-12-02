@@ -1,0 +1,533 @@
+{
+  "id": "math-kangaroo-grade-1-2-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-1-2",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 1–2",
+  "gradeLabel": "Grades 1–2",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G12-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Jonas has some marbles. After adding $10$ more, Jonas has $28$. How many did Jonas start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "19",
+        "10",
+        "9",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Work backwards: $28 - 10 = 18$. Jonas started with $18$ marbles."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Elif has $6$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Elif make?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "34",
+        "22",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $6$ shirts there are $4$ choices of trousers: $6\\times 4 = 24$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a hexagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "4",
+        "6",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a hexagon has $6$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Elif has $3$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Elif make?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "3",
+        "7",
+        "6",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $3$ shirts there are $2$ choices of trousers: $3\\times 2 = 6$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "10",
+        "6",
+        "24",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 3 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $282$, what is the value of the digit in the hundreds place?",
+      "answerType": "mcq5",
+      "choices": [
+        "200",
+        "400",
+        "2",
+        "282",
+        "210"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The digit in the hundreds place is $2$. Its value is $2 \\times 100 = 200$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $4$ rows, with $4$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "16",
+        "15",
+        "20",
+        "26"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $4$ rows of $4$ squares: $4\\times 4 = 16$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular pentagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "2.5",
+        "4",
+        "6",
+        "10",
+        "5"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular pentagon has $5$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Nina has $2$ shirts and $3$ pairs of trousers. How many different shirt-and-trouser outfits can Nina make?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "12",
+        "3",
+        "5",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $2$ shirts there are $3$ choices of trousers: $2\\times 3 = 6$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Nina has $8$ marbles and finds $8$ more. How many marbles does Nina have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "14",
+        "26",
+        "15",
+        "16"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the two groups: $8 + 8 = 16$. Nina now has $16$ marbles."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Kenji starts with $20$ stickers and gives $7$ away. How many stickers are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "12",
+        "15",
+        "11",
+        "13"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Subtract the number given away: $20 - 7 = 13$. There are $13$ left."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a decagon have?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "10",
+        "8",
+        "12",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a decagon has $10$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Felix has $13$ coins and finds $2$ more. How many coins does Felix have now?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "11",
+        "13",
+        "16",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the two groups: $13 + 2 = 15$. Felix now has $15$ coins."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 13,\\ 19,\\ 25,\\ 31, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "62",
+        "37",
+        "31",
+        "47",
+        "74"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $31 + 6 = 37$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $6$ rows, with $7$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "42",
+        "13",
+        "35",
+        "40"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $6$ rows of $7$ squares: $6\\times 7 = 42$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $30,\\ 40,\\ 50,\\ 60$. If the pattern continues by adding $10$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "80",
+        "60",
+        "70",
+        "140"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each term is $10$ more than the one before. The last term is $60$, so the next is $60 + 10 = 70$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Sofia is taller than Noah. Noah is taller than Ava. Who is the tallest?",
+      "answerType": "mcq5",
+      "choices": [
+        "Noah",
+        "Sofia",
+        "None of these",
+        "Ava",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Order the heights: Sofia > Noah > Ava. Therefore Sofia is the tallest."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Noah has $12$ stickers and gives half of them away. How many does Noah give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "3",
+        "6",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Split $12$ into 2 equal groups: $12\\div 2 = 6$. Noah gives away $6$ stickers."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Elif has $4$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Elif make?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "40",
+        "9",
+        "21",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $4$ shirts there are $5$ choices of trousers: $4\\times 5 = 20$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Sofia has $24$ shells and gives half of them away. How many does Sofia give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "22",
+        "13",
+        "14",
+        "11"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Split $24$ into 2 equal groups: $24\\div 2 = 12$. Sofia gives away $12$ shells."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Repeating patterns",
+      "stemLatex": "A pattern repeats \\text{triangle}, \\text{star}, \\text{triangle}, \\text{star}, \\text{triangle}, \\text{star}, $\\ldots$ What shape comes next?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "square",
+        "star",
+        "triangle",
+        "circle"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The repeating unit is “triangle, star”. The shown sequence ends after triangle, star, triangle, star, triangle, star, so the next shape is triangle."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $5$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 5,
+          "shaded": [
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "18",
+        "16",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Count the shaded unit squares. There are $8$ of them, so the area is $8$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $1$? $$\\begin{array}{cccc}3 & 1 & 2 & 5 \\\\ 5 & 3 & 1 & 5 \\\\ 5 & 7 & 5 & 1 \\\\ 9 & 8 & 9 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "5.5",
+        "11",
+        "9",
+        "22",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Add the entries of row $1$: $3 + 1 + 2 + 5 = 11$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $2,\\ 9,\\ 16,\\ 23,\\ 30, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "39",
+        "18.5",
+        "36",
+        "37"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The pattern grows by $7$ each time. The next term is $30 + 7 = 37$."
+    }
+  ]
+}

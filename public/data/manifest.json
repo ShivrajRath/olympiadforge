@@ -1,0 +1,5579 @@
+{
+  "site": "OlympiadForge",
+  "version": "1.0.0",
+  "edition": "2026 Edition",
+  "generatedAt": "2026-12-02T16:30:37.889Z",
+  "counts": {
+    "olympiads": 6,
+    "divisions": 29,
+    "papers": 290,
+    "questions": 6230,
+    "theoryModules": 25,
+    "practiceProblems": 750
+  },
+  "olympiads": [
+    {
+      "id": "moems",
+      "name": "Math Olympiads for Elementary & Middle Schools",
+      "shortName": "MOEMS",
+      "divisions": [
+        {
+          "id": "div-e",
+          "label": "Division E",
+          "grades": "Grades 4–6",
+          "bands": [
+            "g3-4",
+            "g5-6"
+          ],
+          "questionCount": 5,
+          "timeLimitMinutes": 30,
+          "totalPoints": 5,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "moems-div-e-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-e-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            }
+          ]
+        },
+        {
+          "id": "div-m",
+          "label": "Division M",
+          "grades": "Grades 6–8",
+          "bands": [
+            "g5-6",
+            "g7-8"
+          ],
+          "questionCount": 5,
+          "timeLimitMinutes": 30,
+          "totalPoints": 5,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "moems-div-m-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            },
+            {
+              "id": "moems-div-m-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 5,
+              "questionCount": 5,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 1,
+                "combinatorics": 1,
+                "geometry": 1,
+                "algebra": 1,
+                "logic": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-kangaroo",
+      "name": "Math Kangaroo",
+      "shortName": "Math Kangaroo",
+      "divisions": [
+        {
+          "id": "grade-1-2",
+          "label": "Grades 1–2",
+          "grades": "Grades 1–2",
+          "bands": [
+            "g1-2"
+          ],
+          "questionCount": 24,
+          "timeLimitMinutes": 75,
+          "totalPoints": 120,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-1-2-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-1-2-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-3-4",
+          "label": "Grades 3–4",
+          "grades": "Grades 3–4",
+          "bands": [
+            "g3-4"
+          ],
+          "questionCount": 24,
+          "timeLimitMinutes": 75,
+          "totalPoints": 120,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-3-4-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-3-4-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 96,
+              "questionCount": 24,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 6,
+                "algebra": 5,
+                "logic": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-5-6",
+          "label": "Grades 5–6",
+          "grades": "Grades 5–6",
+          "bands": [
+            "g5-6"
+          ],
+          "questionCount": 30,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-5-6-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-5-6-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-7-8",
+          "label": "Grades 7–8",
+          "grades": "Grades 7–8",
+          "bands": [
+            "g7-8"
+          ],
+          "questionCount": 30,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-7-8-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-7-8-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-9-10",
+          "label": "Grades 9–10",
+          "grades": "Grades 9–10",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 30,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-9-10-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-9-10-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-11-12",
+          "label": "Grades 11–12",
+          "grades": "Grades 11–12",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 30,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "math-kangaroo-grade-11-12-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            },
+            {
+              "id": "math-kangaroo-grade-11-12-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 120,
+              "questionCount": 30,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 8,
+                "algebra": 6,
+                "logic": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noetic",
+      "name": "Noetic Learning Math Contest",
+      "shortName": "Noetic",
+      "divisions": [
+        {
+          "id": "grade-2",
+          "label": "Grade 2",
+          "grades": "Grade 2",
+          "bands": [
+            "g1-2"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-2-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-2-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 1,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-3",
+          "label": "Grade 3",
+          "grades": "Grade 3",
+          "bands": [
+            "g3-4"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-3-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-3-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-4",
+          "label": "Grade 4",
+          "grades": "Grade 4",
+          "bands": [
+            "g3-4"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-4-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-4-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-5",
+          "label": "Grade 5",
+          "grades": "Grade 5",
+          "bands": [
+            "g5-6"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-5-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-5-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-6",
+          "label": "Grade 6",
+          "grades": "Grade 6",
+          "bands": [
+            "g5-6"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-6-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-6-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-7",
+          "label": "Grade 7",
+          "grades": "Grade 7",
+          "bands": [
+            "g7-8"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-7-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-7-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-8",
+          "label": "Grade 8",
+          "grades": "Grade 8",
+          "bands": [
+            "g7-8"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 45,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "noetic-grade-8-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "noetic-grade-8-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 45,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amc",
+      "name": "AMC 8 / 10 / 12",
+      "shortName": "AMC",
+      "divisions": [
+        {
+          "id": "amc-8",
+          "label": "AMC 8",
+          "grades": "Grade 8 & below",
+          "bands": [
+            "g5-6",
+            "g7-8"
+          ],
+          "questionCount": 25,
+          "timeLimitMinutes": 40,
+          "totalPoints": 25,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "amc-amc-8-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-8-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 25,
+              "questionCount": 25,
+              "estimatedMinutes": 40,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "amc-10",
+          "label": "AMC 10",
+          "grades": "Grades 9–10",
+          "bands": [
+            "g7-8",
+            "g9-12"
+          ],
+          "questionCount": 25,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "amc-amc-10-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-10-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "amc-12",
+          "label": "AMC 12",
+          "grades": "Grades 11–12",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 25,
+          "timeLimitMinutes": 75,
+          "totalPoints": 150,
+          "answerFormat": "mcq5",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "amc-amc-12-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            },
+            {
+              "id": "amc-amc-12-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 25,
+              "estimatedMinutes": 75,
+              "topicCounts": {
+                "number-theory": 5,
+                "combinatorics": 5,
+                "geometry": 7,
+                "algebra": 5,
+                "logic": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purple-comet",
+      "name": "Purple Comet! Math Meet",
+      "shortName": "Purple Comet",
+      "divisions": [
+        {
+          "id": "ms",
+          "label": "Middle School",
+          "grades": "Grades 6–8",
+          "bands": [
+            "g5-6",
+            "g7-8"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 60,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "purple-comet-ms-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "purple-comet-ms-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 60,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "hs",
+          "label": "High School",
+          "grades": "Grades 9–12",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 30,
+          "timeLimitMinutes": 90,
+          "totalPoints": 150,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "purple-comet-hs-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            },
+            {
+              "id": "purple-comet-hs-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 150,
+              "questionCount": 30,
+              "estimatedMinutes": 90,
+              "topicCounts": {
+                "number-theory": 6,
+                "combinatorics": 6,
+                "geometry": 6,
+                "algebra": 6,
+                "logic": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imc",
+      "name": "International Math Contest",
+      "shortName": "IMC",
+      "divisions": [
+        {
+          "id": "grade-3",
+          "label": "Grade 3",
+          "grades": "Grade 3",
+          "bands": [
+            "g3-4"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-3-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-3-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-4",
+          "label": "Grade 4",
+          "grades": "Grade 4",
+          "bands": [
+            "g3-4"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-4-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-4-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 2,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-5",
+          "label": "Grade 5",
+          "grades": "Grade 5",
+          "bands": [
+            "g5-6"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-5-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-5-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-6",
+          "label": "Grade 6",
+          "grades": "Grade 6",
+          "bands": [
+            "g5-6"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-6-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-6-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-7",
+          "label": "Grade 7",
+          "grades": "Grade 7",
+          "bands": [
+            "g7-8"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-7-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-7-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 3,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-8",
+          "label": "Grade 8",
+          "grades": "Grade 8",
+          "bands": [
+            "g7-8"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-8-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-8-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-9",
+          "label": "Grade 9",
+          "grades": "Grade 9",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-9-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-9-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-10",
+          "label": "Grade 10",
+          "grades": "Grade 10",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-10-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-10-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "grade-11",
+          "label": "Grade 11",
+          "grades": "Grade 11",
+          "bands": [
+            "g9-12"
+          ],
+          "questionCount": 20,
+          "timeLimitMinutes": 30,
+          "totalPoints": 100,
+          "answerFormat": "short",
+          "paperCount": 10,
+          "papers": [
+            {
+              "id": "imc-grade-11-paper-01",
+              "number": 1,
+              "title": "Mock Paper 01",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-02",
+              "number": 2,
+              "title": "Mock Paper 02",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-03",
+              "number": 3,
+              "title": "Mock Paper 03",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-04",
+              "number": 4,
+              "title": "Mock Paper 04",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-05",
+              "number": 5,
+              "title": "Mock Paper 05",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-06",
+              "number": 6,
+              "title": "Mock Paper 06",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-07",
+              "number": 7,
+              "title": "Mock Paper 07",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-08",
+              "number": 8,
+              "title": "Mock Paper 08",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-09",
+              "number": 9,
+              "title": "Mock Paper 09",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            },
+            {
+              "id": "imc-grade-11-paper-10",
+              "number": 10,
+              "title": "Mock Paper 10",
+              "difficulty": 4,
+              "totalPoints": 100,
+              "questionCount": 20,
+              "estimatedMinutes": 30,
+              "topicCounts": {
+                "number-theory": 4,
+                "combinatorics": 4,
+                "geometry": 4,
+                "algebra": 4,
+                "logic": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "theory": {
+    "gradeBands": [
+      {
+        "id": "g1-2",
+        "label": "Grades 1–2",
+        "grades": "Early elementary",
+        "modules": [
+          {
+            "id": "g1-2-number-theory",
+            "topic": "number-theory",
+            "title": "Counting, Place Value & Parity",
+            "tagline": "Build number sense before the tricks arrive.",
+            "readingMinutes": 6,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g1-2-combinatorics",
+            "topic": "combinatorics",
+            "title": "Counting by Listing",
+            "tagline": "A short list beats a long guess.",
+            "readingMinutes": 6,
+            "formulaCount": 4,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g1-2-geometry",
+            "topic": "geometry",
+            "title": "Shapes, Symmetry & Measurement",
+            "tagline": "See the structure before you measure it.",
+            "readingMinutes": 6,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g1-2-algebra",
+            "topic": "algebra",
+            "title": "Patterns & Number Machines",
+            "tagline": "Find the rule, then use it.",
+            "readingMinutes": 6,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g1-2-logic",
+            "topic": "logic",
+            "title": "Thinking in Order",
+            "tagline": "Use every clue exactly once.",
+            "readingMinutes": 6,
+            "formulaCount": 4,
+            "exampleCount": 3,
+            "practiceCount": 30
+          }
+        ]
+      },
+      {
+        "id": "g3-4",
+        "label": "Grades 3–4",
+        "grades": "Upper elementary",
+        "modules": [
+          {
+            "id": "g3-4-number-theory",
+            "topic": "number-theory",
+            "title": "Factors, Multiples & Divisibility",
+            "tagline": "See the building blocks inside a number.",
+            "readingMinutes": 7,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g3-4-combinatorics",
+            "topic": "combinatorics",
+            "title": "Systematic Counting & Chance",
+            "tagline": "Every possibility, exactly once.",
+            "readingMinutes": 7,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g3-4-geometry",
+            "topic": "geometry",
+            "title": "Perimeter, Area & Angles",
+            "tagline": "Measure the boundary and the surface.",
+            "readingMinutes": 7,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g3-4-algebra",
+            "topic": "algebra",
+            "title": "Sequences, Equations & Fractions",
+            "tagline": "Undo operations and keep both sides equal.",
+            "readingMinutes": 7,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g3-4-logic",
+            "topic": "logic",
+            "title": "Parity, Clues & Working Backwards",
+            "tagline": "A small invariant can settle a large question.",
+            "readingMinutes": 7,
+            "formulaCount": 4,
+            "exampleCount": 3,
+            "practiceCount": 30
+          }
+        ]
+      },
+      {
+        "id": "g5-6",
+        "label": "Grades 5–6",
+        "grades": "Middle school",
+        "modules": [
+          {
+            "id": "g5-6-number-theory",
+            "topic": "number-theory",
+            "title": "Primes, GCD/LCM & Remainders",
+            "tagline": "Break numbers into primes and read the structure.",
+            "readingMinutes": 8,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g5-6-combinatorics",
+            "topic": "combinatorics",
+            "title": "Counting, Venn Diagrams & Probability",
+            "tagline": "Count the whole, then count the overlap.",
+            "readingMinutes": 8,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g5-6-geometry",
+            "topic": "geometry",
+            "title": "Triangles, Circles & Solids",
+            "tagline": "Angle sums, area formulas, and a first look at π.",
+            "readingMinutes": 8,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g5-6-algebra",
+            "topic": "algebra",
+            "title": "Fractions, Ratios & Linear Equations",
+            "tagline": "Turn words into one unknown, then undo it.",
+            "readingMinutes": 8,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g5-6-logic",
+            "topic": "logic",
+            "title": "Invariants, Pigeonholes & Deduction",
+            "tagline": "Track what cannot change.",
+            "readingMinutes": 8,
+            "formulaCount": 4,
+            "exampleCount": 3,
+            "practiceCount": 30
+          }
+        ]
+      },
+      {
+        "id": "g7-8",
+        "label": "Grades 7–8",
+        "grades": "Junior high",
+        "modules": [
+          {
+            "id": "g7-8-number-theory",
+            "topic": "number-theory",
+            "title": "Modular Arithmetic & Number Structure",
+            "tagline": "Remainders are a lens, not a leftover.",
+            "readingMinutes": 9,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g7-8-combinatorics",
+            "topic": "combinatorics",
+            "title": "Permutations, Combinations & Inclusion–Exclusion",
+            "tagline": "Choose, arrange, overcount, and correct.",
+            "readingMinutes": 9,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g7-8-geometry",
+            "topic": "geometry",
+            "title": "Pythagoras, Similarity & Coordinates",
+            "tagline": "Turn lengths into equations.",
+            "readingMinutes": 9,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g7-8-algebra",
+            "topic": "algebra",
+            "title": "Quadratics, Systems & Sequences",
+            "tagline": "Structure first, arithmetic second.",
+            "readingMinutes": 9,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g7-8-logic",
+            "topic": "logic",
+            "title": "Invariants, Extremes & Rigorous Deduction",
+            "tagline": "Prove it, do not just believe it.",
+            "readingMinutes": 9,
+            "formulaCount": 4,
+            "exampleCount": 3,
+            "practiceCount": 30
+          }
+        ]
+      },
+      {
+        "id": "g9-12",
+        "label": "Grades 9–12",
+        "grades": "High school",
+        "modules": [
+          {
+            "id": "g9-12-number-theory",
+            "topic": "number-theory",
+            "title": "Congruences, Inverses & Number Functions",
+            "tagline": "Finite arithmetic with infinite consequences.",
+            "readingMinutes": 10,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g9-12-combinatorics",
+            "topic": "combinatorics",
+            "title": "Bijections, Inclusion–Exclusion & Expectation",
+            "tagline": "Count smarter, not harder.",
+            "readingMinutes": 10,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g9-12-geometry",
+            "topic": "geometry",
+            "title": "Circles, Coordinates & Solid Geometry",
+            "tagline": "Exact lengths, exact areas, exact answers.",
+            "readingMinutes": 10,
+            "formulaCount": 7,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g9-12-algebra",
+            "topic": "algebra",
+            "title": "Functions, Polynomials & Series",
+            "tagline": "Recognize the form and the work collapses.",
+            "readingMinutes": 10,
+            "formulaCount": 6,
+            "exampleCount": 3,
+            "practiceCount": 30
+          },
+          {
+            "id": "g9-12-logic",
+            "topic": "logic",
+            "title": "Invariants, Pigeonhole & Proof Strategies",
+            "tagline": "The shortest proof is the one that finds the right invariant.",
+            "readingMinutes": 10,
+            "formulaCount": 5,
+            "exampleCount": 3,
+            "practiceCount": 30
+          }
+        ]
+      }
+    ]
+  },
+  "practice": [
+    {
+      "gradeBand": "g1-2",
+      "topic": "number-theory",
+      "count": 30,
+      "file": "practice-bank/g1-2/number-theory.json"
+    },
+    {
+      "gradeBand": "g1-2",
+      "topic": "combinatorics",
+      "count": 30,
+      "file": "practice-bank/g1-2/combinatorics.json"
+    },
+    {
+      "gradeBand": "g1-2",
+      "topic": "geometry",
+      "count": 30,
+      "file": "practice-bank/g1-2/geometry.json"
+    },
+    {
+      "gradeBand": "g1-2",
+      "topic": "algebra",
+      "count": 30,
+      "file": "practice-bank/g1-2/algebra.json"
+    },
+    {
+      "gradeBand": "g1-2",
+      "topic": "logic",
+      "count": 30,
+      "file": "practice-bank/g1-2/logic.json"
+    },
+    {
+      "gradeBand": "g3-4",
+      "topic": "number-theory",
+      "count": 30,
+      "file": "practice-bank/g3-4/number-theory.json"
+    },
+    {
+      "gradeBand": "g3-4",
+      "topic": "combinatorics",
+      "count": 30,
+      "file": "practice-bank/g3-4/combinatorics.json"
+    },
+    {
+      "gradeBand": "g3-4",
+      "topic": "geometry",
+      "count": 30,
+      "file": "practice-bank/g3-4/geometry.json"
+    },
+    {
+      "gradeBand": "g3-4",
+      "topic": "algebra",
+      "count": 30,
+      "file": "practice-bank/g3-4/algebra.json"
+    },
+    {
+      "gradeBand": "g3-4",
+      "topic": "logic",
+      "count": 30,
+      "file": "practice-bank/g3-4/logic.json"
+    },
+    {
+      "gradeBand": "g5-6",
+      "topic": "number-theory",
+      "count": 30,
+      "file": "practice-bank/g5-6/number-theory.json"
+    },
+    {
+      "gradeBand": "g5-6",
+      "topic": "combinatorics",
+      "count": 30,
+      "file": "practice-bank/g5-6/combinatorics.json"
+    },
+    {
+      "gradeBand": "g5-6",
+      "topic": "geometry",
+      "count": 30,
+      "file": "practice-bank/g5-6/geometry.json"
+    },
+    {
+      "gradeBand": "g5-6",
+      "topic": "algebra",
+      "count": 30,
+      "file": "practice-bank/g5-6/algebra.json"
+    },
+    {
+      "gradeBand": "g5-6",
+      "topic": "logic",
+      "count": 30,
+      "file": "practice-bank/g5-6/logic.json"
+    },
+    {
+      "gradeBand": "g7-8",
+      "topic": "number-theory",
+      "count": 30,
+      "file": "practice-bank/g7-8/number-theory.json"
+    },
+    {
+      "gradeBand": "g7-8",
+      "topic": "combinatorics",
+      "count": 30,
+      "file": "practice-bank/g7-8/combinatorics.json"
+    },
+    {
+      "gradeBand": "g7-8",
+      "topic": "geometry",
+      "count": 30,
+      "file": "practice-bank/g7-8/geometry.json"
+    },
+    {
+      "gradeBand": "g7-8",
+      "topic": "algebra",
+      "count": 30,
+      "file": "practice-bank/g7-8/algebra.json"
+    },
+    {
+      "gradeBand": "g7-8",
+      "topic": "logic",
+      "count": 30,
+      "file": "practice-bank/g7-8/logic.json"
+    },
+    {
+      "gradeBand": "g9-12",
+      "topic": "number-theory",
+      "count": 30,
+      "file": "practice-bank/g9-12/number-theory.json"
+    },
+    {
+      "gradeBand": "g9-12",
+      "topic": "combinatorics",
+      "count": 30,
+      "file": "practice-bank/g9-12/combinatorics.json"
+    },
+    {
+      "gradeBand": "g9-12",
+      "topic": "geometry",
+      "count": 30,
+      "file": "practice-bank/g9-12/geometry.json"
+    },
+    {
+      "gradeBand": "g9-12",
+      "topic": "algebra",
+      "count": 30,
+      "file": "practice-bank/g9-12/algebra.json"
+    },
+    {
+      "gradeBand": "g9-12",
+      "topic": "logic",
+      "count": 30,
+      "file": "practice-bank/g9-12/logic.json"
+    }
+  ]
+}

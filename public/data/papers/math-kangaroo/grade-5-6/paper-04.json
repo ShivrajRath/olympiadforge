@@ -1,0 +1,787 @@
+{
+  "id": "math-kangaroo-grade-5-6-paper-04",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-5-6",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Grades 5–6",
+  "gradeLabel": "Grades 5–6",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G56-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Mateo has $20$ coins. Mateo gives $\\frac{2}{5}$ of them to a friend. How many coins does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "18",
+        "12",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $20\\div 5 = 4$. Take $2$ of those groups: $2\\times 4 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $50^\\circ$ and $42^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              133.2890480243634,
+              41.90490594132905
+            ]
+          ],
+          "angleLabels": [
+            "50°",
+            "42°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "176",
+        "92",
+        "130",
+        "88"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 50 - 42 = 88^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $24$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "24",
+        "36",
+        "6",
+        "38"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each side is $24\\div 4 = 6$ cm. The area is $6^2 = 36$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Nina has $12$ coins. Nina gives $\\frac{4}{6}$ of them to a friend. How many coins does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "2",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide the collection into $6$ equal groups: $12\\div 6 = 2$. Take $4$ of those groups: $4\\times 2 = 8$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $3$. The result is $33$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "16",
+        "18",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $33\\div 3 = 11$. Then subtract $3$: $11 - 3 = 8$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $162$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{3}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "74",
+        "73",
+        "82",
+        "72"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "After the first removal, $162 - \\frac{162}{3} = 108$ remain. After the second, $108 - \\frac{108}{3} = 72$ remain. Equivalently, $162\\cdot\\frac{2}{3}\\cdot\\frac{2}{3} = 72$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $5$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "49",
+        "34",
+        "24",
+        "26"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $5^2 = 25$. Remaining area: $49 - 25 = 24$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $40$ cm² and width $5$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "18",
+        "9",
+        "8",
+        "16"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Since area is length times width, the length is $40\\div 5 = 8$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "17.5",
+        "45",
+        "37",
+        "35"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $3$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{4} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $87$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "30",
+        "32",
+        "40",
+        "60"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The middle integer is the average: $87\\div 3 = 29$. The three integers are $28, 29, 30$, so the largest is $30$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $66$. What is the largest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "23",
+        "33",
+        "21",
+        "22"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The middle integer is the average: $66\\div 3 = 22$. The three integers are $21, 22, 23$, so the largest is $23$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $7$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "23",
+        "10.5",
+        "22",
+        "21"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $7$ people shakes $6$ hands, but every handshake is counted twice. The total is $\\frac{7\\cdot 6}{2} = 21$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $37$ is divided by $5$, what is the remainder?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "7",
+        "0",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "$5\\times 7 = 35$, and $37 - 35 = 2$. So the quotient is $7$ with remainder $2$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 1 & 6 \\\\ 3 & 5 & ? \\\\ 4 & 9 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $7$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "96",
+        "66",
+        "32",
+        "62",
+        "64"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Volume of a cube is $s^3$: $4^3 = 64$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "3/3",
+        "3/5",
+        "6/4",
+        "4/4",
+        "3/4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $6$ favorable outcomes out of $8$ equally likely marbles, so the probability is $\\frac{6}{8} = 3/4$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $19$ to $75$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "2",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The smallest square at least $19$ is $5^2 = 25$, and the largest at most $75$ is $8^2 = 64$. The square roots run from $5$ to $8$, giving $4$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $4$ identical bags on the left and $32$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "32"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "28",
+        "9",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide both sides by $4$: one bag balances $32\\div 4 = 8$ weights."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{1}{5} + \\frac{6}{8}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "19/20",
+        "19/19",
+        "-11/20",
+        "1",
+        "38/20"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use the common denominator $5\\cdot 8 = 40$: $\\frac{8}{40} + \\frac{30}{40} = \\frac{38}{40} = 19/20$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "3",
+        "8",
+        "6",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $9x + 1 = 28$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "27",
+        "3.11",
+        "3.22"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Subtract $1$ from both sides: $9x = 27$. Divide by $9$: $x = 3$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $18$ heads and $58$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "11",
+        "7",
+        "22",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If all $18$ animals were chickens, there would be $2\\cdot 18 = 36$ legs. The extra $22$ legs come in pairs from rabbits, so there are $11$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $8$ cm and height $7$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "38",
+        "56",
+        "28",
+        "30"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 8\\cdot 7 = 28$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $11$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "56",
+        "110",
+        "55",
+        "57",
+        "27.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{11}{2} = 55$."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "127",
+        "124",
+        "123",
+        "120",
+        "125"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $3$ positions has $5$ independent choices, so the number of codes is $5^{3} = 125$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 30
+        },
+        "caption": "The clock reads 10:30."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "145",
+        "133",
+        "135",
+        "137"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 30\\cdot 0.5 = 315^\\circ$. The smaller difference is $135^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{14} + 8^{6}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "8",
+        "9",
+        "4",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{14}$ ends in $4$ and $8^{6}$ ends in $4$. Their sum ends in $(4 + 4) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $15$ is divided between two people in the ratio $4:1$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "12",
+        "13",
+        "3",
+        "15"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The ratio has $4+1=5$ equal parts, so each part is $15\\div 5 = 3$. The larger share is $4\\times 3 = 12$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "26",
+        "27",
+        "54",
+        "29"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The number is $52$ and its reversal is $25$. Their difference is $52 - 25 = 27$, which also equals $9(5 - 2) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-5-6-paper-04-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $4$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "98",
+        "96",
+        "192",
+        "64",
+        "94"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The net has $6$ squares, each of area $4^2 = 16$. The cube’s surface area is $6\\cdot 16 = 96$ cm²."
+    }
+  ]
+}

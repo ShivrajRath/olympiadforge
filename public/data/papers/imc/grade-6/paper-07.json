@@ -1,0 +1,309 @@
+{
+  "id": "imc-grade-6-paper-07",
+  "olympiadId": "imc",
+  "gradeId": "grade-6",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 6",
+  "gradeLabel": "Grade 6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G6-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-6-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "343",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $7^3 = 343$ cm³."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{29}{10}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2.9",
+      "acceptedAliases": [
+        "29/10"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $29\\div 10 = 2.9$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $8:10$ and arrives at $9:25$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "75",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $8:10$ to $9:25$ is $75$ minutes."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $6$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "3/5",
+      "solutionLatex": "There are $9$ favorable outcomes out of $15$ equally likely marbles, so the probability is $\\frac{9}{15} = 3/5$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $28$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "84",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 28\\cdot 6 = 84$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Ava finished before Mia; Priya finished before Ava; Tessa finished before Priya. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Tessa",
+      "solutionLatex": "Chain the clues: Tessa finished before Priya, who finished before Ava, who finished before Mia. The order is Tessa, Priya, Ava, Mia. Tessa finished first."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{11} + 7^{5}$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{11}$ ends in $3$ and $7^{5}$ ends in $7$. Their sum ends in $(3 + 7) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $60$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "The middle integer is the average: $60\\div 3 = 20$. The three integers are $19, 20, 21$, so the smallest is $19$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $8x = 32$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Divide both sides by $8$: $x = 32\\div 8 = 4$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "solutionLatex": "There are $9$ favorable outcomes out of $18$ equally likely marbles, so the probability is $\\frac{9}{18} = 1/2$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Sunday. What day of the week will it be $39$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $39\\equiv 4 \\pmod 7$. Moving $4$ days forward from Sunday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Priya has $36$ marbles. Priya gives $\\frac{1}{4}$ of them to a friend. How many marbles does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Divide the collection into $4$ equal groups: $36\\div 4 = 9$. Take $1$ of those groups: $1\\times 9 = 9$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $9$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{9}{2} = 36$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $6$ cm long and $5$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "22",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(6+5) = 22$ cm."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $64^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -27.040143484926062
+            ]
+          ],
+          "angleLabels": [
+            "64°",
+            "58°",
+            "58°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-64}{2} = 58^\\circ$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $16$?",
+      "answerType": "integer",
+      "correctAnswer": "176",
+      "solutionLatex": "List multiples of the larger number, $16$, and stop at the first one divisible by $11$. That value is $176$. Equivalently, $\\operatorname{lcm}(11,16) = \\frac{11\\cdot 16}{\\gcd(11,16)} = 176$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $9$, then multiply by $2$. The result is $38$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $38\\div 2 = 19$. Then subtract $9$: $19 - 9 = 10$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $72$ and $54$?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Factor both numbers and take the shared factors: $72 = 2^{3} \\cdot 3^{2}$ and $54 = 2^{1} \\cdot 3^{3}$. Their greatest common divisor is $18$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-6-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $50$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 50$. Thus $s = 10$ and the brother is $40$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    }
+  ]
+}

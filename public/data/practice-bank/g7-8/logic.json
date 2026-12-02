@@ -1,0 +1,532 @@
+{
+  "gradeBand": "g7-8",
+  "topic": "logic",
+  "problems": [
+    {
+      "id": "practice-g7-8-logic-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $45$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "45"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $45\\div 5 = 9$ weights."
+    },
+    {
+      "id": "practice-g7-8-logic-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $4$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "white",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "practice-g7-8-logic-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $5$. Reversing its digits decreases the number by $9$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=5$ and $9(a-b)=9$, so $a-b=1$. Solving gives $a=3$, $b=2$, and the number is $32$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "practice-g7-8-logic-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $18$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 18$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "practice-g7-8-logic-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $29$ years old and his son is $9$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Let $x$ be the number of years. Then $29+x = 2(9+x)$. Solving gives $x = 29 - 2\\cdot 9 = 11$. Check: $40$ and $20$, and $20\\cdot 2 = 40$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "practice-g7-8-logic-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Omar, Jonas, and Felix each have a different pet: a dog, a cat, or a rabbit. Omar has the dog. Jonas does not have the cat. Felix does not have the dog. What pet does Felix have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Omar has the dog. The cat and rabbit remain for Jonas and Felix. Since Jonas does not have the cat, Jonas has the rabbit and Felix has the cat."
+    },
+    {
+      "id": "practice-g7-8-logic-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $21$ years old and his son is $7$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Let $x$ be the number of years. Then $21+x = 2(7+x)$. Solving gives $x = 21 - 2\\cdot 7 = 7$. Check: $28$ and $14$, and $14\\cdot 2 = 28$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "practice-g7-8-logic-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $14$ heads and $36$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "If all $14$ animals were chickens, there would be $2\\cdot 14 = 28$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $10$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $4$, then multiply by $4$. The result is $64$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $64\\div 4 = 16$. Then subtract $4$: $16 - 4 = 12$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "practice-g7-8-logic-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $55$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Sunday",
+      "solutionLatex": "Reduce the offset modulo $7$: $55\\equiv 6 \\pmod 7$. Moving $6$ days forward from Monday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "practice-g7-8-logic-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $27$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 27$. The smallest such $w$ is $4$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "practice-g7-8-logic-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $3$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "It is possible to draw one sock of each of the $3$ colours without a pair. The next sock must match one of them, so $3+1 = 4$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "practice-g7-8-logic-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $11$. Reversing its digits decreases the number by $45$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "83",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=11$ and $9(a-b)=45$, so $a-b=5$. Solving gives $a=8$, $b=3$, and the number is $83$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "practice-g7-8-logic-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $5$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "practice-g7-8-logic-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $11$ heads and $30$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "If all $11$ animals were chickens, there would be $2\\cdot 11 = 22$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 3 & ? \\\\ 1 & 5 & 9 \\\\ 6 & 7 & 2\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "14",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $4$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "practice-g7-8-logic-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $10$ heads and $34$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "8",
+        "10",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If all $10$ animals were chickens, there would be $2\\cdot 10 = 20$ legs. The extra $14$ legs come in pairs from rabbits, so there are $7$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Leo says: “Both Jonas and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Jonas",
+        "Neither is a truth-teller",
+        "Both are liars",
+        "Leo",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "If Leo were truthful, then Leo would be a liar, a contradiction. So Leo is a liar. The statement “both Jonas and I are liars” is therefore false. Since Leo is a liar, Jonas must not be a liar, so Jonas is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "practice-g7-8-logic-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $38$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "4",
+        "8",
+        "5",
+        "14"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $11$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $50$ legs. How many rabbits are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "12",
+        "11",
+        "15",
+        "9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $20$ legs come in pairs from rabbits, so there are $10$ rabbits and $5$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $15$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "5",
+        "6",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $15\\div 3 = 5$ weights."
+    },
+    {
+      "id": "practice-g7-8-logic-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $37$ years old and his son is $12$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "25",
+        "14",
+        "13",
+        "26"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let $x$ be the number of years. Then $37+x = 2(12+x)$. Solving gives $x = 37 - 2\\cdot 12 = 13$. Check: $50$ and $25$, and $25\\cdot 2 = 50$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "practice-g7-8-logic-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $6$ odd numbers is added to the even number $4$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "odd",
+        "Neither",
+        "even",
+        "Both"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "practice-g7-8-logic-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $4$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "2.5",
+        "6",
+        "5",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "It is possible to draw one sock of each of the $4$ colours without a pair. The next sock must match one of them, so $4+1 = 5$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "practice-g7-8-logic-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $2$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither colour",
+        "black",
+        "None of these",
+        "white",
+        "It depends on the route"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "practice-g7-8-logic-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Elif, Omar, and Hugo each have a different pet: a dog, a cat, or a rabbit. Elif has the dog. Omar does not have the cat. Hugo does not have the dog. What pet does Hugo have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "dog",
+        "None of these",
+        "rabbit",
+        "cat"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Elif has the dog. The cat and rabbit remain for Omar and Hugo. Since Omar does not have the cat, Omar has the rabbit and Hugo has the cat."
+    },
+    {
+      "id": "practice-g7-8-logic-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $18$ heads and $48$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "6",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If all $18$ animals were chickens, there would be $2\\cdot 18 = 36$ legs. The extra $12$ legs come in pairs from rabbits, so there are $6$ rabbits and $12$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $38$ legs. How many chickens are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "9",
+        "15",
+        "11",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $8$ legs come in pairs from rabbits, so there are $4$ rabbits and $11$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "practice-g7-8-logic-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $5$ identical bags on the left and $30$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "30"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "7",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Divide both sides by $5$: one bag balances $30\\div 5 = 6$ weights."
+    },
+    {
+      "id": "practice-g7-8-logic-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}6 & 1 & 8 \\\\ 7 & 5 & ? \\\\ 2 & 9 & 4\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "1.5",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $3$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-01",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-01",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "17",
+        "7.5",
+        "6",
+        "13"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "76",
+        "78",
+        "79",
+        "156"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{21}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "3.5",
+        "17"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $21 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{5}{20} = \\frac{20}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "81",
+        "78",
+        "82",
+        "80",
+        "400"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Cross-multiply: $5x = 20\\cdot 20 = 400$, so $x = 400\\div 5 = 80$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $2$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "5π",
+        "3π",
+        "4π",
+        "2π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 2^2 = 4π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $0 < 3n + 0 < 11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "3",
+        "2",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Solve the inequality: $0 - 0 < 3n < 11 - 0$. Dividing by $3$ gives an interval of length $\\frac{11}{3}$; counting the integers in it gives $3$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $6$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "240",
+        "121",
+        "60",
+        "118"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((6)-2)180 = 720^\\circ$. Each angle of the regular polygon is $720\\div 6 = 120^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $2$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "50",
+        "42",
+        "80",
+        "40",
+        "51"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{2}\\right\\rfloor + \\left\\lfloor\\frac{60}{3}\\right\\rfloor - \\left\\lfloor\\frac{60}{6}\\right\\rfloor = 30 + 20 - 10 = 40$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Priya says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Both are liars",
+        "Priya",
+        "Kenji",
+        "Neither is a truth-teller",
+        "Both are truth-tellers"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If Priya were truthful, then Priya would be a liar, a contradiction. So Priya is a liar. The statement “both Kenji and I are liars” is therefore false. Since Priya is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $41\\cdot 16$ is divided by $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "5",
+        "10",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $41\\equiv 6 \\pmod{7}$ and $16\\equiv 2 \\pmod{7}$. Then $41\\cdot 16 \\equiv 6\\cdot 2 = 12 \\equiv 5 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube surface area",
+      "stemLatex": "A cube has edge length $7$ cm. What is its surface area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "296",
+        "294",
+        "295",
+        "588",
+        "49"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A cube has $6$ square faces, each of area $7^2 = 49$. Total surface area: $6\\cdot 49 = 294$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $11101_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "31",
+        "58",
+        "29",
+        "28"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 1\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 29$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $51$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "14",
+        "26",
+        "16",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The middle integer is the average: $51\\div 3 = 17$. The three integers are $16, 17, 18$, so the smallest is $16$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "15/15",
+        "14/16",
+        "1/4",
+        "15/16",
+        "1/2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $3$ and common ratio $3$. What is its $6th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "729",
+        "731",
+        "243",
+        "1458",
+        "364.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 3\\cdot 3^{5} = 729$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-2, 4)$ and $(0, 6)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            7
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 4,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 6,
+              "label": "B"
+            },
+            {
+              "x": -1,
+              "y": 5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(0,4)",
+        "(-2,10)",
+        "(1,-5)",
+        "(2,2)",
+        "(-1,5)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-2+0}{2}, \\frac{4+6}{2}\\right) = (-1, 5)$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $36$ cm² and width $6$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "4",
+        "6",
+        "3",
+        "16"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Since area is length times width, the length is $36\\div 6 = 6$ cm."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $50$ tickets. Adult tickets cost $\\$15$ each and child tickets cost $\\$12$ each. The total revenue is $\\$690$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "40",
+        "22",
+        "30",
+        "19",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let $c$ be the number of child tickets and $50-c$ the number of adult tickets. Then $12c + 15(50-c) = 690$. Solving gives $c = 20$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $20$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "1",
+        "13",
+        "6",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 20$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $300$ books. $\\frac{1}{2}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "120",
+        "150",
+        "121",
+        "30",
+        "90"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "After the first removal, $300 - \\frac{300}{2} = 150$ remain. After the second, $150 - \\frac{150}{5} = 120$ remain. Equivalently, $300\\cdot\\frac{1}{2}\\cdot\\frac{4}{5} = 120$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $100000_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "31",
+        "64",
+        "16",
+        "32"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 0\\cdot 2^{4} + 0\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 32$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $4$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "16",
+        "6",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $9$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "36",
+        "72",
+        "34",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{9}{2} = 36$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither colour",
+        "white",
+        "black",
+        "It depends on the route",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $16$ cm and $10$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "82",
+        "26",
+        "40",
+        "80"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 16\\cdot 10 = 80$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $17$ to $51$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "7",
+        "11",
+        "8",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $17, 19, 23, 29, 31, 37, 41, 43, 47$, for a total of $9$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $25$ and one leg of length $7$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "48",
+        "23",
+        "12",
+        "25"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 25^2 - 7^2 = 625 - 49 = 576$, so $x = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 + 5x - 1$, what is $f(-2)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "15",
+        "2.5",
+        "-19",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Substitute $x=-2$: $4(-2)^2 + 5(-2) - 1 = 16 - 10 - 1 = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "45",
+        "22.5",
+        "44",
+        "53",
+        "49"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $2^2 = 4$. Remaining area: $49 - 4 = 45$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-01-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Mateo, Priya, and Kenji each have a different pet: a dog, a cat, or a rabbit. Mateo has the dog. Priya does not have the cat. Kenji does not have the dog. What pet does Kenji have?",
+      "answerType": "mcq5",
+      "choices": [
+        "dog",
+        "rabbit",
+        "None of these",
+        "Cannot be determined",
+        "cat"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Mateo has the dog. The cat and rabbit remain for Priya and Kenji. Since Priya does not have the cat, Priya has the rabbit and Kenji has the cat."
+    }
+  ]
+}

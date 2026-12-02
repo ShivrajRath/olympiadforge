@@ -1,0 +1,302 @@
+{
+  "id": "imc-grade-5-paper-10",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $57$ is divided by $7$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$7\\times 8 = 56$, and $57 - 56 = 1$. So the quotient is $8$ with remainder $1$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $6$ cm and height $9$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $6\\times 9 = 54$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $51$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "$6\\times 8 = 48$, and $51 - 48 = 3$. So the quotient is $8$ with remainder $3$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/10",
+      "solutionLatex": "There are $7$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{7}{10} = 7/10$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $8$ odd numbers is added to the even number $12$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $4$ cm and width $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $4\\times 8 = 32$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Amara finished before Hugo; Leo finished before Amara; Priya finished before Leo. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "Chain the clues: Priya finished before Leo, who finished before Amara, who finished before Hugo. The order is Priya, Leo, Amara, Hugo. Priya finished first."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $15$ cm long and $10$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "50",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(15+10) = 50$ cm."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $18$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "18"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $18\\div 3 = 6$ weights."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $15$ is divided between two people in the ratio $4:1$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The ratio has $4+1=5$ equal parts, so each part is $15\\div 5 = 3$. The smaller share is $1\\times 3 = 3$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $8, 10, 12, \\ldots$ with common difference $2$. What is the $15th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $8 + 14\\cdot 2 = 36$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 30
+        },
+        "caption": "The clock reads 10:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "135",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 30\\cdot 0.5 = 315^\\circ$. The smaller difference is $135^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $51$ and its reversal is $15$. Their difference is $51 - 15 = 36$, which also equals $9(5 - 1) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $19$ years old and his son is $7$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Let $x$ be the number of years. Then $19+x = 2(7+x)$. Solving gives $x = 19 - 2\\cdot 7 = 5$. Check: $24$ and $12$, and $12\\cdot 2 = 24$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{4}{2}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2",
+      "acceptedAliases": [
+        "2"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $4\\div 2 = 2$."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $25$. Three of the numbers are $29$, $26$, and $26$. What is the fourth number?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "solutionLatex": "The four numbers must have total $4\\cdot 25 = 100$. The three known numbers sum to $81$, so the fourth is $100 - 81 = 19$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "imc-grade-5-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1100_2$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 12$."
+    }
+  ]
+}

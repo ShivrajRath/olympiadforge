@@ -1,0 +1,90 @@
+{
+  "id": "moems-div-e-paper-01",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-01-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $14$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "91",
+      "solutionLatex": "Each of the $14$ people shakes $13$ hands, but every handshake is counted twice. The total is $\\frac{14\\cdot 13}{2} = 91$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "moems-div-e-paper-01-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $25\\%$ of $700$?",
+      "answerType": "integer",
+      "correctAnswer": "175",
+      "solutionLatex": "Translate to a product: $25\\%$ of $700$ is $\\frac{25}{100}\\cdot 700 = 175$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "moems-div-e-paper-01-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a rectangle have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Every corner of a rectangle is a right angle. A rectangle has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "moems-div-e-paper-01-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $87$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "The middle integer is the average: $87\\div 3 = 29$. The three integers are $28, 29, 30$, so the smallest is $28$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "moems-div-e-paper-01-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{HERE} \\\\ + \\text{SHE} \\\\ \\hline \\text{COMES}\\end{array}$$ What is the value of $\\text{COMES}$?",
+      "answerType": "integer",
+      "correctAnswer": "10348",
+      "solutionLatex": "The consistent assignment is $\\text{C}=1,\\ \\text{E}=4,\\ \\text{H}=9,\\ \\text{M}=3,\\ \\text{O}=0,\\ \\text{R}=5,\\ \\text{S}=8$. The addition is $9454 + 894=10348$, so the value of COMES is $10348$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

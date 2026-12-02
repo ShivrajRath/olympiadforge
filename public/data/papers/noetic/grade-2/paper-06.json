@@ -1,0 +1,306 @@
+{
+  "id": "noetic-grade-2-paper-06",
+  "olympiadId": "noetic",
+  "gradeId": "grade-2",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 2",
+  "gradeLabel": "Grade 2",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 1,
+  "seed": "NOETIC-G2-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-2-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Right angles",
+      "stemLatex": "How many right angles does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "units",
+      "solutionLatex": "Every corner of a square is a right angle. A square has $4$ corners, so it has $4$ right angles."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $2$ identical apples balance $4$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "4"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "apples",
+      "solutionLatex": "If $2$ apples balance $4$ stars, one apple balances $4\\div 2 = 2$ stars."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Hugo has $6$ coins and finds $9$ more. How many coins does Hugo have now?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "coins",
+      "solutionLatex": "Add the two groups: $6 + 9 = 15$. Hugo now has $15$ coins."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $566$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "solutionLatex": "The digit in the tens place is $6$. Its value is $6 \\times 10 = 60$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $6$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "6"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "apples",
+      "solutionLatex": "If $3$ apples balance $6$ stars, one apple balances $6\\div 3 = 2$ stars."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}5 & 7 & 1 & 3 \\\\ 7 & 4 & 7 & 6 \\\\ 5 & 9 & 3 & 9 \\\\ 3 & 8 & 9 & 4\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $2$: $7 + 4 + 7 + 6 = 24$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Mia has $24$ shells and gives half of them away. How many does Mia give away?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "shells",
+      "solutionLatex": "Split $24$ into 2 equal groups: $24\\div 2 = 12$. Mia gives away $12$ shells."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $30,\\ 40,\\ 50,\\ 60$. If the pattern continues by adding $10$ each time, what is the next number?",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "solutionLatex": "Each term is $10$ more than the one before. The last term is $60$, so the next is $60 + 10 = 70$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Tessa has some marbles. After adding $5$ more, Tessa has $10$. How many did Tessa start with?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "marbles",
+      "solutionLatex": "Work backwards: $10 - 5 = 5$. Tessa started with $5$ marbles."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 2\\times 3 = 12$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a square have?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a square has $4$ sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Ivan is $12$ years old. How old will Ivan be in $4$ years?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Add the years that pass: $12 + 4 = 16$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 3 = 24$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $2$ sandwiches, $3$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $2\\times 3\\times 2 = 12$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $5$, then adds $5$. If the input is $7$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "First multiply: $5\\times 7 = 35$. Then add: $35 + 5 = 40$."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Zara has $2$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Zara make?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "ways",
+      "solutionLatex": "For each of the $2$ shirts there are $4$ choices of trousers: $2\\times 4 = 8$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Simple deduction",
+      "stemLatex": "Mateo has a dog. Amara does not have a cat. Mateo, Amara, and Ivan have one pet each: a dog, a cat, and a bird. What pet does Ivan have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Mateo has the dog. The remaining pets are the cat and the bird. Amara does not have the cat, so Amara has the bird and Ivan has the cat."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: hexagon or octagon?",
+      "answerType": "text",
+      "correctAnswer": "octagon",
+      "solutionLatex": "A hexagon has $6$ sides and a octagon has $8$ sides. The octagon has more sides."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Addition within 20",
+      "stemLatex": "Lina has $17$ shells and finds $2$ more. How many shells does Lina have now?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "unitLabel": "shells",
+      "solutionLatex": "Add the two groups: $17 + 2 = 19$. Lina now has $19$ shells."
+    },
+    {
+      "id": "noetic-grade-2-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $3$ rows, with $3$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "square units",
+      "solutionLatex": "There are $3$ rows of $3$ squares: $3\\times 3 = 9$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    }
+  ]
+}

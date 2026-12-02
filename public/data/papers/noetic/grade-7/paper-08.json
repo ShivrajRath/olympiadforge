@@ -1,0 +1,337 @@
+{
+  "id": "noetic-grade-7-paper-08",
+  "olympiadId": "noetic",
+  "gradeId": "grade-7",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G7-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-7-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $3$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "black",
+      "solutionLatex": "The knight alternates colours on every move. After an odd number of moves it is on a black square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Jonas, Tessa, and Sofia each have a different pet: a dog, a cat, or a rabbit. Jonas has the dog. Tessa does not have the cat. Sofia does not have the dog. What pet does Sofia have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Jonas has the dog. The cat and rabbit remain for Tessa and Sofia. Since Tessa does not have the cat, Tessa has the rabbit and Sofia has the cat."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $12, 14, 16, \\ldots$ with common difference $2$. What is the $15th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $12 + 14\\cdot 2 = 40$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $23$ and difference $5$. What is the larger number?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the equations: $2x = 28$, so $x = 14$. Then $y = 23 - 14 = 9$. The larger number is $14$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{13} + 8^{13}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{13}$ ends in $8$ and $8^{13}$ ends in $8$. Their sum ends in $(8 + 8) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $17$ heads and $44$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "If all $17$ animals were chickens, there would be $2\\cdot 17 = 34$ legs. The extra $10$ legs come in pairs from rabbits, so there are $5$ rabbits and $12$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $648\\square$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $0$, giving $6480$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $14$ heads and $42$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "If all $14$ animals were chickens, there would be $2\\cdot 14 = 28$ legs. The extra $14$ legs come in pairs from rabbits, so there are $7$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $120$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle even integer is the average, $120\\div 3 = 40$. The three are $38, 40, 42$, so the largest is $42$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $5$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $5$ of the $6$ positions show heads: $\\binom{6}{5} = 6$."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $5$ and least common multiple $70$. If one of the integers is $35$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "divisors",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{5\\cdot 70}{35} = 10$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $16$ cm and $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 16\\cdot 6 = 48$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $14$ and $48$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "50",
+      "unitLabel": "units",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 14^2 + 48^2 = 196 + 2304 = 2500$, so $c = 50$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $4$ and common ratio $2$. What is its $4th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 4\\cdot 2^{3} = 32$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-4, 4)$ and $(0, 14)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -5,
+            15
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": 4,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 14,
+              "label": "B"
+            },
+            {
+              "x": -2,
+              "y": 9,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-2,9)",
+      "acceptedAliases": [
+        "-2, 9",
+        "-2,9"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-4+0}{2}, \\frac{4+14}{2}\\right) = (-2, 9)$."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $3$ or $5$?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "unitLabel": "integers",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{3}\\right\\rfloor + \\left\\lfloor\\frac{60}{5}\\right\\rfloor - \\left\\lfloor\\frac{60}{15}\\right\\rfloor = 20 + 12 - 4 = 28$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $54$ and $72$?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $54 = 2^{1} \\cdot 3^{3}$ and $72 = 2^{3} \\cdot 3^{2}$. Their greatest common divisor is $18$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $2$ of the $6$ positions show heads: $\\binom{6}{2} = 15$."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $3$ cm and $5$ cm, and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{3+5}{2}\\cdot 8 = 32$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-7-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 3,
+          "rightOnly": 12,
+          "both": 3
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "students",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $3 + 3 = 6$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    }
+  ]
+}

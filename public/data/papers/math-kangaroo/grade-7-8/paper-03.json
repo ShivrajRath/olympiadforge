@@ -1,0 +1,989 @@
+{
+  "id": "math-kangaroo-grade-7-8-paper-03",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-7-8",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Grades 7–8",
+  "gradeLabel": "Grades 7–8",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 3,
+  "seed": "KANGAROO-G78-03",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{11} + 9^{11}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "22",
+        "18",
+        "9",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{11}$ ends in $9$ and $9^{11}$ ends in $9$. Their sum ends in $(9 + 9) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $25\\%$ of $700$?",
+      "answerType": "mcq5",
+      "choices": [
+        "350",
+        "176",
+        "185",
+        "28",
+        "175"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Translate to a product: $25\\%$ of $700$ is $\\frac{25}{100}\\cdot 700 = 175$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "36",
+        "88",
+        "34",
+        "38"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The number is $62$ and its reversal is $26$. Their difference is $62 - 26 = 36$, which also equals $9(6 - 2) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $28$. Three of the numbers are $10$, $11$, and $29$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "61",
+        "62",
+        "50",
+        "64",
+        "63"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The four numbers must have total $4\\cdot 28 = 112$. The three known numbers sum to $50$, so the fourth is $112 - 50 = 62$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Sofia, Omar, and Kenji each have a different pet: a dog, a cat, or a rabbit. Sofia has the dog. Omar does not have the cat. Kenji does not have the dog. What pet does Kenji have?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Cannot be determined",
+        "dog",
+        "cat",
+        "rabbit"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Sofia has the dog. The cat and rabbit remain for Omar and Kenji. Since Omar does not have the cat, Omar has the rabbit and Kenji has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $4$ odd numbers is added to the even number $32$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Neither",
+        "Both",
+        "odd",
+        "even"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $20\\%$ of $100$?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "21",
+        "18",
+        "20",
+        "80"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Translate to a product: $20\\%$ of $100$ is $\\frac{20}{100}\\cdot 100 = 20$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $16$ and $30$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "34",
+        "44",
+        "14",
+        "17"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 16^2 + 30^2 = 256 + 900 = 1156$, so $c = 34$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $4$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "33",
+        "32",
+        "15.5",
+        "31",
+        "30"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=4$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=3$, $b=1$, and the number is $31$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "252",
+        "126",
+        "136",
+        "124",
+        "63"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $4$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "34",
+        "31",
+        "48",
+        "30"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{4}\\right\\rfloor + \\left\\lfloor\\frac{80}{5}\\right\\rfloor - \\left\\lfloor\\frac{80}{20}\\right\\rfloor = 20 + 16 - 4 = 32$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $53^\\circ$ and $83^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              236.37339237754358,
+              -108.86674167485614
+            ]
+          ],
+          "angleLabels": [
+            "53°",
+            "83°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "42",
+        "88",
+        "54",
+        "43"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 53 - 83 = 44^\\circ$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $7$ cm and $5$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "19",
+        "18",
+        "11",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The third side $c$ must satisfy $|7-5| < c < 7+5$, so $2 < c < 12$. The integer values are $3$ through $11$, giving $9$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $44$ tickets. Adult tickets cost $\\$9$ each and child tickets cost $\\$6$ each. The total revenue is $\\$318$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "28",
+        "27",
+        "52",
+        "25"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let $c$ be the number of child tickets and $44-c$ the number of adult tickets. Then $6c + 9(44-c) = 318$. Solving gives $c = 26$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $12$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "1320",
+        "1321",
+        "220",
+        "660",
+        "1330"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose the offices in order: $12$ choices for president, $11$ for vice-president, and $10$ for treasurer. The total is $12\\cdot 11\\cdot 10 = 1320$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $10$ cm has a square of side $7$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 10,
+          "cols": 10,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "51",
+        "49",
+        "149",
+        "102",
+        "52"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Large square area: $10^2 = 100$. Cut-out area: $7^2 = 49$. Remaining area: $100 - 49 = 51$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $30$ to $66$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "7",
+        "8",
+        "9",
+        "36"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $31, 37, 41, 43, 47, 53, 59, 61$, for a total of $8$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "12",
+        "10",
+        "11",
+        "8"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $3$ up moves, for $5$ moves total. Choose the positions of the right moves: $\\binom{5}{2} = 10$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $6$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "72",
+        "36",
+        "18",
+        "35"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 6 = 36$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $22$ to $166$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "6",
+        "7",
+        "4",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The smallest square at least $22$ is $5^2 = 25$, and the largest at most $166$ is $12^2 = 144$. The square roots run from $5$ to $12$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Averages",
+      "stemLatex": "Four numbers have an average of $19$. Three of the numbers are $13$, $30$, and $29$. What is the fourth number?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "23",
+        "4",
+        "72",
+        "2"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The four numbers must have total $4\\cdot 19 = 76$. The three known numbers sum to $72$, so the fourth is $76 - 72 = 4$.",
+      "olympiadTrick": "Average × count gives the total."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $4$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/3",
+        "2/4",
+        "2",
+        "4/3",
+        "2/2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $4$ favorable outcomes out of $6$ equally likely marbles, so the probability is $\\frac{4}{6} = 2/3$."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $20$ is divided between two people in the ratio $3:2$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "10",
+        "12",
+        "24",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The ratio has $3+2=5$ equal parts, so each part is $20\\div 5 = 4$. The larger share is $3\\times 4 = 12$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $124\\square$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "12",
+        "4",
+        "1",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $1242$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $13^{23}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "3",
+        "7",
+        "3.5",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The units digits of powers of $13$ repeat in a cycle. Since $23 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the sum of the interior angles of a polygon with $10$ sides, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "720",
+        "2880",
+        "1440",
+        "1442",
+        "1439"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((10)-2)180 = 1440^\\circ$. ",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Sunday. What day of the week will it be $42$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Thursday",
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce the offset modulo $7$: $42\\equiv 0 \\pmod 7$. Moving $0$ days forward from Sunday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 3,
+            "bOnly": 3,
+            "cOnly": 3,
+            "abOnly": 2,
+            "acOnly": 4,
+            "bcOnly": 4,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "21",
+        "1",
+        "20",
+        "10",
+        "30"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add all seven regions exactly once: $3 + 3 + 3 + 2 + 4 + 4 + 1 = 20$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $7$ cm has a square of side $5$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 7,
+          "cols": 7,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "24",
+        "49",
+        "12",
+        "48"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Large square area: $7^2 = 49$. Cut-out area: $5^2 = 25$. Remaining area: $49 - 25 = 24$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-7-8-paper-03-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "8",
+        "5",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    }
+  ]
+}

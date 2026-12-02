@@ -1,0 +1,335 @@
+{
+  "id": "noetic-grade-8-paper-06",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $27$ to $63$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "primes",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $29, 31, 37, 41, 43, 47, 53, 59, 61$, for a total of $9$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $40$ cm² and width $5$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $40\\div 5 = 8$ cm."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $10$ odd numbers is added to the even number $26$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $8$ cm and $10$ cm, and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{8+10}{2}\\cdot 6 = 54$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $3$ and least common multiple $60$. If one of the integers is $15$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "divisors",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{3\\cdot 60}{15} = 12$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $9$, then multiply by $3$. The result is $51$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $51\\div 3 = 17$. Then subtract $9$: $17 - 9 = 8$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 7,
+          "rightOnly": 11,
+          "both": 8
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "students",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $7 + 8 = 15$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $45\\square3$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $6$, giving $4563$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$900$ is invested at a simple annual interest rate of $3\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "solutionLatex": "Simple interest is $I=Prt$: $900\\cdot 3\\%\\cdot 2 = 900\\cdot 0.03\\cdot 2 = 54$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "252",
+      "unitLabel": "ways",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{5} = 252$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 3 & 4 \\\\ 1 & 5 & 9 \\\\ ? & 7 & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $6$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $2^2 = 4$. Remaining area: $36 - 4 = 32$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/8",
+      "unitLabel": "coins",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $27$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 27$. Thus $s = 9$ and the brother is $18$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $13$ heads and $44$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "units",
+      "solutionLatex": "If all $13$ animals were chickens, there would be $2\\cdot 13 = 26$ legs. The extra $18$ legs come in pairs from rabbits, so there are $9$ rabbits and $4$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $117128$ have?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor: $117128 = 11^{4}\\cdot 2^{3}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $11$ and $3+1=4$ choices for $2$, so the number of divisors is $5\\cdot 4 = 20$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $6$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $6$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{6}{12} = 1/2$."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{4}{12} = \\frac{8}{x}$, what is $x$?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "Cross-multiply: $4x = 12\\cdot 8 = 96$, so $x = 96\\div 4 = 24$."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $8$ terms of the arithmetic sequence with first term $2$ and common difference $6$?",
+      "answerType": "integer",
+      "correctAnswer": "184",
+      "unitLabel": "sum",
+      "solutionLatex": "The $8th$ term is $2 + 7\\cdot 6 = 44$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{8}{2}(2+44) = 184$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "noetic-grade-8-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $3$ cm and $9$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|3-9| < c < 3+9$, so $6 < c < 12$. The integer values are $7$ through $11$, giving $5$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "imc-grade-4-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Kenji has $2$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Kenji make?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "For each of the $2$ shirts there are $5$ choices of trousers: $2\\times 5 = 10$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Mia is $6$ years old. How old will Mia be in $7$ years?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "Add the years that pass: $6 + 7 = 13$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $8.6 + 6.7$.",
+      "answerType": "decimal",
+      "correctAnswer": "15.3",
+      "solutionLatex": "Line up the decimal points and add: $8.6 + 6.7 = 15.3$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Tessa has $5$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Tessa make?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "For each of the $5$ shirts there are $2$ choices of trousers: $5\\times 2 = 10$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $5$, then adds $3$. If the output is $38$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Reverse the operations. Subtract first: $38 - 3 = 35$. Then divide by $5$: $35\\div 5 = 7$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a octagon have?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a octagon has $8$ sides."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $16$ cm long and $9$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "50",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(16+9) = 50$ cm."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Ava is taller than Lina. Lina is taller than Jonas. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Ava",
+      "solutionLatex": "Order the heights: Ava > Lina > Jonas. Therefore Ava is the tallest."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $9$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Each of the $9$ people shakes $8$ hands, but every handshake is counted twice. The total is $\\frac{9\\cdot 8}{2} = 36$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $9 + 5.6$.",
+      "answerType": "decimal",
+      "correctAnswer": "14.6",
+      "solutionLatex": "Line up the decimal points and add: $9 + 5.6 = 14.6$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $12$ to $18$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List the even numbers from $12$ to $18$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a decagon have?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a decagon has $10$ sides."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $2$? $$\\begin{array}{cccc}3 & 7 & 1 & 3 \\\\ 4 & 1 & 8 & 5 \\\\ 9 & 6 & 5 & 8 \\\\ 3 & 8 & 6 & 5\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "Add the entries of row $2$: $4 + 1 + 8 + 5 = 18$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $18$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $18 = 2^{1} \\cdot 3^{2}$. Their greatest common divisor is $6$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $12$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $100$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "If all $12$ coins were $5$-cent coins, the value would be $60$ cents. The extra $40$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $8$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $90$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "solutionLatex": "The middle integer is the average: $90\\div 3 = 30$. The three integers are $29, 30, 31$, so the smallest is $29$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $13$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $80$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "If all $13$ coins were $5$-cent coins, the value would be $65$ cents. The extra $15$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $3$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 4,
+          "shaded": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $9$ of them, so the area is $9$ square units."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $547$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "500",
+      "solutionLatex": "The digit in the hundreds place is $5$. Its value is $5 \\times 100 = 500$."
+    },
+    {
+      "id": "imc-grade-4-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Hugo has $6$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Hugo make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "For each of the $6$ shirts there are $5$ choices of trousers: $6\\times 5 = 30$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    }
+  ]
+}

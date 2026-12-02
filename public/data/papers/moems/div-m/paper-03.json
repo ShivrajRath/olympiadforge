@@ -1,0 +1,89 @@
+{
+  "id": "moems-div-m-paper-03",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 3,
+  "title": "Mock Paper 03",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-03",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-03-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $2$, then adds $9$. If the output is $19$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Reverse the operations. Subtract first: $19 - 9 = 10$. Then divide by $2$: $10\\div 2 = 5$."
+    },
+    {
+      "id": "moems-div-m-paper-03-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $10$ and $24$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $c = 26$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "moems-div-m-paper-03-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $158\\square$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $4$, giving $1584$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "moems-div-m-paper-03-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "11/36",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "moems-div-m-paper-03-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{FORTY} \\\\ + \\text{TEN} \\\\ + \\text{TEN} \\\\ \\hline \\text{SIXTY}\\end{array}$$ What is the value of $\\text{SIXTY}$?",
+      "answerType": "integer",
+      "correctAnswer": "31486",
+      "solutionLatex": "The consistent assignment is $\\text{E}=5,\\ \\text{F}=2,\\ \\text{I}=1,\\ \\text{N}=0,\\ \\text{O}=9,\\ \\text{R}=7,\\ \\text{S}=3,\\ \\text{T}=8,\\ \\text{X}=4,\\ \\text{Y}=6$. The addition is $29786 + 850 + 850=31486$, so the value of SIXTY is $31486$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

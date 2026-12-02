@@ -1,0 +1,382 @@
+{
+  "id": "noetic-grade-8-paper-10",
+  "olympiadId": "noetic",
+  "gradeId": "grade-8",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "NOETIC-G8-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-8-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $2$ identical bags on the left and $6$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "2"
+          ],
+          "right": [
+            "6"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "units",
+      "solutionLatex": "Divide both sides by $2$: one bag balances $6\\div 2 = 3$ weights."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $10$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $10$ people shakes $9$ hands, but every handshake is counted twice. The total is $\\frac{10\\cdot 9}{2} = 45$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $7$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "unitLabel": "ways",
+      "solutionLatex": "Choose the offices in order: $7$ choices for president, $6$ for vice-president, and $5$ for treasurer. The total is $7\\cdot 6\\cdot 5 = 210$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $5$ odd numbers is added to the even number $6$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "odd",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $23\\square6$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $1$, giving $2316$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $57^\\circ$ and $40^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              114.65191617668273,
+              34.64748015975732
+            ]
+          ],
+          "angleLabels": [
+            "57°",
+            "40°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "83",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 57 - 40 = 83^\\circ$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{2}{4} + \\frac{1}{5}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/10",
+      "solutionLatex": "Use the common denominator $4\\cdot 5 = 20$: $\\frac{10}{20} + \\frac{4}{20} = \\frac{14}{20} = 7/10$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $24$ and difference $10$. What is the larger number?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the equations: $2x = 34$, so $x = 17$. Then $y = 24 - 17 = 7$. The larger number is $17$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Consecutive even integers",
+      "stemLatex": "Three consecutive even integers have a sum of $72$. What is the largest of the three?",
+      "answerType": "integer",
+      "correctAnswer": "26",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle even integer is the average, $72\\div 3 = 24$. The three are $22, 24, 26$, so the largest is $26$.",
+      "olympiadTrick": "Three consecutive even integers are $2k-2, 2k, 2k+2$; their average is the middle one."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $12$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $12$-gon, each is $360\\div 12 = 30^\\circ$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $5$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "25π",
+      "acceptedAliases": [
+        "25 pi"
+      ],
+      "unitLabel": "cm²",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 5^2 = 25π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $51$ and its reversal is $15$. Their difference is $51 - 15 = 36$, which also equals $9(5 - 1) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $23$ tickets. Adult tickets cost $\\$15$ each and child tickets cost $\\$13$ each. The total revenue is $\\$319$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "unitLabel": "dollars",
+      "solutionLatex": "Let $c$ be the number of child tickets and $23-c$ the number of adult tickets. Then $13c + 15(23-c) = 319$. Solving gives $c = 13$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $62$ and its reversal is $26$. Their difference is $62 - 26 = 36$, which also equals $9(6 - 2) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $10$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 10,
+          "cols": 10,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "91",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $10^2 = 100$. Cut-out area: $3^2 = 9$. Remaining area: $100 - 9 = 91$ cm²."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $25$ years old and his son is $8$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $25+x = 2(8+x)$. Solving gives $x = 25 - 2\\cdot 8 = 9$. Check: $34$ and $17$, and $17\\cdot 2 = 34$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $99\\square2$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $7$, giving $9972$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "noetic-grade-8-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Omar says: “Both Felix and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Felix",
+      "solutionLatex": "If Omar were truthful, then Omar would be a liar, a contradiction. So Omar is a liar. The statement “both Felix and I are liars” is therefore false. Since Omar is a liar, Felix must not be a liar, so Felix is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "id": "amc-amc-12-paper-08",
+  "olympiadId": "amc",
+  "gradeId": "amc-12",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "AMC 12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 4,
+  "seed": "AMC-12-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-12-paper-08-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Tessa, Omar, and Ava — sit in a row of three seats. Tessa sits at an end. Omar does not sit next to Tessa. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Omar",
+        "Tessa",
+        "Cannot be determined",
+        "Ava"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Tessa occupies one end. Omar cannot be next to Tessa, so Omar must occupy the other end. The middle seat therefore belongs to Ava."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $5x + 3 = 48$.",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "18",
+        "9.6",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Subtract $3$ from both sides: $5x = 45$. Divide by $5$: $x = 9$."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $19^2 - 7^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "310",
+        "322",
+        "624",
+        "312",
+        "144"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (19-7)(19+7) = 12\\cdot 26 = 312$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $4$ and $8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "32",
+        "10",
+        "6",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List multiples of the larger number, $8$, and stop at the first one divisible by $4$. That value is $8$. Equivalently, $\\operatorname{lcm}(4,8) = \\frac{4\\cdot 8}{\\gcd(4,8)} = 8$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $40$, inclusive, are divisible by $5$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "38",
+        "9.5",
+        "19",
+        "22"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{40}{5}\\right\\rfloor + \\left\\lfloor\\frac{40}{3}\\right\\rfloor - \\left\\lfloor\\frac{40}{15}\\right\\rfloor = 8 + 13 - 2 = 19$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $6$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "216",
+        "20",
+        "130",
+        "240",
+        "120"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose the offices in order: $6$ choices for president, $5$ for vice-president, and $4$ for treasurer. The total is $6\\cdot 5\\cdot 4 = 120$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "10.5",
+        "21",
+        "10",
+        "22",
+        "42"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $5$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{2} = 21$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $11^2 - 2^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "118",
+        "13",
+        "58.5",
+        "119",
+        "117"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (11-2)(11+2) = 9\\cdot 13 = 117$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{17}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "7",
+        "4",
+        "14",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $17 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $5$ cm, width $6$ cm, and height $3$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "126",
+        "45",
+        "90",
+        "30",
+        "91"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $5\\cdot 6\\cdot 3 = 90$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $7$. Reversing its digits decreases the number by $45$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "61",
+        "59",
+        "30.5",
+        "16",
+        "63"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=7$ and $9(a-b)=45$, so $a-b=5$. Solving gives $a=6$, $b=1$, and the number is $61$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $10$ and $24$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "13",
+        "36",
+        "24",
+        "240"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $c = 26$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $3$ times those of the smaller triangle. If the smaller triangle has area $5$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "47",
+        "46",
+        "135",
+        "45",
+        "22.5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $3$ have area scale factor $3^2 = 9$. The larger area is $5\\cdot 9 = 45$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has hypotenuse $17$ and one leg of length $8$. What is the length of the other leg?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "13",
+        "15",
+        "7.5",
+        "16"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Let the missing leg be $x$. Then $x^2 = 17^2 - 8^2 = 289 - 64 = 225$, so $x = 15$."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 17$ such that $6x \\equiv 1 \\pmod{17}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $6\\cdot 3 = 18 = 1\\cdot 17 + 1$, the inverse is $x=3$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 1 = 21$.",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "11",
+        "9",
+        "10.5",
+        "20"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $1$ from both sides: $2x = 20$. Divide by $2$: $x = 10$."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $29^2 - 3^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "1664",
+        "832",
+        "850",
+        "834",
+        "830"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (29-3)(29+3) = 26\\cdot 32 = 832$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $4$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "66π",
+        "128π",
+        "63π",
+        "32π",
+        "64π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 4 = 64\\pi$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "50π",
+        "49π",
+        "25π",
+        "10π",
+        "52π"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 100\\pi$. A semicircle is half of that: $\\frac{100\\pi}{2} = 50\\pi$ cm²."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Tangent circles",
+      "stemLatex": "Two circles with radii $6$ cm and $8$ cm are externally tangent. What is the sum of their circumferences, in centimetres? Give your answer in terms of $\\pi$.",
+      "diagram": {
+        "type": "circles_tangent",
+        "params": {
+          "r1": 6,
+          "r2": 8
+        },
+        "caption": "The circles touch at exactly one point."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "56π",
+        "27π",
+        "48π",
+        "28π",
+        "29π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The circumferences are $2\\pi(6)$ and $2\\pi(8)$. Their sum is $2\\pi(6+8) = 28\\pi$ cm. The tangency point does not affect the circumferences."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $5$ and least common multiple $50$. If one of the integers is $10$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "23",
+        "12.5",
+        "24",
+        "27",
+        "25"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{5\\cdot 50}{10} = 25$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $38\\cdot 21$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "15",
+        "6",
+        "2.5",
+        "10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Reduce each factor first: $38\\equiv 12 \\pmod{13}$ and $21\\equiv 8 \\pmod{13}$. Then $38\\cdot 21 \\equiv 12\\cdot 8 = 96 \\equiv 5 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "127",
+        "63",
+        "124",
+        "20",
+        "126"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $4$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $10$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "65",
+        "64",
+        "55",
+        "62",
+        "128"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=10$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=6$, $b=4$, and the number is $64$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-12-paper-08-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/8",
+        "8/8",
+        "3/8",
+        "7/7",
+        "1/8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    }
+  ]
+}

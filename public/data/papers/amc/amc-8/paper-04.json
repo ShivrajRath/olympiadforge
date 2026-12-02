@@ -1,0 +1,590 @@
+{
+  "id": "amc-amc-8-paper-04",
+  "olympiadId": "amc",
+  "gradeId": "amc-8",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "AMC 8",
+  "gradeLabel": "Grade 8 & below",
+  "timeLimitMinutes": 40,
+  "totalPoints": 25,
+  "difficulty": 2,
+  "seed": "AMC-8-04",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 1,
+    "blank": 0,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-8-paper-04-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $10100_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "21",
+        "5",
+        "40",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{4} + 0\\cdot 2^{3} + 1\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 20$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "15",
+        "10",
+        "32",
+        "20",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Omar, Mia, and Hugo — sit in a row of three seats. Omar sits at an end. Mia does not sit next to Omar. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "Omar",
+        "Mia",
+        "None of these",
+        "Hugo",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Omar occupies one end. Mia cannot be next to Omar, so Mia must occupy the other end. The middle seat therefore belongs to Hugo."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $3$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "27",
+        "55",
+        "52",
+        "54",
+        "36"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The net has $6$ squares, each of area $3^2 = 9$. The cube’s surface area is $6\\cdot 9 = 54$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "6",
+        "3",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $2$ up moves, for $4$ moves total. Choose the positions of the right moves: $\\binom{4}{2} = 6$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "65",
+        "74",
+        "64",
+        "12",
+        "66"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $7 + 7.3$.",
+      "answerType": "mcq5",
+      "choices": [
+        "28.6",
+        "12.3",
+        "-0.3",
+        "51.1",
+        "14.3"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Line up the decimal points and add: $7 + 7.3 = 14.3$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 2,
+          "cols": 2,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "8",
+        "7",
+        "9",
+        "18"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The rectangle is $2$ units by $2$ units. Its perimeter is $2(2+2) = 8$ units."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Sunday. What day of the week will it be $46$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Sunday",
+        "Wednesday",
+        "None of these",
+        "Thursday",
+        "Tuesday"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce the offset modulo $7$: $46\\equiv 4 \\pmod 7$. Moving $4$ days forward from Sunday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $20\\%$ of $200$?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "42",
+        "41",
+        "40",
+        "39"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Translate to a product: $20\\%$ of $200$ is $\\frac{20}{100}\\cdot 200 = 40$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $4:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 4,
+          "minute": 0
+        },
+        "caption": "The clock reads 4:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "240",
+        "118",
+        "120",
+        "60",
+        "130"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $4\\cdot 30 + 0\\cdot 0.5 = 120^\\circ$. The smaller difference is $120^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $54$. What is the smallest of the three integers?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "19",
+        "15",
+        "18",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The middle integer is the average: $54\\div 3 = 18$. The three integers are $17, 18, 19$, so the smallest is $17$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $12$ cm and $14$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "83",
+        "42",
+        "86",
+        "82",
+        "84"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 12\\cdot 14 = 84$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{2}{6} = \\frac{10}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "15",
+        "6",
+        "30",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Cross-multiply: $2x = 6\\cdot 10 = 60$, so $x = 60\\div 2 = 30$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $104$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "10",
+        "4",
+        "18",
+        "16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor: $104 = 2^{3}\\cdot 13^{1}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $2$ and $1+1=2$ choices for $13$, so the number of divisors is $4\\cdot 2 = 8$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $35$ cm² and width $5$ cm. What is its length, in centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "8",
+        "30",
+        "7",
+        "40"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Since area is length times width, the length is $35\\div 5 = 7$ cm."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "66",
+        "56",
+        "112",
+        "54"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{5+3}{3} = 56$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Mateo, Ivan, and Hugo each have a different pet: a dog, a cat, or a rabbit. Mateo has the dog. Ivan does not have the cat. Hugo does not have the dog. What pet does Hugo have?",
+      "answerType": "mcq5",
+      "choices": [
+        "Cannot be determined",
+        "rabbit",
+        "dog",
+        "None of these",
+        "cat"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Mateo has the dog. The cat and rabbit remain for Ivan and Hugo. Since Ivan does not have the cat, Ivan has the rabbit and Hugo has the cat."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $2$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "26",
+        "24",
+        "48",
+        "22"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The net has $6$ squares, each of area $2^2 = 4$. The cube’s surface area is $6\\cdot 4 = 24$ cm²."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{4}{6} + \\frac{3}{5}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "19/15",
+        "20/15",
+        "38/15",
+        "18/15",
+        "19/16"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use the common denominator $6\\cdot 5 = 30$: $\\frac{20}{30} + \\frac{18}{30} = \\frac{38}{30} = 19/15$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $395307$ have?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "19",
+        "30",
+        "12",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $395307 = 11^{4}\\cdot 3^{3}$. A divisor is formed by choosing an exponent for each prime. There are $4+1=5$ choices for $11$ and $3+1=4$ choices for $3$, so the number of divisors is $5\\cdot 4 = 20$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $5$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "24π",
+        "25",
+        "26π",
+        "25π",
+        "10π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 5^2 = 25π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 11,
+          "rightOnly": 12,
+          "both": 3
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "27",
+        "26",
+        "23",
+        "29"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add the three regions: $11 + 12 + 3 = 26$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $14\\cdot 39$ is divided by $7$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "4",
+        "-1",
+        "7",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $14\\equiv 0 \\pmod{7}$ and $39\\equiv 4 \\pmod{7}$. Then $14\\cdot 39 \\equiv 0\\cdot 4 = 0 \\equiv 0 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-8-paper-04-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Proportions",
+      "stemLatex": "If $\\frac{4}{16} = \\frac{20}{x}$, what is $x$?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "20",
+        "160",
+        "90",
+        "320"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Cross-multiply: $4x = 16\\cdot 20 = 320$, so $x = 320\\div 4 = 80$."
+    }
+  ]
+}

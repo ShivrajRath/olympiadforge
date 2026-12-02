@@ -1,0 +1,311 @@
+{
+  "id": "purple-comet-ms-paper-06",
+  "olympiadId": "purple-comet",
+  "gradeId": "ms",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Middle School",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 60,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "PURPLE-MS-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "This is a team paper. One answer sheet is submitted for the team.",
+    "Give exact answers: integers, reduced fractions, or simplified radical expressions.",
+    "Only the final answer is graded; no partial credit is awarded.",
+    "Calculators, computers, and internet access are not permitted."
+  ],
+  "questions": [
+    {
+      "id": "purple-comet-ms-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $20$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $20\\div 4 = 5$ cm. The area is $5^2 = 25$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $13$ and $8$?",
+      "answerType": "integer",
+      "correctAnswer": "104",
+      "solutionLatex": "List multiples of the larger number, $13$, and stop at the first one divisible by $8$. That value is $104$. Equivalently, $\\operatorname{lcm}(13,8) = \\frac{13\\cdot 8}{\\gcd(13,8)} = 104$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $3$ and common ratio $3$. What is its $7th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "2187",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 3\\cdot 3^{6} = 2187$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $4$ cm, width $3$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $4\\cdot 3\\cdot 6 = 72$ cm³."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Saturday. What day of the week will it be $45$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Tuesday",
+      "solutionLatex": "Reduce the offset modulo $7$: $45\\equiv 3 \\pmod 7$. Moving $3$ days forward from Saturday lands on Tuesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $17$ terms of the arithmetic sequence with first term $8$ and common difference $1$?",
+      "answerType": "integer",
+      "correctAnswer": "272",
+      "solutionLatex": "The $17th$ term is $8 + 16\\cdot 1 = 24$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{17}{2}(8+24) = 272$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 0
+        },
+        "caption": "The clock reads 5:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 0\\cdot 0.5 = 150^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $85$ is divided by $8$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "$8\\times 10 = 80$, and $85 - 80 = 5$. So the quotient is $10$ with remainder $5$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 5,
+            "bOnly": 6,
+            "cOnly": 6,
+            "abOnly": 4,
+            "acOnly": 3,
+            "bcOnly": 2,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "Add all seven regions exactly once: $5 + 6 + 6 + 4 + 3 + 2 + 1 = 27$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Ravi, Priya, and Mia each have a different pet: a dog, a cat, or a rabbit. Ravi has the dog. Priya does not have the cat. Mia does not have the dog. What pet does Mia have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Ravi has the dog. The cat and rabbit remain for Priya and Mia. Since Priya does not have the cat, Priya has the rabbit and Mia has the cat."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "11/36",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Amara, Mia, and Ivan — sit in a row of three seats. Amara sits at an end. Mia does not sit next to Amara. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Ivan",
+      "solutionLatex": "Amara occupies one end. Mia cannot be next to Amara, so Mia must occupy the other end. The middle seat therefore belongs to Ivan."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $43$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "$6\\times 7 = 42$, and $43 - 42 = 1$. So the quotient is $7$ with remainder $1$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $8, 17, 26, \\ldots$ with common difference $9$. What is the $9th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $8 + 8\\cdot 9 = 80$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $6$ cm and $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 6\\cdot 12 = 36$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $6$ legal moves, what colour square is the knight on?",
+      "answerType": "text",
+      "correctAnswer": "white",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $42\\square3$ is divisible by $9$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 9 exactly when the sum of its digits is divisible by 9. Testing digits in order, the smallest replacement that works is $0$, giving $4203$.",
+      "olympiadTrick": "For 9, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $5$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $5$ of the $6$ positions show heads: $\\binom{6}{5} = 6$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $3$-tuples of nonnegative integers $(x_1, \\ldots, x_{3})$ satisfy $x_1+\\cdots+x_{3} = 7$?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Use stars and bars: distribute $7$ identical stars into $3$ boxes separated by $2$ bars. The number of arrangements is $\\binom{7+2}{2} = 36$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "purple-comet-ms-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$300$ is invested at a simple annual interest rate of $6\\%$ for $4$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "Simple interest is $I=Prt$: $300\\cdot 6\\%\\cdot 4 = 300\\cdot 0.06\\cdot 4 = 72$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "id": "amc-amc-10-paper-07",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-07",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-07-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Monday. What day of the week will it be $53$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Sunday",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce the offset modulo $7$: $53\\equiv 4 \\pmod 7$. Moving $4$ days forward from Monday lands on Friday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 4,
+            "bOnly": 4,
+            "cOnly": 3,
+            "abOnly": 1,
+            "acOnly": 1,
+            "bcOnly": 4,
+            "abc": 2
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "11",
+        "21",
+        "9.5",
+        "19"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add all seven regions exactly once: $4 + 4 + 3 + 1 + 1 + 4 + 2 = 19$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $16$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "128",
+        "130π",
+        "128π",
+        "256π",
+        "16π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 256\\pi$. A semicircle is half of that: $\\frac{256\\pi}{2} = 128\\pi$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "30/32",
+        "5/32",
+        "31/32",
+        "1/2",
+        "31/33"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $2$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "11",
+        "9",
+        "19",
+        "33"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The number is $21$ and its reversal is $12$. Their difference is $21 - 12 = 9$, which also equals $9(2 - 1) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $6$ cm and $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "34",
+        "46",
+        "72",
+        "36"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 6\\cdot 12 = 36$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $4$ and least common multiple $56$. If one of the integers is $8$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "29",
+        "28",
+        "27",
+        "38"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{4\\cdot 56}{8} = 28$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $3$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/9",
+        "14/8",
+        "1/8",
+        "8/8",
+        "7/8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{8}$. Therefore the desired probability is $1-\\frac{1}{8} = \\frac{7}{8}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "218",
+        "108",
+        "18",
+        "216",
+        "215"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $2x \\equiv 1 \\pmod{13}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "3.5",
+        "7",
+        "14",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $2\\cdot 7 = 14 = 1\\cdot 13 + 1$, the inverse is $x=7$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $2$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "6π",
+        "5π",
+        "8π",
+        "4π",
+        "2π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 2 = 4π$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Quadratic roots",
+      "stemLatex": "The equation $x^2 + 8x + 12 = 0$ has two roots. What is their sum?",
+      "answerType": "mcq5",
+      "choices": [
+        "-8",
+        "-4",
+        "-9",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By Vieta’s formulas, the sum of the roots is $-b/a = -8$ and the product is $c/a = 12$. The requested value is $-8$.",
+      "olympiadTrick": "For $ax^2+bx+c=0$, the sum of roots is $-b/a$ and the product is $c/a$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 4x - 32 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "10",
+        "7",
+        "-8",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $(x + 4)(x - 8) = 0$. The roots are $-4$ and $8$; the larger is $8$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $43^\\circ$ and $54^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              173.0690325153361,
+              31.585968820329413
+            ]
+          ],
+          "angleLabels": [
+            "43°",
+            "54°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "166",
+        "97",
+        "83",
+        "85",
+        "93"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 43 - 54 = 83^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/10",
+        "7/11",
+        "7/4",
+        "1/2",
+        "6/11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $7$ favorable outcomes out of $11$ equally likely marbles, so the probability is $\\frac{7}{11} = 7/11$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $10$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "4",
+        "13",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 10$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Geometric sequences",
+      "stemLatex": "A geometric sequence has first term $5$ and common ratio $3$. What is its $4th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "67.5",
+        "145",
+        "135",
+        "134",
+        "405"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The $n$th term is $a_1r^{n-1} = 5\\cdot 3^{3} = 135$.",
+      "olympiadTrick": "Multiply by the ratio once fewer time than the term number."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $1$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "99",
+        "81",
+        "73",
+        "61",
+        "63"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The number is $81$ and its reversal is $18$. Their difference is $81 - 18 = 63$, which also equals $9(8 - 1) = 9\\cdot 7$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $5$ cm, width $6$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "182",
+        "180",
+        "17",
+        "181",
+        "178"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $5\\cdot 6\\cdot 6 = 180$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $3$ cm, width $4$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "108",
+        "72",
+        "12",
+        "71"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $3\\cdot 4\\cdot 6 = 72$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1110_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "14",
+        "28",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 1\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 14$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $6$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "240",
+        "126",
+        "252",
+        "253",
+        "504"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 6\\cdot 7 = 252$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 2x^2 + 0x - 6$, what is $f(-1)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-4",
+        "-6",
+        "6",
+        "-8",
+        "-2"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Substitute $x=-1$: $2(-1)^2 + 0(-1) - 6 = 2 + 0 - 6 = -4$."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $195$ km at an average speed of $39$ km/h. How many hours does the journey take?",
+      "answerType": "mcq5",
+      "choices": [
+        "7.8",
+        "5",
+        "7605",
+        "10",
+        "2.5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Use $t=d/r$: $195\\div 39 = 5$ hours."
+    },
+    {
+      "id": "amc-amc-10-paper-07-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $7$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "128",
+        "22",
+        "58",
+        "28"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+7) = 29$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    }
+  ]
+}

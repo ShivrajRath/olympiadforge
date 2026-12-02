@@ -1,0 +1,327 @@
+{
+  "id": "noetic-grade-4-paper-01",
+  "olympiadId": "noetic",
+  "gradeId": "grade-4",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G4-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-4-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $816$, what is the value of the digit in the tens place?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The digit in the tens place is $1$. Its value is $1 \\times 10 = 10$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $2$. If the output is $38$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reverse the operations. Subtract first: $38 - 2 = 36$. Then divide by $3$: $36\\div 3 = 12$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $79$ is divided by $7$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "remainder",
+      "solutionLatex": "$7\\times 11 = 77$, and $79 - 77 = 2$. So the quotient is $11$ with remainder $2$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Lina is taller than Zara. Zara is taller than Elif. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Lina",
+      "solutionLatex": "Order the heights: Lina > Zara > Elif. Therefore Lina is the tallest."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Sofia is taller than Leo. Leo is taller than Kenji. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Sofia",
+      "solutionLatex": "Order the heights: Sofia > Leo > Kenji. Therefore Sofia is the tallest."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{23}{20}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "1.15",
+      "acceptedAliases": [
+        "23/20"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $23\\div 20 = 1.15$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $791$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "700",
+      "solutionLatex": "The digit in the hundreds place is $7$. Its value is $7 \\times 100 = 700$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $3,\\ 9,\\ 15,\\ 21,\\ 27, \\ldots$?",
+      "answerType": "integer",
+      "correctAnswer": "33",
+      "solutionLatex": "The pattern grows by $6$ each time. The next term is $27 + 6 = 33$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Perimeter on a grid",
+      "stemLatex": "The shaded rectangle is drawn on a grid of unit squares. What is its perimeter, in units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 2,
+          "cols": 3,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A shaded rectangle on a unit grid."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "units",
+      "solutionLatex": "The rectangle is $3$ units by $2$ units. Its perimeter is $2(3+2) = 10$ units."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $1$? $$\\begin{array}{cccc}1 & 7 & 2 & 7 \\\\ 6 & 1 & 6 & 3 \\\\ 2 & 8 & 8 & 2 \\\\ 5 & 7 & 8 & 3\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the entries of row $1$: $1 + 7 + 2 + 7 = 17$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a heptagon have?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a heptagon has $7$ sides."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 30$.",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Divide both sides by $3$: $x = 30\\div 3 = 10$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $11$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $11$ people shakes $10$ hands, but every handshake is counted twice. The total is $\\frac{11\\cdot 10}{2} = 55$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $10:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 10,
+          "minute": 0
+        },
+        "caption": "The clock reads 10:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $10\\cdot 30 + 0\\cdot 0.5 = 300^\\circ$. The smaller difference is $60^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $10$ odd numbers is added to the even number $26$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $41$ is divided by $3$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "remainder",
+      "solutionLatex": "$3\\times 13 = 39$, and $41 - 39 = 2$. So the quotient is $13$ with remainder $2$."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular pentagon have?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "units",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular pentagon has $5$ such fold lines."
+    },
+    {
+      "id": "noetic-grade-4-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $5$ drinks, and $1$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 5\\times 1 = 30$."
+    }
+  ]
+}

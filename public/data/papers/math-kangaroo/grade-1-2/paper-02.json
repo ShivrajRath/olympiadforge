@@ -1,0 +1,501 @@
+{
+  "id": "math-kangaroo-grade-1-2-paper-02",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-1-2",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "Grades 1–2",
+  "gradeLabel": "Grades 1–2",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G12-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: hexagon or heptagon?",
+      "answerType": "mcq5",
+      "choices": [
+        "square",
+        "triangle",
+        "They have the same number of sides",
+        "heptagon",
+        "hexagon"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A hexagon has $6$ sides and a heptagon has $7$ sides. The heptagon has more sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Nina starts with $16$ erasers and gives $3$ away. How many erasers are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "15",
+        "11",
+        "3",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract the number given away: $16 - 3 = 13$. There are $13$ left."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Comparing shapes",
+      "stemLatex": "Which shape has more sides: octagon or square?",
+      "answerType": "mcq5",
+      "choices": [
+        "triangle",
+        "octagon",
+        "They have the same number of sides",
+        "pentagon",
+        "square"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A octagon has $8$ sides and a square has $4$ sides. The octagon has more sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $4$? $$\\begin{array}{cccc}1 & 9 & 6 & 6 \\\\ 6 & 1 & 5 & 3 \\\\ 1 & 3 & 4 & 1 \\\\ 9 & 7 & 4 & 6\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "26",
+        "25",
+        "22",
+        "28"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Add the entries of row $4$: $9 + 7 + 4 + 6 = 26$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $4$ colors and $4$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "18",
+        "8",
+        "32",
+        "15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each of the $4$ colors there are $4$ shapes: $4\\times 4 = 16$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Halves and quarters",
+      "stemLatex": "Amara has $48$ erasers and gives one quarter of them away. How many does Amara give away?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "12",
+        "6",
+        "10",
+        "48"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Split $48$ into 4 equal groups: $48\\div 4 = 12$. Amara gives away $12$ erasers."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a square have?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "5",
+        "4",
+        "14",
+        "3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a square has $4$ sides."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Arrays and area",
+      "stemLatex": "A rectangular tray is made of $6$ rows, with $6$ unit squares in each row. How many unit squares are in the tray?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "30",
+        "38",
+        "72",
+        "42"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $6$ rows of $6$ squares: $6\\times 6 = 36$ unit squares.",
+      "olympiadTrick": "A row-and-column array multiplies the two counts."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "15",
+        "25",
+        "17",
+        "20"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each of the $5$ colors there are $3$ shapes: $5\\times 3 = 15$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Skip counting",
+      "stemLatex": "A sequence begins $15,\\ 18,\\ 21,\\ 24$. If the pattern continues by adding $3$ each time, what is the next number?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "28",
+        "27",
+        "13.5",
+        "26"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Each term is $3$ more than the one before. The last term is $24$, so the next is $24 + 3 = 27$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a isosceles triangle (not equilateral) have?",
+      "answerType": "mcq5",
+      "choices": [
+        "-1",
+        "4",
+        "1",
+        "2",
+        "11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fold the shape so that the two halves match. A isosceles triangle (not equilateral) has $1$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Subtraction within 20",
+      "stemLatex": "Amara starts with $17$ shells and gives $7$ away. How many shells are left?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "7",
+        "5",
+        "10",
+        "20"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Subtract the number given away: $17 - 7 = 10$. There are $10$ left."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "35",
+        "27",
+        "25",
+        "10",
+        "23"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each of the $5$ colors there are $5$ shapes: $5\\times 5 = 25$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Zara is $9$ years old. How old will Zara be in $7$ years?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "18",
+        "9",
+        "16",
+        "15"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the years that pass: $9 + 7 = 16$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "34",
+        "23",
+        "9",
+        "12",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 2\\times 3 = 24$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $7$ to $14$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "3",
+        "8",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List the even numbers from $7$ to $14$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Simple deduction",
+      "stemLatex": "Tessa has a dog. Mateo does not have a cat. Tessa, Mateo, and Ava have one pet each: a dog, a cat, and a bird. What pet does Ava have?",
+      "answerType": "mcq5",
+      "choices": [
+        "dog",
+        "cat",
+        "bird",
+        "None of these",
+        "Cannot be determined"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Tessa has the dog. The remaining pets are the cat and the bird. Mateo does not have the cat, so Mateo has the bird and Ava has the cat."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Mia has some stickers. After adding $7$ more, Mia has $23$. How many did Mia start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "16",
+        "17",
+        "15",
+        "8"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $23 - 7 = 16$. Mia started with $16$ stickers."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Amara has $3$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Amara make?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "11",
+        "22",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $3$ shirts there are $4$ choices of trousers: $3\\times 4 = 12$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many even numbers are there from $9$ to $18$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "9"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "List the even numbers from $9$ to $18$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $4$, then adds $6$. If the input is $11$, what is the output?",
+      "answerType": "mcq5",
+      "choices": [
+        "44",
+        "51",
+        "56",
+        "17",
+        "50"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "First multiply: $4\\times 11 = 44$. Then add: $44 + 6 = 50$."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Priya has some buttons. After adding $7$ more, Priya has $27$. How many did Priya start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "30",
+        "18",
+        "21",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Work backwards: $27 - 7 = 20$. Priya started with $20$ buttons."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a square have?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "6",
+        "5"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Fold the shape so that the two halves match. A square has $4$ such fold lines."
+    },
+    {
+      "id": "math-kangaroo-grade-1-2-paper-02-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $3$ identical apples balance $15$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "15"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "18",
+        "5",
+        "2.5",
+        "15"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "If $3$ apples balance $15$ stars, one apple balances $15\\div 3 = 5$ stars."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "g3-4-logic",
+  "gradeBand": "g3-4",
+  "topic": "logic",
+  "title": "Parity, Clues & Working Backwards",
+  "tagline": "A small invariant can settle a large question.",
+  "readingMinutes": 7,
+  "overview": "Logic problems are solved by organizing information. Parity rules eliminate possibilities, ordering clues create a chain, and working backwards recovers an unknown starting point.",
+  "sections": [
+    {
+      "heading": "Parity",
+      "body": [
+        "Even numbers can be paired; odd numbers leave one over. The sum of an odd number of odd integers is odd; the sum of an even number of odd integers is even.",
+        "Parity is preserved by some operations and flipped by others. Doubling any integer gives an even number; adding 1 flips parity."
+      ]
+    },
+    {
+      "heading": "Clue chains",
+      "body": [
+        "Write each clue as a relation, then join the relations. “A is before B” and “B is before C” give A < B < C in a race.",
+        "If two clues conflict, one assumption must be wrong. That is often the key to a truth-teller puzzle."
+      ]
+    },
+    {
+      "heading": "Working backwards",
+      "body": [
+        "Undo operations in reverse order. If “multiply by 3, then subtract 2” gives 16, first add 2 to get 18, then divide by 3 to get 6.",
+        "Always check by running the original process forward."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Parity of a sum",
+      "latex": "\\text{odd}+\\text{odd}=\\text{even}"
+    },
+    {
+      "label": "Parity of an odd count",
+      "latex": "\\underbrace{\\text{odd}+\\cdots+\\text{odd}}_{k\\text{ terms}}\\text{ is odd if }k\\text{ is odd}"
+    },
+    {
+      "label": "Reverse a machine",
+      "latex": "x\\mapsto ax+b \\quad\\text{undo with}\\quad x=\\frac{y-b}{a}"
+    },
+    {
+      "label": "Ordering chain",
+      "latex": "A<B,\\ B<C \\Rightarrow A<B<C"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A number is multiplied by $3$, then $2$ is subtracted. The result is $16$. What was the number?",
+      "hints": [
+        "Undo the subtraction first.",
+        "$16+2=18$, then divide by $3$."
+      ],
+      "solutionLatex": "Add 2: $18$. Divide by 3: $6$. Check: $3\\times6-2=16$."
+    },
+    {
+      "promptLatex": "The sum of $5$ odd numbers is added to $10$. Is the result even or odd?",
+      "hints": [
+        "What is the parity of a sum of 5 odd numbers?",
+        "Adding an even number does not change parity."
+      ],
+      "solutionLatex": "Five odd numbers sum to an odd number. Adding $10$, which is even, leaves the result odd.",
+      "trick": "Count the odd terms, not their values."
+    },
+    {
+      "promptLatex": "Four friends finish a race. Dee finished before Ana. Ana finished before Bo. Bo finished before Cy. Who finished first?",
+      "hints": [
+        "Chain the clues into one order.",
+        "Dee < Ana < Bo < Cy."
+      ],
+      "solutionLatex": "The chain is Dee, Ana, Bo, Cy, so Dee finished first."
+    }
+  ],
+  "pitfalls": [
+    "A single counterexample disproves an “always” claim, but one example does not prove it.",
+    "When undoing operations, reverse the order as well as each operation.",
+    "Do not ignore a clue because it seems redundant; check that the remaining clues still determine a unique answer."
+  ]
+}

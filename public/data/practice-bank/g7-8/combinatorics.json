@@ -1,0 +1,537 @@
+{
+  "gradeBand": "g7-8",
+  "topic": "combinatorics",
+  "problems": [
+    {
+      "id": "practice-g7-8-combinatorics-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $7$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "solutionLatex": "Choose the offices in order: $7$ choices for president, $6$ for vice-president, and $5$ for treasurer. The total is $7\\cdot 6\\cdot 5 = 210$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "64",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "solutionLatex": "There are $8$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{8}{16} = 1/2$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "11/36",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "625",
+      "solutionLatex": "Each of the $4$ positions has $5$ independent choices, so the number of codes is $5^{4} = 625$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 3,
+          "rightOnly": 8,
+          "both": 6
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "Add the three regions: $3 + 8 + 6 = 17$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "70",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $4$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{4} = 70$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $2$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "4/5",
+      "solutionLatex": "There are $8$ favorable outcomes out of $10$ equally likely marbles, so the probability is $\\frac{8}{10} = 4/5$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $11$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{11}{3} = 165$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $5$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "31/32",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{32}$. Therefore the desired probability is $1-\\frac{1}{32} = \\frac{31}{32}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 3,
+          "rightOnly": 6,
+          "both": 6
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $3 + 6 = 9$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $4$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "15/16",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{16}$. Therefore the desired probability is $1-\\frac{1}{16} = \\frac{15}{16}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "256",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "252",
+        "125",
+        "504",
+        "126",
+        "127"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $60$, inclusive, are divisible by $4$ or $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "29",
+        "60",
+        "15",
+        "31"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{60}{4}\\right\\rfloor + \\left\\lfloor\\frac{60}{3}\\right\\rfloor - \\left\\lfloor\\frac{60}{12}\\right\\rfloor = 15 + 20 - 5 = 30$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "5",
+        "8",
+        "14",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $8$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "28",
+        "64",
+        "14",
+        "38",
+        "27"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each of the $8$ people shakes $7$ hands, but every handshake is counted twice. The total is $\\frac{8\\cdot 7}{2} = 28$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $6$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "36",
+        "7.5",
+        "25",
+        "15"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $6$ people shakes $5$ hands, but every handshake is counted twice. The total is $\\frac{6\\cdot 5}{2} = 15$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements are in $A\\cup B\\cup C$?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 6,
+            "bOnly": 3,
+            "cOnly": 3,
+            "abOnly": 4,
+            "acOnly": 1,
+            "bcOnly": 4,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "20",
+        "22",
+        "21",
+        "24"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Add all seven regions exactly once: $6 + 3 + 3 + 4 + 1 + 4 + 1 = 22$.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "128",
+        "126",
+        "127",
+        "84",
+        "252"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "24",
+        "16",
+        "12",
+        "23"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $5$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "5/9",
+        "5/8",
+        "4/9",
+        "5/10",
+        "10/9"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $5$ favorable outcomes out of $9$ equally likely marbles, so the probability is $\\frac{5}{9} = 5/9$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "42",
+        "33",
+        "32",
+        "30",
+        "31"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $2$ heads appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "7",
+        "5",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Choose which $2$ of the $4$ positions show heads: $\\binom{4}{2} = 6$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 8$?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "45",
+        "7",
+        "10",
+        "9"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{8+1}{1} = 9$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $4$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "36",
+        "32",
+        "31",
+        "37"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{4}\\right\\rfloor + \\left\\lfloor\\frac{80}{5}\\right\\rfloor - \\left\\lfloor\\frac{80}{20}\\right\\rfloor = 20 + 16 - 4 = 32$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $4$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "32",
+        "15",
+        "8",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $4$ independent choices, there are $2^{4} = 16$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g7-8-combinatorics-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "A fair coin is flipped $6$ times. What is the probability of getting at least one head? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/64",
+        "62/64",
+        "1/2",
+        "63/64",
+        "63/63"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The complement is getting no heads at all, which has probability $\\frac{1}{64}$. Therefore the desired probability is $1-\\frac{1}{64} = \\frac{63}{64}$.",
+      "olympiadTrick": "“At least one” is usually easiest as $1-$ the probability of none."
+    }
+  ]
+}

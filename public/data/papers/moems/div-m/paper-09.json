@@ -1,0 +1,89 @@
+{
+  "id": "moems-div-m-paper-09",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-09-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $8$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "28",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{8}{2} = 28$."
+    },
+    {
+      "id": "moems-div-m-paper-09-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $25\\%$ of a number is $225$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "900",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{25}{100}N = 225$, so $N = 225\\cdot\\frac{100}{25} = 900$."
+    },
+    {
+      "id": "moems-div-m-paper-09-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisor counting",
+      "stemLatex": "How many positive divisors does $274625$ have?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Factor: $274625 = 5^{3}\\cdot 13^{3}$. A divisor is formed by choosing an exponent for each prime. There are $3+1=4$ choices for $5$ and $3+1=4$ choices for $13$, so the number of divisors is $4\\cdot 4 = 16$.",
+      "olympiadTrick": "If $n=p^a q^b$, the divisor count is $(a+1)(b+1)$."
+    },
+    {
+      "id": "moems-div-m-paper-09-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $3$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 3\\cdot 7 = 126$ cm³."
+    },
+    {
+      "id": "moems-div-m-paper-09-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{CROSS} \\\\ + \\text{ROADS} \\\\ \\hline \\text{DANGER}\\end{array}$$ What is the value of $\\text{ROADS}$?",
+      "answerType": "integer",
+      "correctAnswer": "62513",
+      "solutionLatex": "The consistent assignment is $\\text{A}=5,\\ \\text{C}=9,\\ \\text{D}=1,\\ \\text{E}=4,\\ \\text{G}=7,\\ \\text{N}=8,\\ \\text{O}=2,\\ \\text{R}=6,\\ \\text{S}=3$. The addition is $96233 + 62513=158746$, so the value of ROADS is $62513$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

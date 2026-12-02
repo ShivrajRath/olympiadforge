@@ -1,0 +1,514 @@
+{
+  "gradeBand": "g3-4",
+  "topic": "combinatorics",
+  "problems": [
+    {
+      "id": "practice-g3-4-combinatorics-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Lina has $6$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Lina make?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "For each of the $6$ shirts there are $2$ choices of trousers: $6\\times 2 = 12$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to club $A$?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 3,
+          "rightOnly": 10,
+          "both": 4
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Club $A$ consists of the left-only region and the overlap: $3 + 4 = 7$.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $12$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "66",
+      "solutionLatex": "Each of the $12$ people shakes $11$ hands, but every handshake is counted twice. The total is $\\frac{12\\cdot 11}{2} = 66$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "For each of the $5$ colors there are $3$ shapes: $5\\times 3 = 15$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $2\\times 36 = 72$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Choose which $1$ of the $6$ positions show heads: $\\binom{6}{1} = 6$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $7$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Each of the $7$ people shakes $6$ hands, but every handshake is counted twice. The total is $\\frac{7\\cdot 6}{2} = 21$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $2\\times 6 = 12$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $6$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "For each of the $6$ colors there are $5$ shapes: $6\\times 5 = 30$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $3$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "For each of the $3$ colors there are $3$ shapes: $3\\times 3 = 9$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "For each of the $3$ colors there are $5$ shapes: $3\\times 5 = 15$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 2 coins and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "288",
+        "4",
+        "142",
+        "154",
+        "144"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The coins contribute $2^{2} = 4$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $4\\times 36 = 144$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Two-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows two clubs, $A$ and $B$. How many students belong to at least one of the two clubs?",
+      "diagram": {
+        "type": "venn_2",
+        "params": {
+          "leftLabel": "A",
+          "rightLabel": "B",
+          "leftOnly": 5,
+          "rightOnly": 3,
+          "both": 3
+        },
+        "caption": "Numbers show students in each region."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "14",
+        "12",
+        "21",
+        "11",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the three regions: $5 + 3 + 3 = 11$. The overlap is counted once when the regions are added.",
+      "olympiadTrick": "At least one means the union; a named club includes its overlap."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Leo has $6$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Leo make?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "12",
+        "14",
+        "18",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each of the $6$ shirts there are $2$ choices of trousers: $6\\times 2 = 12$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $2$ colors and $5$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "11",
+        "12",
+        "20",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $2$ colors there are $5$ shapes: $2\\times 5 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Priya has $4$ shirts and $2$ pairs of trousers. How many different shirt-and-trouser outfits can Priya make?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "8",
+        "10",
+        "7",
+        "12"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "For each of the $4$ shirts there are $2$ choices of trousers: $4\\times 2 = 8$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "1",
+        "1.5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=4$: $(1,3), (2,2), (3,1)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $6$ sandwiches, $2$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "34",
+        "26",
+        "25",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Multiply the choices for each part of the order: $6\\times 2\\times 2 = 24$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "20",
+        "9",
+        "10",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "62",
+        "74",
+        "12",
+        "128"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $5$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "30",
+        "31",
+        "32",
+        "42"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $5$ independent choices, there are $2^{5} = 32$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $1$ head appear?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "6",
+        "10",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Choose which $1$ of the $5$ positions show heads: $\\binom{5}{1} = 5$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Hugo has $4$ shirts and $4$ pairs of trousers. How many different shirt-and-trouser outfits can Hugo make?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "20",
+        "14",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $4$ shirts there are $4$ choices of trousers: $4\\times 4 = 16$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 2 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "25",
+        "12",
+        "48",
+        "22"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The coins contribute $2^{2} = 4$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $4\\times 6 = 24$."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $5$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "7",
+        "4",
+        "12",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $5$ colors there are $2$ shapes: $5\\times 2 = 10$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "practice-g3-4-combinatorics-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $10$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "47",
+        "22.5",
+        "100",
+        "45"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each of the $10$ people shakes $9$ hands, but every handshake is counted twice. The total is $\\frac{10\\cdot 9}{2} = 45$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    }
+  ]
+}

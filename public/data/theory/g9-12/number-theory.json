@@ -1,0 +1,90 @@
+{
+  "id": "g9-12-number-theory",
+  "gradeBand": "g9-12",
+  "topic": "number-theory",
+  "title": "Congruences, Inverses & Number Functions",
+  "tagline": "Finite arithmetic with infinite consequences.",
+  "readingMinutes": 10,
+  "overview": "At the high-school level, number theory becomes structural: modular inverses, the Chinese remainder theorem, Fermat’s little theorem, and multiplicative functions. These tools turn huge computations into small ones.",
+  "sections": [
+    {
+      "heading": "Inverses and linear congruences",
+      "body": [
+        "An inverse of $a$ modulo $m$ is a number $x$ with $ax\\equiv1\\pmod m$. It exists exactly when $\\gcd(a,m)=1$, and it is unique modulo $m$.",
+        "To solve $ax\\equiv b\\pmod m$, multiply by the inverse of $a$. For example, $3x\\equiv1\\pmod7$ has $x\\equiv5$ because $3\\cdot5=15\\equiv1$."
+      ]
+    },
+    {
+      "heading": "Fermat and Euler",
+      "body": [
+        "If $p$ is prime and $p\\nmid a$, then $a^{p-1}\\equiv1\\pmod p$. More generally, Euler’s theorem gives $a^{\\varphi(m)}\\equiv1\\pmod m$ when $\\gcd(a,m)=1$.",
+        "These theorems reduce enormous exponents. Reduce the exponent modulo p−1 (or φ(m)), not modulo p."
+      ]
+    },
+    {
+      "heading": "CRT and multiplicative functions",
+      "body": [
+        "The Chinese remainder theorem combines congruences with coprime moduli into one congruence modulo their product.",
+        "Divisor counting and divisor sums are multiplicative: factor n into prime powers, compute the contribution of each prime power, and multiply."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Fermat’s little theorem",
+      "latex": "a^{p-1}\\equiv1\\pmod p\\quad(p\\nmid a)"
+    },
+    {
+      "label": "Euler’s theorem",
+      "latex": "a^{\\varphi(m)}\\equiv1\\pmod m\\quad(\\gcd(a,m)=1)"
+    },
+    {
+      "label": "Chinese remainder theorem",
+      "latex": "x\\equiv a\\pmod m,\\ x\\equiv b\\pmod n\\Rightarrow x\\equiv c\\pmod{mn}\\quad(\\gcd(m,n)=1)"
+    },
+    {
+      "label": "Divisor count",
+      "latex": "d(n)=\\prod(a_i+1)"
+    },
+    {
+      "label": "Divisor sum",
+      "latex": "\\sigma(n)=\\prod\\frac{p_i^{a_i+1}-1}{p_i-1}"
+    },
+    {
+      "label": "Euler phi for a prime power",
+      "latex": "\\varphi(p^k)=p^k-p^{k-1}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Find the inverse of $3$ modulo $7$.",
+      "hints": [
+        "Test multiples of 3 modulo 7.",
+        "$3\\cdot5=15\\equiv1\\pmod7$."
+      ],
+      "solutionLatex": "Since $3\\cdot5=15=2\\cdot7+1$, the inverse is $5$ modulo $7$."
+    },
+    {
+      "promptLatex": "What is $2^{100}\\bmod 13$?",
+      "hints": [
+        "Fermat gives $2^{12}equiv1pmod{13}$.",
+        "Reduce 100 modulo 12."
+      ],
+      "solutionLatex": "$100\\equiv4\\pmod{12}$, so $2^{100}\\equiv2^4=16\\equiv3\\pmod{13}$.",
+      "trick": "Reduce the exponent modulo $p-1$, not modulo $p$."
+    },
+    {
+      "promptLatex": "Solve the system $x\\equiv2\\pmod3$, $x\\equiv3\\pmod5$.",
+      "hints": [
+        "Candidates are $3k+2$.",
+        "Which candidate is 3 modulo 5?"
+      ],
+      "solutionLatex": "Testing $2,5,8,11,\\ldots$, the first value congruent to $3\\pmod5$ is $8$. The solution is $x\\equiv8\\pmod{15}$."
+    }
+  ],
+  "pitfalls": [
+    "A modular inverse exists only for a unit; if gcd(a,m)>1, division is not allowed.",
+    "Fermat’s theorem requires a prime modulus and a base not divisible by that prime.",
+    "The CRT requires coprime moduli; without coprimality, the system may have no solution or multiple classes."
+  ]
+}

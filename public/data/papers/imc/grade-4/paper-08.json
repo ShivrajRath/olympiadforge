@@ -1,0 +1,306 @@
+{
+  "id": "imc-grade-4-paper-08",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $30$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Saturday",
+      "solutionLatex": "Reduce the offset modulo $7$: $30\\equiv 2 \\pmod 7$. Moving $2$ days forward from Thursday lands on Saturday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $3$ colors and $4$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "For each of the $3$ colors there are $4$ shapes: $3\\times 4 = 12$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $4$ cm and width $11$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $4\\times 11 = 44$ cm²."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $5$ identical apples balance $25$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "5"
+          ],
+          "right": [
+            "25"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "If $5$ apples balance $25$ stars, one apple balances $25\\div 5 = 5$ stars."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $4$. If the output is $52$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Reverse the operations. Subtract first: $52 - 4 = 48$. Then divide by $6$: $48\\div 6 = 8$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $4$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Choose which $4$ of the $5$ positions show heads: $\\binom{5}{4} = 5$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 30
+        },
+        "caption": "The clock reads 6:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 30\\cdot 0.5 = 195^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $10$ cm long and $8$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(10+8) = 36$ cm."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $5$. If the output is $53$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Reverse the operations. Subtract first: $53 - 5 = 48$. Then divide by $6$: $48\\div 6 = 8$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $6$ and $16$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Factor both numbers and take the shared factors: $6 = 2^{1} \\cdot 3^{1}$ and $16 = 2^{4}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $4x = 12$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Divide both sides by $4$: $x = 12\\div 4 = 3$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $870$?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "Add the digits: $8 + 7 + 0 = 15$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $2$ colors and $4$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "For each of the $2$ colors there are $4$ shapes: $2\\times 4 = 8$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $63$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "The middle integer is the average: $63\\div 3 = 21$. The three integers are $20, 21, 22$, so the smallest is $20$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $542$?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Add the digits: $5 + 4 + 2 = 11$."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $7$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "solutionLatex": "Each of the $7$ people shakes $6$ hands, but every handshake is counted twice. The total is $\\frac{7\\cdot 6}{2} = 21$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $5:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 5,
+          "minute": 0
+        },
+        "caption": "The clock reads 5:00."
+      },
+      "answerType": "integer",
+      "correctAnswer": "150",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $5\\cdot 30 + 0\\cdot 0.5 = 150^\\circ$. The smaller difference is $150^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are multiples of 3; one is not. Which number is the odd one out? $6,\\ 42,\\ 15,\\ 52$",
+      "answerType": "integer",
+      "correctAnswer": "52",
+      "solutionLatex": "The numbers $15, 42, 6$ are all multiples of 3. The number $52$ is not, so it is the odd one out."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Sofia finished before Felix; Hugo finished before Sofia; Ivan finished before Hugo. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Ivan",
+      "solutionLatex": "Chain the clues: Ivan finished before Hugo, who finished before Sofia, who finished before Felix. The order is Ivan, Hugo, Sofia, Felix. Ivan finished first."
+    },
+    {
+      "id": "imc-grade-4-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Sofia has $40$ shells. Sofia gives $\\frac{4}{8}$ of them to a friend. How many shells does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Divide the collection into $8$ equal groups: $40\\div 8 = 5$. Take $4$ of those groups: $4\\times 5 = 20$."
+    }
+  ]
+}

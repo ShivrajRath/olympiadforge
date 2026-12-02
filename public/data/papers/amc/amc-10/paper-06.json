@@ -1,0 +1,564 @@
+{
+  "id": "amc-amc-10-paper-06",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-06",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-06-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-3, -3)$ and $(3, 5)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -4,
+            6
+          ],
+          "points": [
+            {
+              "x": -3,
+              "y": -3,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 5,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -3,
+                -3
+              ],
+              "to": [
+                3,
+                5
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "12",
+        "9",
+        "2",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "1298",
+        "1296",
+        "15",
+        "648",
+        "1306"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $3$ identical bags on the left and $27$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "3"
+          ],
+          "right": [
+            "27"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "8",
+        "11",
+        "9",
+        "27"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Divide both sides by $3$: one bag balances $27\\div 3 = 9$ weights."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $4$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "65",
+        "62",
+        "64",
+        "66",
+        "63"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a cube is $s^3$: $4^3 = 64$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $35^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "290",
+        "72.5",
+        "155",
+        "145",
+        "325"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 35 = 145^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $11$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "38",
+        "98",
+        "87",
+        "86",
+        "88"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $11\\times 8 = 88$ cm²."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{3}\\cdot 3^{4}}{3^{2}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "-3",
+        "7",
+        "15",
+        "3"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $3 + 4 - 2 = 5$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "9",
+        "5",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 2x^2 - 5x + 2$, what is $f(-3)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "34",
+        "35",
+        "32",
+        "37"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Substitute $x=-3$: $2(-3)^2 - 5(-3) + 2 = 18 + 15 + 2 = 35$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $9$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "162π",
+        "81π",
+        "83π",
+        "18π",
+        "81"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 9^2 = 81π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $5$ people is chosen from $9$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "80",
+        "71",
+        "70",
+        "68"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $4$ members from the other $8$ people: $\\binom{8}{4} = 70$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $4$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "9π",
+        "8π",
+        "4π",
+        "7π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 4 = 8π$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $81$ is divided between two people in the ratio $5:4$. How much does the person with the smaller share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "34",
+        "35",
+        "45",
+        "36"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The ratio has $5+4=9$ equal parts, so each part is $81\\div 9 = 9$. The smaller share is $4\\times 9 = 36$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Angles on a line",
+      "stemLatex": "Two angles lie on a straight line. One angle measures $59^\\circ$. What is the measure of the other angle, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "119",
+        "90",
+        "122",
+        "121",
+        "59"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Angles on a straight line sum to $180^\\circ$, so the other angle is $180 - 59 = 121^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $28\\cdot 43$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "14",
+        "8",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $28\\equiv 3 \\pmod{5}$ and $43\\equiv 3 \\pmod{5}$. Then $28\\cdot 43 \\equiv 3\\cdot 3 = 9 \\equiv 4 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $69\\square8$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "6",
+        "10",
+        "-1",
+        "0"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $6908$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 2x^2 - 5x - 6$, what is $f(-1)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-3",
+        "2",
+        "-1",
+        "0.5",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Substitute $x=-1$: $2(-1)^2 - 5(-1) - 6 = 2 + 5 - 6 = 1$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Tuesday. What day of the week will it be $58$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Sunday",
+        "Thursday",
+        "Wednesday",
+        "Friday"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce the offset modulo $7$: $58\\equiv 2 \\pmod 7$. Moving $2$ days forward from Tuesday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $27\\cdot 43$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1",
+        "3",
+        "0",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce each factor first: $27\\equiv 2 \\pmod{5}$ and $43\\equiv 3 \\pmod{5}$. Then $27\\cdot 43 \\equiv 2\\cdot 3 = 6 \\equiv 1 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $10x \\equiv 1 \\pmod{13}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "4",
+        "9",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $10\\cdot 4 = 40 = 3\\cdot 13 + 1$, the inverse is $x=4$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "168",
+        "20",
+        "84",
+        "94",
+        "82"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use stars and bars: distribute $6$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{6+3}{3} = 84$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{10} \\frac{1}{k(k+1)}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "10/12",
+        "9/10",
+        "11/11",
+        "10/11",
+        "10/10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{11} = \\frac{10}{11}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $5$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "mcq5",
+      "choices": [
+        "29",
+        "26",
+        "28",
+        "27",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The number is $85$ and its reversal is $58$. Their difference is $85 - 58 = 27$, which also equals $9(8 - 5) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Pigeonhole principle",
+      "stemLatex": "A drawer contains socks in $3$ different colours. In complete darkness, what is the smallest number of socks you must take to guarantee a matching pair?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "5",
+        "2",
+        "4",
+        "14"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "It is possible to draw one sock of each of the $3$ colours without a pair. The next sock must match one of them, so $3+1 = 4$ socks guarantee a pair.",
+      "olympiadTrick": "Worst case: one of each colour, then one more."
+    },
+    {
+      "id": "amc-amc-10-paper-06-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $6$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "130",
+        "118",
+        "120",
+        "119"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $5$ people can be arranged in $(5)! = 120$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    }
+  ]
+}

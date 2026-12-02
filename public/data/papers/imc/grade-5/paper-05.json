@@ -1,0 +1,319 @@
+{
+  "id": "imc-grade-5-paper-05",
+  "olympiadId": "imc",
+  "gradeId": "grade-5",
+  "paperNumber": 5,
+  "title": "Mock Paper 05",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "IMC-G5-05",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-5-paper-05-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{5} + 2^{10}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Find each units digit using the cycle of powers of $2$: $2^{5}$ ends in $2$ and $2^{10}$ ends in $4$. Their sum ends in $(2 + 4) \\bmod 10 = 6$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $111010_2$?",
+      "answerType": "integer",
+      "correctAnswer": "58",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{5} + 1\\cdot 2^{4} + 1\\cdot 2^{3} + 0\\cdot 2^{2} + 1\\cdot 2^{1} + 0\\cdot 2^{0} = 58$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $9$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{9}{2} = 36$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $7$ cm and width $7$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a rectangle is length times width: $7\\times 7 = 49$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $8$ odd numbers is added to the even number $10$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $18$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 18\\cdot 6 = 54$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $2$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $2^2 = 4$. The cube’s surface area is $6\\cdot 4 = 24$ cm²."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $8$ and units digit $5$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "solutionLatex": "The number is $85$ and its reversal is $58$. Their difference is $85 - 58 = 27$, which also equals $9(8 - 5) = 9\\cdot 3$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $9, 17, 25, \\ldots$ with common difference $8$. What is the $9th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "73",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $9 + 8\\cdot 8 = 73$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $2\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Every shortest path has exactly $2$ right moves and $2$ up moves, for $4$ moves total. Choose the positions of the right moves: $\\binom{4}{2} = 6$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 4$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $4$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{3} = 35$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 16$.",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Divide both sides by $2$: $x = 16\\div 2 = 8$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $6, 15, 24, \\ldots$ with common difference $9$. What is the $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "51",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $6 + 5\\cdot 9 = 51$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{47}{20}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "2.35",
+      "acceptedAliases": [
+        "47/20"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $47\\div 20 = 2.35$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $3$. The result is $39$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $39\\div 3 = 13$. Then subtract $6$: $13 - 6 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $6$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "3/5",
+      "solutionLatex": "There are $9$ favorable outcomes out of $15$ equally likely marbles, so the probability is $\\frac{9}{15} = 3/5$."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Sunday. What day of the week will it be $28$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Sunday",
+      "solutionLatex": "Reduce the offset modulo $7$: $28\\equiv 0 \\pmod 7$. Moving $0$ days forward from Sunday lands on Sunday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $12:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 12,
+          "minute": 30
+        },
+        "caption": "The clock reads 12:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $12\\cdot 30 + 30\\cdot 0.5 = 15^\\circ$. The smaller difference is $165^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{17}$?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $17 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $9$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-5-paper-05-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "A balance scale holds $4$ identical bags on the left and $24$ identical weights on the right. The scale is level. How many weights balance one bag?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "24"
+          ]
+        },
+        "caption": "Equal masses on both sides."
+      },
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Divide both sides by $4$: one bag balances $24\\div 4 = 6$ weights."
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "id": "noetic-grade-5-paper-10",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $6$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "The number is $62$ and its reversal is $26$. Their difference is $62 - 26 = 36$, which also equals $9(6 - 2) = 9\\cdot 4$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $22$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "88",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 22\\cdot 8 = 88$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $31$ is divided by $5$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "unitLabel": "remainder",
+      "solutionLatex": "$5\\times 6 = 30$, and $31 - 30 = 1$. So the quotient is $6$ with remainder $1$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Noah, Priya, and Jonas each have a different pet: a dog, a cat, or a rabbit. Noah has the dog. Priya does not have the cat. Jonas does not have the dog. What pet does Jonas have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Noah has the dog. The cat and rabbit remain for Priya and Jonas. Since Priya does not have the cat, Priya has the rabbit and Jonas has the cat."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1000_2$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 0\\cdot 2^{0} = 8$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Isosceles triangles",
+      "stemLatex": "An isosceles triangle has an apex angle of $32^\\circ$. What is the measure of each base angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              150,
+              -253.48973326090908
+            ]
+          ],
+          "angleLabels": [
+            "32°",
+            "74°",
+            "74°"
+          ]
+        },
+        "caption": "The two base angles of an isosceles triangle are equal."
+      },
+      "answerType": "integer",
+      "correctAnswer": "74",
+      "unitLabel": "°",
+      "solutionLatex": "The two base angles are equal, and all three angles sum to $180^\\circ$. Each base angle is $\\frac{180-32}{2} = 74^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $76$ km at an average speed of $38$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "hours",
+      "solutionLatex": "Use $t=d/r$: $76\\div 38 = 2$ hours."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $11$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $85$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $11$ coins were $5$-cent coins, the value would be $55$ cents. The extra $30$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $6$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $10$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{10}{2} = 45$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $12$ cm and $10$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "19",
+      "unitLabel": "integers",
+      "solutionLatex": "The third side $c$ must satisfy $|12-10| < c < 12+10$, so $2 < c < 22$. The integer values are $3$ through $21$, giving $19$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $6.8 + 4.5$.",
+      "answerType": "decimal",
+      "correctAnswer": "11.3",
+      "solutionLatex": "Line up the decimal points and add: $6.8 + 4.5 = 11.3$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $4$ red marbles and $9$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "4/13",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $4$ favorable outcomes out of $13$ equally likely marbles, so the probability is $\\frac{4}{13} = 4/13$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Lina, Hugo, and Tessa each have a different pet: a dog, a cat, or a rabbit. Lina has the dog. Hugo does not have the cat. Tessa does not have the dog. What pet does Tessa have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Lina has the dog. The cat and rabbit remain for Hugo and Tessa. Since Hugo does not have the cat, Hugo has the rabbit and Tessa has the cat."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "125",
+      "unitLabel": "units",
+      "solutionLatex": "Each of the $3$ positions has $5$ independent choices, so the number of codes is $5^{3} = 125$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Saturday. What day of the week will it be $33$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Thursday",
+      "solutionLatex": "Reduce the offset modulo $7$: $33\\equiv 5 \\pmod 7$. Moving $5$ days forward from Saturday lands on Thursday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $9x + 1 = 19$.",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Subtract $1$ from both sides: $9x = 18$. Divide by $9$: $x = 2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{7} + 8^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{7}$ ends in $2$ and $8^{8}$ ends in $6$. Their sum ends in $(2 + 6) \\bmod 10 = 8$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $55^\\circ$ and $74^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              200.27135245175165,
+              -78.17269260925318
+            ]
+          ],
+          "angleLabels": [
+            "55°",
+            "74°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "51",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 55 - 74 = 51^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $4$, then adds $9$. If the output is $29$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Reverse the operations. Subtract first: $29 - 9 = 20$. Then divide by $4$: $20\\div 4 = 5$."
+    }
+  ]
+}

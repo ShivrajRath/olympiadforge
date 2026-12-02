@@ -1,0 +1,90 @@
+{
+  "id": "moems-div-e-paper-06",
+  "olympiadId": "moems",
+  "gradeId": "div-e",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Division E",
+  "gradeLabel": "Grades 4–6",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 2,
+  "seed": "MOEMS-E-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-e-paper-06-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Nina has $6$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Nina make?",
+      "answerType": "integer",
+      "correctAnswer": "30",
+      "solutionLatex": "For each of the $6$ shirts there are $5$ choices of trousers: $6\\times 5 = 30$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "moems-div-e-paper-06-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Jonas has some coins. After adding $13$ more, Jonas has $22$. How many did Jonas start with?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Work backwards: $22 - 13 = 9$. Jonas started with $9$ coins."
+    },
+    {
+      "id": "moems-div-e-paper-06-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $2$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "45",
+      "solutionLatex": "The number is $72$ and its reversal is $27$. Their difference is $72 - 27 = 45$, which also equals $9(7 - 2) = 9\\cdot 5$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "moems-div-e-paper-06-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $11$ cm and height $6$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "66",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $11\\times 6 = 66$ cm²."
+    },
+    {
+      "id": "moems-div-e-paper-06-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{OOOH} \\\\ + \\text{FOOD} \\\\ \\hline \\text{FIGHT}\\end{array}$$ What is the value of $\\text{FIGHT}$?",
+      "answerType": "integer",
+      "correctAnswer": "10769",
+      "solutionLatex": "The consistent assignment is $\\text{D}=3,\\ \\text{F}=1,\\ \\text{G}=7,\\ \\text{H}=6,\\ \\text{I}=0,\\ \\text{O}=8,\\ \\text{T}=9$. The addition is $8886 + 1883=10769$, so the value of FIGHT is $10769$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "noetic-grade-7-paper-10",
+  "olympiadId": "noetic",
+  "gradeId": "grade-7",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 7",
+  "gradeLabel": "Grade 7",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G7-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-7-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $13$ heads and $46$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "units",
+      "solutionLatex": "If all $13$ animals were chickens, there would be $2\\cdot 13 = 26$ legs. The extra $20$ legs come in pairs from rabbits, so there are $10$ rabbits and $3$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $13$ to $81$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $13$ is $4^2 = 16$, and the largest at most $81$ is $9^2 = 81$. The square roots run from $4$ to $9$, giving $6$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "252",
+      "unitLabel": "ways",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{5} = 252$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $13^{17}$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The units digits of powers of $13$ repeat in a cycle. Since $17 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $3$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $4x + 10 = 54$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Subtract $10$ from both sides: $4x = 44$. Divide by $4$: $x = 11$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Lina says: “Both Kenji and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Kenji",
+      "solutionLatex": "If Lina were truthful, then Lina would be a liar, a contradiction. So Lina is a liar. The statement “both Kenji and I are liars” is therefore false. Since Lina is a liar, Kenji must not be a liar, so Kenji is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent change",
+      "stemLatex": "A jacket costs $\\$800$. Its price is increased by $25\\%$, and the new price is then decreased by $25\\%$. What is the final price?",
+      "answerType": "integer",
+      "correctAnswer": "750",
+      "unitLabel": "dollars",
+      "solutionLatex": "After the increase: $800(1+25/100) = 1000$. After the decrease: $1000(1-25/100) = 750$. The two changes do not cancel because the second percent is taken from a larger price.",
+      "olympiadTrick": "Successive percent changes multiply: $(1+p)(1-p)=1-p^2$, so the result is always below the original."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $6$ cm has a square of side $3$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 6,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "27",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $6^2 = 36$. Cut-out area: $3^2 = 9$. Remaining area: $36 - 9 = 27$ cm²."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Trapezoid area",
+      "stemLatex": "A trapezoid has parallel bases of length $7$ cm and $13$ cm, and height $10$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a trapezoid is $\\frac{b_1+b_2}{2}h = \\frac{7+13}{2}\\cdot 10 = 100$ cm².",
+      "olympiadTrick": "Average the parallel bases, then multiply by the height."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $3, 5, 7, \\ldots$ with common difference $2$. What is the $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $3 + 5\\cdot 2 = 13$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle area",
+      "stemLatex": "A triangle has base $18$ cm and height $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "unitLabel": "cm²",
+      "solutionLatex": "Area of a triangle is $\\frac12 bh$: $\\frac12\\cdot 18\\cdot 8 = 72$ cm².",
+      "olympiadTrick": "A triangle is half of a rectangle with the same base and height."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $53$ tickets. Adult tickets cost $\\$10$ each and child tickets cost $\\$5$ each. The total revenue is $\\$385$. How many child tickets were sold?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "unitLabel": "dollars",
+      "solutionLatex": "Let $c$ be the number of child tickets and $53-c$ the number of adult tickets. Then $5c + 10(53-c) = 385$. Solving gives $c = 29$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $21\\cdot 11$ is divided by $7$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "unitLabel": "remainder",
+      "solutionLatex": "Reduce each factor first: $21\\equiv 0 \\pmod{7}$ and $11\\equiv 4 \\pmod{7}$. Then $21\\cdot 11 \\equiv 0\\cdot 4 = 0 \\equiv 0 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $7$ red marbles and $5$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "7/12",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $7$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{7}{12} = 7/12$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $5$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $5$ choices for the first position, $4$ for the second, and so on: $5! = 120$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "unitLabel": "ways",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{3} = 120$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $42$ years old and his son is $11$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $42+x = 2(11+x)$. Solving gives $x = 42 - 2\\cdot 11 = 20$. Check: $62$ and $31$, and $31\\cdot 2 = 62$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $10$ to $125$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $10$ is $4^2 = 16$, and the largest at most $125$ is $11^2 = 121$. The square roots run from $4$ to $11$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Magic squares",
+      "stemLatex": "The $3\\times 3$ grid is a magic square: every row, column, and main diagonal has the same sum. What number belongs in the empty cell? $$\\begin{array}{ccc}8 & 1 & 6 \\\\ 3 & 5 & ? \\\\ 4 & 9 & 2\\end{array}$$",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "sum",
+      "solutionLatex": "Each line has sum $15$. The missing entry is forced by the row or column containing it; it is $7$.",
+      "olympiadTrick": "In the classical $3\\times3$ magic square, every line sums to $15$."
+    },
+    {
+      "id": "noetic-grade-7-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(2, -8)$ and $(8, -2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            9
+          ],
+          "points": [
+            {
+              "x": 2,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": 8,
+              "y": -2,
+              "label": "B"
+            },
+            {
+              "x": 5,
+              "y": -5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(5,-5)",
+      "acceptedAliases": [
+        "5, -5",
+        "5,-5"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{2+8}{2}, \\frac{-8+-2}{2}\\right) = (5, -5)$."
+    }
+  ]
+}

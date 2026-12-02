@@ -1,0 +1,90 @@
+{
+  "id": "g7-8-number-theory",
+  "gradeBand": "g7-8",
+  "topic": "number-theory",
+  "title": "Modular Arithmetic & Number Structure",
+  "tagline": "Remainders are a lens, not a leftover.",
+  "readingMinutes": 9,
+  "overview": "Modular arithmetic turns divisibility into algebra. Once you reduce numbers modulo m, powers cycle, equations become finite searches, and divisor questions become exponent questions.",
+  "sections": [
+    {
+      "heading": "Congruence",
+      "body": [
+        "Two integers are congruent modulo $m$ when they leave the same remainder: $a\\equiv b\\pmod m$ means $m\\mid(a-b)$.",
+        "Congruence respects addition, subtraction, and multiplication. You may reduce at any stage, which keeps numbers small: $27cdot35equiv 2cdot5=10equiv3pmod7$."
+      ]
+    },
+    {
+      "heading": "Power cycles and units digits",
+      "body": [
+        "Powers of a fixed base modulo m eventually repeat. For units digits, the modulus is 10 and the cycle length divides 4 for bases coprime to 10.",
+        "To find $3^{2026}\\bmod10$, reduce the exponent modulo the cycle length $4$: $2026\\equiv2\\pmod4$, so the answer is the units digit of $3^2=9$."
+      ]
+    },
+    {
+      "heading": "Divisor functions",
+      "body": [
+        "If $n=p_1^{a_1}\\cdots p_k^{a_k}$, each divisor chooses an exponent from $0$ to $a_i$ for each prime. The number of positive divisors is $(a_1+1)(a_2+1)\\cdots(a_k+1)$.",
+        "The sum of divisors multiplies geometric series, one for each prime. A perfect square has an odd number of divisors because its square root pairs with itself."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Congruence",
+      "latex": "a\\equiv b\\pmod m \\iff m\\mid(a-b)"
+    },
+    {
+      "label": "Power reduction (Euler)",
+      "latex": "a^{k}\\equiv a^{k\\bmod \\varphi(m)}\\pmod m,\\quad \\gcd(a,m)=1"
+    },
+    {
+      "label": "Divisor count",
+      "latex": "d(n)=\\prod (a_i+1)"
+    },
+    {
+      "label": "Divisor sum",
+      "latex": "\\sigma(n)=\\prod\\frac{p_i^{a_i+1}-1}{p_i-1}"
+    },
+    {
+      "label": "GCD–LCM",
+      "latex": "\\gcd(a,b)\\operatorname{lcm}(a,b)=ab"
+    },
+    {
+      "label": "Base two",
+      "latex": "\\overline{b_k\\cdots b_0}_2=\\sum b_i2^i"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "What is the remainder when $2^{100}$ is divided by $7$?",
+      "hints": [
+        "Compute the first few powers of 2 modulo 7.",
+        "The cycle is $2,4,1$ and repeats every 3."
+      ],
+      "solutionLatex": "$2^1\\equiv2$, $2^2\\equiv4$, $2^3\\equiv1\\pmod7$. Since $100\\equiv1\\pmod3$, $2^{100}\\equiv2^1\\equiv2\\pmod7$."
+    },
+    {
+      "promptLatex": "How many positive divisors does $360$ have?",
+      "hints": [
+        "Factor 360 completely.",
+        "$360=2^3\\cdot3^2\\cdot5$."
+      ],
+      "solutionLatex": "$360=2^3\\cdot3^2\\cdot5^1$, so the divisor count is $(3+1)(2+1)(1+1)=4\\cdot3\\cdot2=24$.",
+      "trick": "Add one to each exponent, then multiply."
+    },
+    {
+      "promptLatex": "Two numbers have gcd $6$ and lcm $180$. One number is $36$. What is the other?",
+      "hints": [
+        "Use the gcd–lcm identity.",
+        "The product of the numbers is $6cdot180$."
+      ],
+      "solutionLatex": "The other number is $\\frac{6\\cdot180}{36}=30$. Check: $\\gcd(36,30)=6$ and $\\operatorname{lcm}(36,30)=180$."
+    }
+  ],
+  "pitfalls": [
+    "You cannot divide both sides of a congruence by a number that is not coprime to the modulus.",
+    "A power cycle may be shorter than 4; always compute the actual cycle for the base and modulus.",
+    "The divisor-count formula counts positive divisors only; negative divisors are usually excluded."
+  ]
+}

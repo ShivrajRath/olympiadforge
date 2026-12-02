@@ -1,0 +1,317 @@
+{
+  "id": "imc-grade-8-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-8",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 8",
+  "gradeLabel": "Grade 8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G8-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-8-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $6$ cm and $10$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "The third side $c$ must satisfy $|6-10| < c < 6+10$, so $4 < c < 16$. The integer values are $5$ through $15$, giving $11$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $5$. By what factor does the area increase?",
+      "answerType": "integer",
+      "correctAnswer": "25",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $5$ multiplies the area by $5\\cdot 5 = 25$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Parallelogram area",
+      "stemLatex": "A parallelogram has base $13$ cm and height $4$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "52",
+      "unitLabel": "cm²",
+      "solutionLatex": "A parallelogram has the same area as a rectangle with the same base and height: $13\\times 4 = 52$ cm²."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $4$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "256",
+      "solutionLatex": "Each of the $4$ positions has $4$ independent choices, so the number of codes is $4^{4} = 256$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Thursday. What day of the week will it be $55$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Wednesday",
+      "solutionLatex": "Reduce the offset modulo $7$: $55\\equiv 6 \\pmod 7$. Moving $6$ days forward from Thursday lands on Wednesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $31$ years old and his son is $7$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "17",
+      "solutionLatex": "Let $x$ be the number of years. Then $31+x = 2(7+x)$. Solving gives $x = 31 - 2\\cdot 7 = 17$. Check: $48$ and $24$, and $24\\cdot 2 = 48$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $13$ and difference $7$. What is the larger number?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Add the equations: $2x = 20$, so $x = 10$. Then $y = 13 - 10 = 3$. The larger number is $10$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "125",
+      "solutionLatex": "Each of the $3$ positions has $5$ independent choices, so the number of codes is $5^{3} = 125$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$900$ is invested at a simple annual interest rate of $4\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "Simple interest is $I=Prt$: $900\\cdot 4\\%\\cdot 2 = 900\\cdot 0.04\\cdot 2 = 72$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $0 < 3n - 3 < 17$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Solve the inequality: $0 + 3 < 3n < 17 + 3$. Dividing by $3$ gives an interval of length $\\frac{17}{3}$; counting the integers in it gives $5$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $7$ and units digit $5$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "The number is $75$ and its reversal is $57$. Their difference is $75 - 57 = 18$, which also equals $9(7 - 5) = 9\\cdot 2$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $11$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "74",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=11$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=7$, $b=4$, and the number is $74$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Digit reversal",
+      "stemLatex": "A two-digit number has tens digit $5$ and units digit $4$. What is the positive difference between the number and the number formed by reversing its digits?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "The number is $54$ and its reversal is $45$. Their difference is $54 - 45 = 9$, which also equals $9(5 - 4) = 9\\cdot 1$.",
+      "olympiadTrick": "Reversing the digits of a two-digit number changes it by $9$ times the difference of the digits."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $22$ to $222$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The smallest square at least $22$ is $5^2 = 25$, and the largest at most $222$ is $14^2 = 196$. The square roots run from $5$ to $14$, giving $10$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(-2, 3)$ and $(3, 15)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -3,
+            16
+          ],
+          "points": [
+            {
+              "x": -2,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 15,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -2,
+                3
+              ],
+              "to": [
+                3,
+                15
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "The horizontal change is $5$ and the vertical change is $12$. By the distance formula, $\\sqrt{5^2+12^2} = \\sqrt{25+144} = 13$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "9/17",
+      "solutionLatex": "There are $9$ favorable outcomes out of $17$ equally likely marbles, so the probability is $\\frac{9}{17} = 9/17$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$1000$ is invested at a simple annual interest rate of $5\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "solutionLatex": "Simple interest is $I=Prt$: $1000\\cdot 5\\%\\cdot 2 = 1000\\cdot 0.05\\cdot 2 = 100$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $14$?",
+      "answerType": "integer",
+      "correctAnswer": "154",
+      "solutionLatex": "List multiples of the larger number, $14$, and stop at the first one divisible by $11$. That value is $154$. Equivalently, $\\operatorname{lcm}(11,14) = \\frac{11\\cdot 14}{\\gcd(11,14)} = 154$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-8-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $3$, then multiply by $3$. The result is $30$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $30\\div 3 = 10$. Then subtract $3$: $10 - 3 = 7$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "id": "amc-amc-10-paper-01",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-01",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-01-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $9$ terms of the arithmetic sequence with first term $7$ and common difference $2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "135",
+        "207",
+        "133",
+        "145",
+        "134"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The $9th$ term is $7 + 8\\cdot 2 = 23$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{9}{2}(7+23) = 135$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-10, 2)$ and $(-6, 8)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            9
+          ],
+          "points": [
+            {
+              "x": -10,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": -6,
+              "y": 8,
+              "label": "B"
+            },
+            {
+              "x": -8,
+              "y": 5,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-7,4)",
+        "(-16,10)",
+        "(8,-5)",
+        "(-8,5)",
+        "(4,6)"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-10+-6}{2}, \\frac{2+8}{2}\\right) = (-8, 5)$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $8$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "9",
+        "14",
+        "26",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{8}{2} = 28$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $30$ and difference $12$. What is the smaller number?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "4.5",
+        "10",
+        "12",
+        "30"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Add the equations: $2x = 42$, so $x = 21$. Then $y = 30 - 21 = 9$. The smaller number is $9$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$600$ is invested at a simple annual interest rate of $6\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "mcq5",
+      "choices": [
+        "70",
+        "36",
+        "71",
+        "73",
+        "72"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Simple interest is $I=Prt$: $600\\cdot 6\\%\\cdot 2 = 600\\cdot 0.06\\cdot 2 = 72$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $10$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "36",
+        "34",
+        "360",
+        "18",
+        "35"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $10$-gon, each is $360\\div 10 = 36^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $2$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "4",
+        "14",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $2$ multiplies the area by $2\\cdot 2 = 4$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $12$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "mcq5",
+      "choices": [
+        "68",
+        "144",
+        "64",
+        "66",
+        "33"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{12}{2} = 66$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the measure of one interior angle of a regular $3$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "70",
+        "540",
+        "59",
+        "60"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((3)-2)180 = 180^\\circ$. Each angle of the regular polygon is $180\\div 3 = 60^\\circ$.",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Parity invariants",
+      "stemLatex": "A chess knight starts on a white square. Every legal knight move changes the colour of the square. After $2$ legal moves, what colour square is the knight on?",
+      "answerType": "mcq5",
+      "choices": [
+        "It depends on the route",
+        "black",
+        "Neither colour",
+        "white",
+        "None of these"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The knight alternates colours on every move. After an even number of moves it is on a white square.",
+      "olympiadTrick": "Knight moves always switch square colour; track only the parity of the number of moves."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $3$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "27",
+        "4.5",
+        "9",
+        "6"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $3$ multiplies the area by $3\\cdot 3 = 9$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $18$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "4",
+        "1.5",
+        "3",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 18$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $8$ to $110$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "18",
+        "6",
+        "8",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The smallest square at least $8$ is $3^2 = 9$, and the largest at most $110$ is $10^2 = 100$. The square roots run from $3$ to $10$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Complementary probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that at least one die shows a $6$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "11/37",
+        "11/36",
+        "10/36",
+        "1/2",
+        "22/36"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By complementary counting, $36-25=11$ ordered pairs contain at least one $6$: $36$ total pairs minus the $5\\cdot 5$ pairs with no $6$. The probability is $\\frac{11}{36}$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $8$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "mcq5",
+      "choices": [
+        "10082",
+        "10081",
+        "40320",
+        "10080",
+        "5040"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $6$ people give $7$ objects, arranged in $(7)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 7! = 10080$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $6$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "30",
+        "40",
+        "20",
+        "21"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $8$ and least common multiple $112$. If one of the integers is $56$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "32",
+        "8",
+        "17",
+        "16",
+        "26"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{8\\cdot 112}{56} = 16$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $6$ and least common multiple $120$. If one of the integers is $30$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "48",
+        "30",
+        "22",
+        "24",
+        "25"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{6\\cdot 120}{30} = 24$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $15^2 - 5^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "400",
+        "202",
+        "201",
+        "200",
+        "210"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (15-5)(15+5) = 10\\cdot 20 = 200$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $11$ and $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "88",
+        "43",
+        "46",
+        "22",
+        "44"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List multiples of the larger number, $11$, and stop at the first one divisible by $4$. That value is $44$. Equivalently, $\\operatorname{lcm}(11,4) = \\frac{11\\cdot 4}{\\gcd(11,4)} = 44$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $9$, then multiply by $3$. The result is $42$. What was my number?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "7",
+        "10"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $42\\div 3 = 14$. Then subtract $9$: $14 - 9 = 5$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $4$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "89",
+        "90",
+        "92",
+        "360",
+        "45"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $4$-gon, each is $360\\div 4 = 90^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $3$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "360",
+        "120",
+        "60",
+        "122",
+        "130"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $3$-gon, each is $360\\div 3 = 120^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Prime numbers",
+      "stemLatex": "How many prime numbers are there from $15$ to $43$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "28",
+        "10",
+        "16",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Check each number and cross out composites using divisibility by $2,3,5,7$. The primes in the interval are $17, 19, 23, 29, 31, 37, 41, 43$, for a total of $8$.",
+      "olympiadTrick": "To test primality up to $n$, you only need to check prime divisors at most $\\sqrt n$."
+    },
+    {
+      "id": "amc-amc-10-paper-01-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Exponential equations",
+      "stemLatex": "Solve $5^x = 15625$ for $x$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "12",
+        "5",
+        "16",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Write $15625$ as a power of $5$: $15625 = 5^{6}$. Therefore $x = 6$."
+    }
+  ]
+}

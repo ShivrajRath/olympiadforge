@@ -1,0 +1,568 @@
+{
+  "id": "amc-amc-10-paper-02",
+  "olympiadId": "amc",
+  "gradeId": "amc-10",
+  "paperNumber": 2,
+  "title": "Mock Paper 02",
+  "divisionLabel": "AMC 10",
+  "gradeLabel": "Grades 9–10",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 3,
+  "seed": "AMC-10-02",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-10-paper-02-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $8$ red marbles and $3$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "16/11",
+        "1/2",
+        "8/10",
+        "8/12",
+        "8/11"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $8$ favorable outcomes out of $11$ equally likely marbles, so the probability is $\\frac{8}{11} = 8/11$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Saturday. What day of the week will it be $21$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Friday",
+        "Saturday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Reduce the offset modulo $7$: $21\\equiv 0 \\pmod 7$. Moving $0$ days forward from Saturday lands on Saturday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{5}{6} + \\frac{1}{3}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/3",
+        "8/6",
+        "7/7",
+        "4/3",
+        "7/6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Use the common denominator $6\\cdot 3 = 18$: $\\frac{15}{18} + \\frac{6}{18} = \\frac{21}{18} = 7/6$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $120!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "28",
+        "14",
+        "56",
+        "29"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 120/5\\right\\rfloor + \\left\\lfloor 120/25\\right\\rfloor + \\left\\lfloor 120/125\\right\\rfloor = 24 + 4 + 0 = 28$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{2}{3} + \\frac{3}{8}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "50/24",
+        "5/11",
+        "25/25",
+        "25/24",
+        "24/24"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use the common denominator $3\\cdot 8 = 24$: $\\frac{16}{24} + \\frac{9}{24} = \\frac{25}{24} = 25/24$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $37^\\circ$ and $40^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              156.44551282529142,
+              69.71647169317686
+            ]
+          ],
+          "angleLabels": [
+            "37°",
+            "40°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "206",
+        "103",
+        "143",
+        "90",
+        "113"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 37 - 40 = 103^\\circ$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $6$ cm, width $2$ cm, and height $7$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "84",
+        "94",
+        "82",
+        "136",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $6\\cdot 2\\cdot 7 = 84$ cm³."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $11$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "13",
+        "45",
+        "44",
+        "54"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $11\\cdot 4 = 44$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $17\\square2$ is divisible by $3$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $1722$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $13\\cdot 42$ is divided by $11$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "4",
+        "14",
+        "18",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Reduce each factor first: $13\\equiv 2 \\pmod{11}$ and $42\\equiv 9 \\pmod{11}$. Then $13\\cdot 42 \\equiv 2\\cdot 9 = 18 \\equiv 7 \\pmod{11}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $8$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/7",
+        "4/7",
+        "3/7",
+        "3/8",
+        "3/4"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "There are $6$ favorable outcomes out of $14$ equally likely marbles, so the probability is $\\frac{6}{14} = 3/7$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $8^{9} + 8^{6}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "15",
+        "2",
+        "1",
+        "0"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Find each units digit using the cycle of powers of $8$: $8^{9}$ ends in $8$ and $8^{6}$ ends in $4$. Their sum ends in $(8 + 4) \\bmod 10 = 2$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Binary numbers",
+      "stemLatex": "What is the value of the binary number $1001_2$?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "11",
+        "18",
+        "10",
+        "7"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Expand the binary digits by place value: $1\\cdot 2^{3} + 0\\cdot 2^{2} + 0\\cdot 2^{1} + 1\\cdot 2^{0} = 9$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/12",
+        "7/11",
+        "5/9",
+        "7/13",
+        "1/6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $5$. Digits may repeat. How many different codes are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "62.5",
+        "250",
+        "123",
+        "125",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each of the $3$ positions has $5$ independent choices, so the number of codes is $5^{3} = 125$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Polygon angles",
+      "stemLatex": "What is the sum of the interior angles of a polygon with $9$ sides, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "630",
+        "1270",
+        "1620",
+        "1261",
+        "1260"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The interior angles of an $n$-gon sum to $(n-2)180^\\circ$. Here that is $((9)-2)180 = 1260^\\circ$. ",
+      "olympiadTrick": "The interior-angle sum grows by $180^\\circ$ for each extra side."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $5$ players from a squad of $9$ to form a committee. How many different committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "124",
+        "128",
+        "45",
+        "127",
+        "126"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{9}{5} = 126$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Ivan, Tessa, and Hugo each have a different pet: a dog, a cat, or a rabbit. Ivan has the dog. Tessa does not have the cat. Hugo does not have the dog. What pet does Hugo have?",
+      "answerType": "mcq5",
+      "choices": [
+        "rabbit",
+        "cat",
+        "None of these",
+        "Cannot be determined",
+        "dog"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Ivan has the dog. The cat and rabbit remain for Tessa and Hugo. Since Tessa does not have the cat, Tessa has the rabbit and Hugo has the cat."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Difference of squares",
+      "stemLatex": "Compute $29^2 - 9^2$ without a calculator.",
+      "answerType": "mcq5",
+      "choices": [
+        "759",
+        "761",
+        "760",
+        "1520",
+        "380"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Use the difference of squares: $(a-b)(a+b) = (29-9)(29+9) = 20\\cdot 38 = 760$.",
+      "olympiadTrick": "$a^2-b^2=(a-b)(a+b)$ turns a messy subtraction into a product."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 3x^2 - 4x - 3$, what is $f(2)$?",
+      "answerType": "mcq5",
+      "choices": [
+        "-5",
+        "3",
+        "1",
+        "0",
+        "0.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Substitute $x=2$: $3(2)^2 - 4(2) - 3 = 12 - 8 - 3 = 1$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-4, -10)$ and $(-2, -2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            -1
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": -10,
+              "label": "A"
+            },
+            {
+              "x": -2,
+              "y": -2,
+              "label": "B"
+            },
+            {
+              "x": -3,
+              "y": -6,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(2,8)",
+        "(3,6)",
+        "(-2,-7)",
+        "(-6,-12)",
+        "(-3,-6)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-4+-2}{2}, \\frac{-10+-2}{2}\\right) = (-3, -6)$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $6$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "24π",
+        "14π",
+        "11π",
+        "6π",
+        "12π"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 6 = 12π$ cm."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Hugo, Kenji, and Leo each have a different pet: a dog, a cat, or a rabbit. Hugo has the dog. Kenji does not have the cat. Leo does not have the dog. What pet does Leo have?",
+      "answerType": "mcq5",
+      "choices": [
+        "rabbit",
+        "Cannot be determined",
+        "cat",
+        "dog",
+        "None of these"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Hugo has the dog. The cat and rabbit remain for Kenji and Leo. Since Kenji does not have the cat, Kenji has the rabbit and Leo has the cat."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $14$ cm and $16$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "111",
+        "114",
+        "112",
+        "122",
+        "224"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 14\\cdot 16 = 112$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "amc-amc-10-paper-02-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $2$ hours; a second painter can finish the same wall in $2$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "mcq5",
+      "choices": [
+        "11",
+        "4",
+        "-1",
+        "0.5",
+        "1"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Their combined rate is $\\frac{1}{2} + \\frac{1}{2} = \\frac{4}{4}$ of the wall per hour. The time is the reciprocal, $\\frac{4}{4} = 1$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    }
+  ]
+}

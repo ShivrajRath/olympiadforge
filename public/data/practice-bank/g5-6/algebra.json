@@ -1,0 +1,486 @@
+{
+  "gradeBand": "g5-6",
+  "topic": "algebra",
+  "problems": [
+    {
+      "id": "practice-g5-6-algebra-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $10\\%$ of $800$?",
+      "answerType": "integer",
+      "correctAnswer": "80",
+      "solutionLatex": "Translate to a product: $10\\%$ of $800$ is $\\frac{10}{100}\\cdot 800 = 80$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "practice-g5-6-algebra-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $32$ is divided between two people in the ratio $3:1$. How much does the person with the smaller share receive?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The ratio has $3+1=4$ equal parts, so each part is $32\\div 4 = 8$. The smaller share is $1\\times 8 = 8$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "practice-g5-6-algebra-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $9x = 63$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Divide both sides by $9$: $x = 63\\div 9 = 7$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $3$ times as old as his sister. Their ages add to $20$. How old is the sister?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $3s$, so $s + 3s = 4s = 20$. Thus $s = 5$ and the brother is $15$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "practice-g5-6-algebra-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $9, 17, 25, \\ldots$ with common difference $8$. What is the $6th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $9 + 5\\cdot 8 = 49$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q06",
+      "number": 6,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $75\\%$ of $800$?",
+      "answerType": "integer",
+      "correctAnswer": "600",
+      "solutionLatex": "Translate to a product: $75\\%$ of $800$ is $\\frac{75}{100}\\cdot 800 = 600$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "practice-g5-6-algebra-q07",
+      "number": 7,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $6x + 15 = 51$.",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Subtract $15$ from both sides: $6x = 36$. Divide by $6$: $x = 6$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q08",
+      "number": 8,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $2$. If the output is $26$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Reverse the operations. Subtract first: $26 - 2 = 24$. Then divide by $6$: $24\\div 6 = 4$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q09",
+      "number": 9,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $4x = 44$.",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Divide both sides by $4$: $x = 44\\div 4 = 11$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q10",
+      "number": 10,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $6.4 + 1.1$.",
+      "answerType": "decimal",
+      "correctAnswer": "7.5",
+      "solutionLatex": "Line up the decimal points and add: $6.4 + 1.1 = 7.5$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q11",
+      "number": 11,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $67$ km/h for $5$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "integer",
+      "correctAnswer": "335",
+      "solutionLatex": "Distance is rate times time: $67\\times 5 = 335$ km."
+    },
+    {
+      "id": "practice-g5-6-algebra-q12",
+      "number": 12,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{6}{25}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "0.24",
+      "acceptedAliases": [
+        "6/25"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $6\\div 25 = 0.24$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q13",
+      "number": 13,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $2x = 8$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Divide both sides by $2$: $x = 8\\div 2 = 4$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q14",
+      "number": 14,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $8x + 6 = 46$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Subtract $6$ from both sides: $8x = 40$. Divide by $8$: $x = 5$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q15",
+      "number": 15,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $2$ times as old as his sister. Their ages add to $24$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $2s$, so $s + 2s = 3s = 24$. Thus $s = 8$ and the brother is $16$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "practice-g5-6-algebra-q16",
+      "number": 16,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $48$ is divided between two people in the ratio $2:4$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "32",
+        "42",
+        "16",
+        "31"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The ratio has $2+4=6$ equal parts, so each part is $48\\div 6 = 8$. The larger share is $4\\times 8 = 32$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "practice-g5-6-algebra-q17",
+      "number": 17,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 14 = 32$.",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "10",
+        "4.5",
+        "7",
+        "19"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Subtract $14$ from both sides: $2x = 18$. Divide by $2$: $x = 9$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q18",
+      "number": 18,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $8x = 88$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5.5",
+        "11",
+        "21",
+        "13",
+        "22"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide both sides by $8$: $x = 88\\div 8 = 11$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q19",
+      "number": 19,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $10\\%$ of $600$?",
+      "answerType": "mcq5",
+      "choices": [
+        "540",
+        "60",
+        "59",
+        "120",
+        "70"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Translate to a product: $10\\%$ of $600$ is $\\frac{10}{100}\\cdot 600 = 60$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "practice-g5-6-algebra-q20",
+      "number": 20,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{1}{25}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "0.04",
+        "2.04",
+        "-0.96",
+        "25",
+        "-1.96"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide the numerator by the denominator: $1\\div 25 = 0.04$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q21",
+      "number": 21,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $9, 15, 21, \\ldots$ with common difference $6$. What is the $14th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "85",
+        "87",
+        "43.5",
+        "86",
+        "89"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $9 + 13\\cdot 6 = 87$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q22",
+      "number": 22,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $5x = 50$.",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "5",
+        "12",
+        "11",
+        "15"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide both sides by $5$: $x = 50\\div 5 = 10$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q23",
+      "number": 23,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Ratio sharing",
+      "stemLatex": "A sum of $36$ is divided between two people in the ratio $5:1$. How much does the person with the larger share receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "40",
+        "15",
+        "6",
+        "36"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The ratio has $5+1=6$ equal parts, so each part is $36\\div 6 = 6$. The larger share is $5\\times 6 = 30$.",
+      "olympiadTrick": "Add the ratio parts to find the size of one part."
+    },
+    {
+      "id": "practice-g5-6-algebra-q24",
+      "number": 24,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $5$, then adds $2$. If the output is $37$, what was the input?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "7",
+        "17",
+        "8",
+        "35"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reverse the operations. Subtract first: $37 - 2 = 35$. Then divide by $5$: $35\\div 5 = 7$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q25",
+      "number": 25,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Lina has $40$ marbles. Lina gives $\\frac{4}{5}$ of them to a friend. How many marbles does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "31",
+        "10",
+        "30",
+        "32",
+        "34"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $40\\div 5 = 8$. Take $4$ of those groups: $4\\times 8 = 32$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q26",
+      "number": 26,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{1}{10} + \\frac{4}{5}$ and give the answer in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "9/10",
+        "1/3",
+        "9/9",
+        "9/11",
+        "8/10"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Use the common denominator $10\\cdot 5 = 50$: $\\frac{5}{50} + \\frac{40}{50} = \\frac{45}{50} = 9/10$."
+    },
+    {
+      "id": "practice-g5-6-algebra-q27",
+      "number": 27,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $225$ books. $\\frac{1}{3}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "mcq5",
+      "choices": [
+        "122",
+        "120",
+        "60",
+        "105",
+        "240"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "After the first removal, $225 - \\frac{225}{3} = 150$ remain. After the second, $150 - \\frac{150}{5} = 120$ remain. Equivalently, $225\\cdot\\frac{2}{3}\\cdot\\frac{4}{5} = 120$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "practice-g5-6-algebra-q28",
+      "number": 28,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $10\\%$ of $100$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "11",
+        "9",
+        "8",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Translate to a product: $10\\%$ of $100$ is $\\frac{10}{100}\\cdot 100 = 10$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "practice-g5-6-algebra-q29",
+      "number": 29,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A cyclist rides at $79$ km/h for $6$ hours. How many kilometres does the cyclist travel?",
+      "answerType": "mcq5",
+      "choices": [
+        "472",
+        "473",
+        "476",
+        "948",
+        "474"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Distance is rate times time: $79\\times 6 = 474$ km."
+    },
+    {
+      "id": "practice-g5-6-algebra-q30",
+      "number": 30,
+      "points": 1,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $3x = 18$.",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "9",
+        "18",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide both sides by $3$: $x = 18\\div 3 = 6$."
+    }
+  ]
+}

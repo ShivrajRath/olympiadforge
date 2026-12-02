@@ -1,0 +1,94 @@
+{
+  "id": "g9-12-geometry",
+  "gradeBand": "g9-12",
+  "topic": "geometry",
+  "title": "Circles, Coordinates & Solid Geometry",
+  "tagline": "Exact lengths, exact areas, exact answers.",
+  "readingMinutes": 10,
+  "overview": "High-school geometry combines algebraic distance with circle and solid formulas. The key is choosing an exact representation: leave π in the answer, use coordinates to avoid auxiliary lines, and scale areas and volumes correctly.",
+  "sections": [
+    {
+      "heading": "Circles and sectors",
+      "body": [
+        "A full circle has area $\\pi r^2$ and circumference $2\\pi r$. A sector with central angle θ (in degrees) is the fraction $\\frac{\\theta}{360}$ of the circle.",
+        "Two circles are externally tangent when the distance between their centres equals the sum of their radii. Internally tangent, the distance is the difference."
+      ]
+    },
+    {
+      "heading": "Coordinates and distance",
+      "body": [
+        "Distance comes from Pythagoras: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. The midpoint averages coordinates, and slopes encode direction.",
+        "A line tangent to a circle is perpendicular to the radius at the point of tangency. This turns many circle problems into right-triangle problems."
+      ]
+    },
+    {
+      "heading": "Solids",
+      "body": [
+        "Volume is measured in cubic units. A cylinder has volume $\\pi r^2h$; a cone has one third of the corresponding cylinder; a sphere has volume $\\frac43\\pi r^3$.",
+        "Surface area is measured in square units. For similar solids with linear scale factor k, areas scale by $k^2$ and volumes by $k^3$."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Circle area and circumference",
+      "latex": "A=\\pi r^2,\\quad C=2\\pi r"
+    },
+    {
+      "label": "Sector area",
+      "latex": "A=\\frac{\\theta}{360}\\pi r^2"
+    },
+    {
+      "label": "Arc length",
+      "latex": "s=\\frac{\\theta}{360}2\\pi r"
+    },
+    {
+      "label": "Distance formula",
+      "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+    },
+    {
+      "label": "Cylinder volume",
+      "latex": "V=\\pi r^2h"
+    },
+    {
+      "label": "Cone volume",
+      "latex": "V=\\frac13\\pi r^2h"
+    },
+    {
+      "label": "Sphere volume",
+      "latex": "V=\\frac43\\pi r^3"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A sector has radius $6$ cm and central angle $60^\\circ$. What is its area, in terms of $\\pi$?",
+      "hints": [
+        "A $60^circ$ sector is what fraction of the circle?",
+        "Multiply the circle area by that fraction."
+      ],
+      "solutionLatex": "The sector is $\\frac{60}{360}=\\frac16$ of the circle. The circle area is $36\\pi$, so the sector area is $6\\pi$ cm²."
+    },
+    {
+      "promptLatex": "Two circles of radii $4$ cm and $7$ cm are externally tangent. What is the distance between their centres?",
+      "hints": [
+        "Externally tangent means the circles touch outside each other.",
+        "The centres and the tangency point are collinear."
+      ],
+      "solutionLatex": "The distance is the sum of the radii: $4+7=11$ cm."
+    },
+    {
+      "promptLatex": "A cylinder has radius $3$ cm and height $5$ cm. What is its volume, in terms of $\\pi$?",
+      "hints": [
+        "Use $V=pi r^2h$.",
+        "Square the radius first."
+      ],
+      "solutionLatex": "$V=\\pi\\cdot3^2\\cdot5=45\\pi$ cm³.",
+      "trick": "Cylinder volume is the base area times the height."
+    }
+  ],
+  "pitfalls": [
+    "A sector’s angle fraction uses 360, not 180; a semicircle is half, not a full sector.",
+    "For tangent circles, add radii for external tangency and subtract for internal tangency.",
+    "Doubling a solid’s dimensions multiplies volume by 8, not 2."
+  ]
+}

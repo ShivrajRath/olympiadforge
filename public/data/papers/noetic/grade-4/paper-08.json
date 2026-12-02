@@ -1,0 +1,340 @@
+{
+  "id": "noetic-grade-4-paper-08",
+  "olympiadId": "noetic",
+  "gradeId": "grade-4",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "NOETIC-G4-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-4-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $18$ and $14$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $18 = 2^{1} \\cdot 3^{2}$ and $14 = 2^{1} \\cdot 7^{1}$. Their greatest common divisor is $2$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Age problems",
+      "stemLatex": "Leo is $7$ years old. How old will Leo be in $2$ years?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "solutionLatex": "Add the years that pass: $7 + 2 = 9$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $920$?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "unitLabel": "sum",
+      "solutionLatex": "Add the digits: $9 + 2 + 0 = 11$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $3$ sandwiches, $2$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "unitLabel": "ways",
+      "solutionLatex": "Multiply the choices for each part of the order: $3\\times 2\\times 3 = 18$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $7$, then multiply by $3$. The result is $45$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Undo the operations in reverse. First divide by $3$: $45\\div 3 = 15$. Then subtract $7$: $15 - 7 = 8$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $9$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $9$ people shakes $8$ hands, but every handshake is counted twice. The total is $\\frac{9\\cdot 8}{2} = 36$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Balance reasoning",
+      "stemLatex": "On a balance scale, $4$ identical apples balance $8$ identical stars. How many stars balance one apple?",
+      "diagram": {
+        "type": "balance_scale",
+        "params": {
+          "left": [
+            "4"
+          ],
+          "right": [
+            "8"
+          ]
+        },
+        "caption": "The scale is balanced."
+      },
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "apples",
+      "solutionLatex": "If $4$ apples balance $8$ stars, one apple balances $8\\div 4 = 2$ stars."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $42$ and $42$?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "unitLabel": "divisors",
+      "solutionLatex": "Factor both numbers and take the shared factors: $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$ and $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $42$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $4$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $3$ of the $4$ positions show heads: $\\binom{4}{3} = 4$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Mateo is taller than Ravi. Ravi is taller than Lina. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Mateo",
+      "solutionLatex": "Order the heights: Mateo > Ravi > Lina. Therefore Mateo is the tallest."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $6$ odd numbers is added to the even number $28$. Is the final result even or odd?",
+      "answerType": "text",
+      "correctAnswer": "even",
+      "solutionLatex": "The sum of an even number of odd integers is even. Adding an even number does not change parity, so the result is even.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $7.1 + 8.4$.",
+      "answerType": "decimal",
+      "correctAnswer": "15.5",
+      "solutionLatex": "Line up the decimal points and add: $7.1 + 8.4 = 15.5$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $16$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $16\\div 4 = 4$ cm. The area is $4^2 = 16$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $7$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "128",
+      "unitLabel": "units",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $7$ independent choices, there are $2^{7} = 128$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{1}{5}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "0.2",
+      "acceptedAliases": [
+        "1/5"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $1\\div 5 = 0.2$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $3$, then adds $4$. If the input is $3$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "First multiply: $3\\times 3 = 9$. Then add: $9 + 4 = 13$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Place value",
+      "stemLatex": "In the number $159$, what is the value of the digit in the hundreds place?",
+      "answerType": "integer",
+      "correctAnswer": "100",
+      "solutionLatex": "The digit in the hundreds place is $1$. Its value is $1 \\times 100 = 100$."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $5$ rows and $5$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 5,
+          "cols": 5,
+          "shaded": [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $5$ of them, so the area is $5$ square units."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $18$ cm long and $16$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "68",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(18+16) = 68$ cm."
+    },
+    {
+      "id": "noetic-grade-4-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $9:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 9,
+          "minute": 30
+        },
+        "caption": "The clock reads 9:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "105",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $9\\cdot 30 + 30\\cdot 0.5 = 285^\\circ$. The smaller difference is $105^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    }
+  ]
+}

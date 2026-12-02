@@ -1,0 +1,339 @@
+{
+  "id": "purple-comet-ms-paper-04",
+  "olympiadId": "purple-comet",
+  "gradeId": "ms",
+  "paperNumber": 4,
+  "title": "Mock Paper 04",
+  "divisionLabel": "Middle School",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 60,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "PURPLE-MS-04",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "This is a team paper. One answer sheet is submitted for the team.",
+    "Give exact answers: integers, reduced fractions, or simplified radical expressions.",
+    "Only the final answer is graded; no partial credit is awarded.",
+    "Calculators, computers, and internet access are not permitted."
+  ],
+  "questions": [
+    {
+      "id": "purple-comet-ms-paper-04-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $5x = 35$.",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "Divide both sides by $5$: $x = 35\\div 5 = 7$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $6$ cm and $10$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "The third side $c$ must satisfy $|6-10| < c < 6+10$, so $4 < c < 16$. The integer values are $5$ through $15$, giving $11$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 3x^2 + 3x - 1$, what is $f(-1)$?",
+      "answerType": "integer",
+      "correctAnswer": "-1",
+      "solutionLatex": "Substitute $x=-1$: $3(-1)^2 + 3(-1) - 1 = 3 - 3 - 1 = -1$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $10$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "20π",
+      "acceptedAliases": [
+        "20 pi"
+      ],
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 10 = 20π$ cm."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $5$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{5}{2} = 10$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $6$ and least common multiple $84$. If one of the integers is $42$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{6\\cdot 84}{42} = 12$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $2$. The result is $28$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Undo the operations in reverse. First divide by $2$: $28\\div 2 = 14$. Then subtract $6$: $14 - 6 = 8$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $3, 8, 13, \\ldots$ with common difference $5$. What is the $15th$ term?",
+      "answerType": "integer",
+      "correctAnswer": "73",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $3 + 14\\cdot 5 = 73$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $3$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $3$ independent choices, there are $2^{3} = 8$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent equations",
+      "stemLatex": "If $80\\%$ of a number is $560$, what is the number?",
+      "answerType": "integer",
+      "correctAnswer": "700",
+      "solutionLatex": "Let the number be $N$. Then $\\frac{80}{100}N = 560$, so $N = 560\\cdot\\frac{100}{80} = 700$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $57$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "$6\\times 9 = 54$, and $57 - 54 = 3$. So the quotient is $9$ with remainder $3$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $13$ and $6$?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "solutionLatex": "List multiples of the larger number, $13$, and stop at the first one divisible by $6$. That value is $78$. Equivalently, $\\operatorname{lcm}(13,6) = \\frac{13\\cdot 6}{\\gcd(13,6)} = 78$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Zara, Ravi, and Hugo — sit in a row of three seats. Zara sits at an end. Ravi does not sit next to Zara. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Hugo",
+      "solutionLatex": "Zara occupies one end. Ravi cannot be next to Zara, so Ravi must occupy the other end. The middle seat therefore belongs to Hugo."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $15$ heads and $50$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "If all $15$ animals were chickens, there would be $2\\cdot 15 = 30$ legs. The extra $20$ legs come in pairs from rabbits, so there are $10$ rabbits and $5$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $6$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Choose the offices in order: $6$ choices for president, $5$ for vice-president, and $4$ for treasurer. The total is $6\\cdot 5\\cdot 4 = 120$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Tessa, Nina, and Mia each have a different pet: a dog, a cat, or a rabbit. Tessa has the dog. Nina does not have the cat. Mia does not have the dog. What pet does Mia have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Tessa has the dog. The cat and rabbit remain for Nina and Mia. Since Nina does not have the cat, Nina has the rabbit and Mia has the cat."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $4$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "24",
+      "solutionLatex": "There are $4$ choices for the first position, $3$ for the second, and so on: $4! = 24$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(0, -10)$ and $(10, -4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            11
+          ],
+          "points": [
+            {
+              "x": 0,
+              "y": -10,
+              "label": "A"
+            },
+            {
+              "x": 10,
+              "y": -4,
+              "label": "B"
+            },
+            {
+              "x": 5,
+              "y": -7,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(5,-7)",
+      "acceptedAliases": [
+        "5, -7",
+        "5,-7"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{0+10}{2}, \\frac{-10+-4}{2}\\right) = (5, -7)$."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $42\\cdot 36$ is divided by $7$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Reduce each factor first: $42\\equiv 0 \\pmod{7}$ and $36\\equiv 1 \\pmod{7}$. Then $42\\cdot 36 \\equiv 0\\cdot 1 = 0 \\equiv 0 \\pmod{7}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "purple-comet-ms-paper-04-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Composite area",
+      "stemLatex": "A square of side $9$ cm has a square of side $2$ cm cut from one corner. What is the area of the remaining region, in square centimetres?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 9,
+          "cols": 9,
+          "shaded": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false,
+          "cellSize": 20
+        },
+        "caption": "The shaded corner square is removed."
+      },
+      "answerType": "integer",
+      "correctAnswer": "77",
+      "unitLabel": "cm²",
+      "solutionLatex": "Large square area: $9^2 = 81$. Cut-out area: $2^2 = 4$. Remaining area: $81 - 4 = 77$ cm²."
+    }
+  ]
+}

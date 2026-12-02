@@ -1,0 +1,312 @@
+{
+  "id": "imc-grade-4-paper-10",
+  "olympiadId": "imc",
+  "gradeId": "grade-4",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Grade 4",
+  "gradeLabel": "Grade 4",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 2,
+  "seed": "IMC-G4-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-4-paper-10-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $28$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $28\\div 4 = 7$ cm. The area is $7^2 = 49$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Number machines",
+      "stemLatex": "A number machine multiplies its input by $4$, then adds $9$. If the input is $12$, what is the output?",
+      "answerType": "integer",
+      "correctAnswer": "57",
+      "solutionLatex": "First multiply: $4\\times 12 = 48$. Then add: $48 + 9 = 57$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Nina has some shells. After adding $14$ more, Nina has $37$. How many did Nina start with?",
+      "answerType": "integer",
+      "correctAnswer": "23",
+      "solutionLatex": "Work backwards: $37 - 14 = 23$. Nina started with $23$ shells."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips 3 coins and rolls one six-sided die. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "The coins contribute $2^{3} = 8$ outcomes, and the dice contribute $6^{1} = 6$ outcomes. Multiply: $8\\times 6 = 48$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $4$ rows and $6$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 4,
+          "cols": 6,
+          "shaded": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "square units",
+      "solutionLatex": "Count the shaded unit squares. There are $6$ of them, so the area is $6$ square units."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $5$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "Each of the $5$ people shakes $4$ hands, but every handshake is counted twice. The total is $\\frac{5\\cdot 4}{2} = 10$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $57$ is divided by $6$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "$6\\times 9 = 54$, and $57 - 54 = 3$. So the quotient is $9$ with remainder $3$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Priya is taller than Nina. Nina is taller than Noah. Who is the tallest?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "Order the heights: Priya > Nina > Noah. Therefore Priya is the tallest."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Shape names",
+      "stemLatex": "How many sides does a triangle have?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The prefix and the shape name identify the number of sides: a triangle has $3$ sides."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $6$, then adds $3$. If the output is $27$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Reverse the operations. Subtract first: $27 - 3 = 24$. Then divide by $6$: $24\\div 6 = 4$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Working backwards",
+      "stemLatex": "I think of a number, add $6$, then multiply by $4$. The result is $40$. What was my number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Undo the operations in reverse. First divide by $4$: $40\\div 4 = 10$. Then subtract $6$: $10 - 6 = 4$.",
+      "olympiadTrick": "Reverse the operations in the opposite order."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Symmetry",
+      "stemLatex": "How many lines of symmetry does a regular pentagon have?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Fold the shape so that the two halves match. A regular pentagon has $5$ such fold lines."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $9:45$ and arrives at $10:05$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $9:45$ to $10:05$ is $20$ minutes."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $3$ sandwiches, $4$ drinks, and $3$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "integer",
+      "correctAnswer": "36",
+      "solutionLatex": "Multiply the choices for each part of the order: $3\\times 4\\times 3 = 36$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{34}{20}$ as a decimal.",
+      "answerType": "decimal",
+      "correctAnswer": "1.7",
+      "acceptedAliases": [
+        "17/10"
+      ],
+      "solutionLatex": "Divide the numerator by the denominator: $34\\div 20 = 1.7$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $108$ and $84$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Factor both numbers and take the shared factors: $108 = 2^{2} \\cdot 3^{3}$ and $84 = 2^{2} \\cdot 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $12$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Classifying numbers",
+      "stemLatex": "Three of these numbers are multiples of 3; one is not. Which number is the odd one out? $36,\\ 5,\\ 33,\\ 45$",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "The numbers $45, 33, 36$ are all multiples of 3. The number $5$ is not, so it is the odd one out."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $12$ to $21$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "List the odd numbers from $12$ to $21$: they form an equally spaced list. Counting them gives $5$."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $42$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "The middle integer is the average: $42\\div 3 = 14$. The three integers are $13, 14, 15$, so the largest is $15$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "imc-grade-4-paper-10-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Sample spaces",
+      "stemLatex": "A student flips one coin and rolls 2 six-sided dice. How many equally likely outcomes are there?",
+      "answerType": "integer",
+      "correctAnswer": "72",
+      "solutionLatex": "The coins contribute $2^{1} = 2$ outcomes, and the dice contribute $6^{2} = 36$ outcomes. Multiply: $2\\times 36 = 72$."
+    }
+  ]
+}

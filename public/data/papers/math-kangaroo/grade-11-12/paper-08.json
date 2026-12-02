@@ -1,0 +1,665 @@
+{
+  "id": "math-kangaroo-grade-11-12-paper-08",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-11-12",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grades 11–12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 120,
+  "difficulty": 4,
+  "seed": "KANGAROO-G1112-08",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 30
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $12$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "75",
+        "77",
+        "76",
+        "74",
+        "66"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=12$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=7$, $b=5$, and the number is $75$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $11$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "72",
+        "74",
+        "148",
+        "76",
+        "75"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=11$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=7$, $b=4$, and the number is $74$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{3}\\cdot 3^{6}}{3^{4}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "14",
+        "5",
+        "-7",
+        "2.5"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $3 + 6 - 4 = 5$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $42$ and $28$?",
+      "answerType": "mcq5",
+      "choices": [
+        "12",
+        "28",
+        "7",
+        "70",
+        "14"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor both numbers and take the shared factors: $42 = 2^{1} \\cdot 3^{1} \\cdot 7^{1}$ and $28 = 2^{2} \\cdot 7^{1}$. Their greatest common divisor is $14$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $3$ and $4$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "7",
+        "6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 3^2 + 4^2 = 9 + 16 = 25$, so $c = 5$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $10$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "1/5",
+        "0/6",
+        "1/2",
+        "2/6",
+        "1/6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $10$ or more gives $6$ favorable pairs, so the probability is $\\frac{6}{36} = 1/6$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Hugo, Jonas, and Kenji — sit in a row of three seats. Hugo sits at an end. Jonas does not sit next to Hugo. Who sits in the middle seat?",
+      "answerType": "mcq5",
+      "choices": [
+        "None of these",
+        "Hugo",
+        "Cannot be determined",
+        "Jonas",
+        "Kenji"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Hugo occupies one end. Jonas cannot be next to Hugo, so Jonas must occupy the other end. The middle seat therefore belongs to Kenji."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $3\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "30",
+        "19",
+        "9",
+        "40",
+        "20"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Every shortest path has exactly $3$ right moves and $3$ up moves, for $6$ moves total. Choose the positions of the right moves: $\\binom{6}{3} = 20$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q09",
+      "number": 9,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{12}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "-1",
+        "1",
+        "0.5",
+        "9"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The units digits of powers of $9$ repeat in a cycle. Since $12 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $1$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q10",
+      "number": 10,
+      "points": 3,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $7$? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/12",
+        "7/13",
+        "5/9",
+        "1/2",
+        "1/6"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $7$ or more gives $21$ favorable pairs, so the probability is $\\frac{21}{36} = 7/12$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $8$ terms of the arithmetic sequence with first term $8$ and common difference $6$?",
+      "answerType": "mcq5",
+      "choices": [
+        "231",
+        "232",
+        "234",
+        "233",
+        "238"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The $8th$ term is $8 + 7\\cdot 6 = 50$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{8}{2}(8+50) = 232$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic sequences",
+      "stemLatex": "An arithmetic sequence begins $4, 7, 10, \\ldots$ with common difference $3$. What is the $14th$ term?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "40",
+        "21.5",
+        "45",
+        "43"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The $n$th term is $a_1 + (n-1)d$. Here that is $4 + 13\\cdot 3 = 43$.",
+      "olympiadTrick": "From the first term to the $n$th there are $n-1$ steps, not $n$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-8, -4)$ and $(-4, 2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -9,
+            3
+          ],
+          "points": [
+            {
+              "x": -8,
+              "y": -4,
+              "label": "A"
+            },
+            {
+              "x": -4,
+              "y": 2,
+              "label": "B"
+            },
+            {
+              "x": -6,
+              "y": -1,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(4,6)",
+        "(-6,-1)",
+        "(-12,-2)",
+        "(6,1)",
+        "(-5,-2)"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-8+-4}{2}, \\frac{-4+2}{2}\\right) = (-6, -1)$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circle area",
+      "stemLatex": "A circle has radius $6$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "37π",
+        "18π",
+        "36π",
+        "38π",
+        "12π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is $\\pi r^2$: $\\pi\\cdot 6^2 = 36π$ cm².",
+      "olympiadTrick": "Square the radius before multiplying by $\\pi$; circumference uses $2r$, not $r^2$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $32$ and $24$?",
+      "answerType": "mcq5",
+      "choices": [
+        "16",
+        "10",
+        "9",
+        "8",
+        "1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $32 = 2^{5}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $8$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $5$ cm, width $4$ cm, and height $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "39",
+        "76",
+        "40",
+        "42",
+        "11"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $5\\cdot 4\\cdot 2 = 40$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q17",
+      "number": 17,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 49 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "14",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Factor: $(x + 7)(x - 7) = 0$. The roots are $-7$ and $7$; the larger is $7$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q18",
+      "number": 18,
+      "points": 4,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $46\\cdot 13$ is divided by $9$?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "2",
+        "13",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce each factor first: $46\\equiv 1 \\pmod{9}$ and $13\\equiv 4 \\pmod{9}$. Then $46\\cdot 13 \\equiv 1\\cdot 4 = 4 \\equiv 4 \\pmod{9}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q19",
+      "number": 19,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $12\\cdot 31$ is divided by $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "0",
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reduce each factor first: $12\\equiv 2 \\pmod{5}$ and $31\\equiv 1 \\pmod{5}$. Then $12\\cdot 31 \\equiv 2\\cdot 1 = 2 \\equiv 2 \\pmod{5}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q20",
+      "number": 20,
+      "points": 4,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 25 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "-5",
+        "15",
+        "7",
+        "0"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor: $(x + 5)(x - 5) = 0$. The roots are $-5$ and $5$; the larger is $5$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "50",
+        "50π",
+        "10π",
+        "25π",
+        "52π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A full circle has area $\\pi r^2 = 100\\pi$. A semicircle is half of that: $\\frac{100\\pi}{2} = 50\\pi$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Similarity and area",
+      "stemLatex": "Two triangles are similar. The side lengths of the larger triangle are $2$ times those of the smaller triangle. If the smaller triangle has area $7$ cm², what is the area of the larger triangle, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "9",
+        "30",
+        "28",
+        "56"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Similar figures with linear scale factor $2$ have area scale factor $2^2 = 4$. The larger area is $7\\cdot 4 = 28$ cm².",
+      "olympiadTrick": "Lengths scale by $k$; areas scale by $k^2$; volumes by $k^3$."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $80$, inclusive, are divisible by $2$ or $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "24",
+        "48",
+        "50",
+        "56",
+        "96"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{80}{2}\\right\\rfloor + \\left\\lfloor\\frac{80}{5}\\right\\rfloor - \\left\\lfloor\\frac{80}{10}\\right\\rfloor = 40 + 16 - 8 = 48$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $6$ cm and height $5$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "90π",
+        "180π",
+        "179π",
+        "182π",
+        "30π"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 6^2\\cdot 5 = 180\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q25",
+      "number": 25,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Systems in context",
+      "stemLatex": "A theatre sells $52$ tickets. Adult tickets cost $\\$9$ each and child tickets cost $\\$5$ each. The total revenue is $\\$376$. How many child tickets were sold?",
+      "answerType": "mcq5",
+      "choices": [
+        "46",
+        "23",
+        "21",
+        "33",
+        "25"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Let $c$ be the number of child tickets and $52-c$ the number of adult tickets. Then $5c + 9(52-c) = 376$. Solving gives $c = 23$.",
+      "olympiadTrick": "If every ticket were an adult ticket, the excess revenue would tell you how many child tickets were sold."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q26",
+      "number": 26,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 13$ such that $5x \\equiv 1 \\pmod{13}$.",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "12",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $5\\cdot 8 = 40 = 3\\cdot 13 + 1$, the inverse is $x=8$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q27",
+      "number": 27,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Mateo says: “Both Tessa and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Neither is a truth-teller",
+        "Both are truth-tellers",
+        "Mateo",
+        "Both are liars",
+        "Tessa"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "If Mateo were truthful, then Mateo would be a liar, a contradiction. So Mateo is a liar. The statement “both Tessa and I are liars” is therefore false. Since Mateo is a liar, Tessa must not be a liar, so Tessa is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q28",
+      "number": 28,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $7$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "112",
+        "224π",
+        "112π",
+        "28π",
+        "111π"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 7 = 112\\pi$ cm³."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q29",
+      "number": 29,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $10$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "83",
+        "94",
+        "210",
+        "84",
+        "82"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $9$ people: $\\binom{9}{3} = 84$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "math-kangaroo-grade-11-12-paper-08-q30",
+      "number": 30,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Three-set Venn diagrams",
+      "stemLatex": "The Venn diagram shows three sets $A$, $B$, and $C$. How many elements belong to exactly one of the sets?",
+      "diagram": {
+        "type": "venn_3",
+        "params": {
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "regions": {
+            "aOnly": 1,
+            "bOnly": 4,
+            "cOnly": 5,
+            "abOnly": 4,
+            "acOnly": 4,
+            "bcOnly": 2,
+            "abc": 1
+          }
+        },
+        "caption": "Numbers show elements in each of the seven regions."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "10",
+        "11",
+        "5",
+        "9"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Add the three single-set regions: $1+4+5 = 10$. The numbered overlaps do not belong to exactly one set.",
+      "olympiadTrick": "Exactly one means only the three outer regions; union means all seven."
+    }
+  ]
+}

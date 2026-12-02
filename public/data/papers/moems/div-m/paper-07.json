@@ -1,0 +1,90 @@
+{
+  "id": "moems-div-m-paper-07",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-07-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $8$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "512",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $8^3 = 512$ cm³."
+    },
+    {
+      "id": "moems-div-m-paper-07-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $18\\cdot 26$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "Reduce each factor first: $18\\equiv 5 \\pmod{13}$ and $26\\equiv 0 \\pmod{13}$. Then $18\\cdot 26 \\equiv 5\\cdot 0 = 0 \\equiv 0 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "moems-div-m-paper-07-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $30$, inclusive, are divisible by $3$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "13",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{30}{3}\\right\\rfloor + \\left\\lfloor\\frac{30}{7}\\right\\rfloor - \\left\\lfloor\\frac{30}{21}\\right\\rfloor = 10 + 4 - 1 = 13$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    },
+    {
+      "id": "moems-div-m-paper-07-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fraction addition",
+      "stemLatex": "Compute $\\frac{3}{4} + \\frac{1}{3}$ and give the answer in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "13/12",
+      "solutionLatex": "Use the common denominator $4\\cdot 3 = 12$: $\\frac{9}{12} + \\frac{4}{12} = \\frac{13}{12} = 13/12$."
+    },
+    {
+      "id": "moems-div-m-paper-07-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{FIFTY} \\\\ + \\text{STATES} \\\\ \\hline \\text{AMERICA}\\end{array}$$ What is the value of $\\text{STATES}$?",
+      "answerType": "integer",
+      "correctAnswer": "981849",
+      "solutionLatex": "The consistent assignment is $\\text{A}=1,\\ \\text{C}=3,\\ \\text{E}=4,\\ \\text{F}=6,\\ \\text{I}=5,\\ \\text{M}=0,\\ \\text{R}=7,\\ \\text{S}=9,\\ \\text{T}=8,\\ \\text{Y}=2$. The addition is $65682 + 981849=1047531$, so the value of STATES is $981849$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}

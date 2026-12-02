@@ -1,0 +1,312 @@
+{
+  "id": "imc-grade-10-paper-06",
+  "olympiadId": "imc",
+  "gradeId": "grade-10",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grade 10",
+  "gradeLabel": "Grade 10",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G10-06",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-10-paper-06-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{8}$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $8 \\bmod 4 = 0$, the relevant position in the cycle gives units digit $6$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(4, -4)$ and $(12, -2)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -5,
+            13
+          ],
+          "points": [
+            {
+              "x": 4,
+              "y": -4,
+              "label": "A"
+            },
+            {
+              "x": 12,
+              "y": -2,
+              "label": "B"
+            },
+            {
+              "x": 8,
+              "y": -3,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(8,-3)",
+      "acceptedAliases": [
+        "8, -3",
+        "8,-3"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{4+12}{2}, \\frac{-4+-2}{2}\\right) = (8, -3)$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice probability",
+      "stemLatex": "Two fair six-sided dice are rolled. What is the probability that the sum is at least $9$? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "5/18",
+      "solutionLatex": "There are $36$ equally likely ordered pairs. Counting sums of $9$ or more gives $10$ favorable pairs, so the probability is $\\frac{10}{36} = 5/18$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $14\\cdot 27$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "1",
+      "solutionLatex": "Reduce each factor first: $14\\equiv 1 \\pmod{13}$ and $27\\equiv 1 \\pmod{13}$. Then $14\\cdot 27 \\equiv 1\\cdot 1 = 1 \\equiv 1 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $10$ and $8$?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "solutionLatex": "List multiples of the larger number, $10$, and stop at the first one divisible by $8$. That value is $40$. Equivalently, $\\operatorname{lcm}(10,8) = \\frac{10\\cdot 8}{\\gcd(10,8)} = 40$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $3$ players from a squad of $10$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{10}{3} = 120$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Jonas, Zara, and Priya — sit in a row of three seats. Jonas sits at an end. Zara does not sit next to Jonas. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "Jonas occupies one end. Zara cannot be next to Jonas, so Zara must occupy the other end. The middle seat therefore belongs to Priya."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Jonas, Leo, and Kenji — sit in a row of three seats. Jonas sits at an end. Leo does not sit next to Jonas. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Kenji",
+      "solutionLatex": "Jonas occupies one end. Leo cannot be next to Jonas, so Leo must occupy the other end. The middle seat therefore belongs to Kenji."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $8$ hours; a second painter can finish the same wall in $8$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Their combined rate is $\\frac{1}{8} + \\frac{1}{8} = \\frac{16}{64}$ of the wall per hour. The time is the reciprocal, $\\frac{64}{16} = 4$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Systems of equations",
+      "stemLatex": "Two numbers have sum $30$ and difference $22$. What is the smaller number?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Add the equations: $2x = 52$, so $x = 26$. Then $y = 30 - 26 = 4$. The smaller number is $4$.",
+      "olympiadTrick": "Adding the sum and difference equations eliminates the smaller number."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Function values",
+      "stemLatex": "If $f(x) = 4x^2 - 3x - 5$, what is $f(2)$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Substitute $x=2$: $4(2)^2 - 3(2) - 5 = 16 - 6 - 5 = 5$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $16$ cm and $12$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "96",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 16\\cdot 12 = 96$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $9$ and $12$. What is the length of the hypotenuse?",
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 9^2 + 12^2 = 81 + 144 = 225$, so $c = 15$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Constrained combinations",
+      "stemLatex": "A committee of $4$ people is chosen from $10$ people. One particular person must be on the committee. How many committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "84",
+      "solutionLatex": "Reserve one seat for the required person. Then choose the remaining $3$ members from the other $9$ people: $\\binom{9}{3} = 84$.",
+      "olympiadTrick": "Seat the required person first, then count choices for the rest."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $6$-gon, in degrees?",
+      "answerType": "integer",
+      "correctAnswer": "60",
+      "unitLabel": "°",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $6$-gon, each is $360\\div 6 = 60^\\circ$."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $8$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "10080",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $6$ people give $7$ objects, arranged in $(7)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 7! = 10080$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $29\\cdot 21$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "11",
+      "solutionLatex": "Reduce each factor first: $29\\equiv 3 \\pmod{13}$ and $21\\equiv 8 \\pmod{13}$. Then $29\\cdot 21 \\equiv 3\\cdot 8 = 24 \\equiv 11 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Amara says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Priya",
+      "solutionLatex": "If Amara were truthful, then Amara would be a liar, a contradiction. So Amara is a liar. The statement “both Priya and I are liars” is therefore false. Since Amara is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Kenji says: “Both Jonas and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Jonas",
+      "solutionLatex": "If Kenji were truthful, then Kenji would be a liar, a contradiction. So Kenji is a liar. The statement “both Jonas and I are liars” is therefore false. Since Kenji is a liar, Jonas must not be a liar, so Jonas is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-10-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Linear inequalities",
+      "stemLatex": "How many integers $n$ satisfy $-4 < 3n - 2 < 7$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Solve the inequality: $-4 + 2 < 3n < 7 + 2$. Dividing by $3$ gives an interval of length $\\frac{11}{3}$; counting the integers in it gives $3$."
+    }
+  ]
+}

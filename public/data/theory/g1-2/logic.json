@@ -1,0 +1,82 @@
+{
+  "id": "g1-2-logic",
+  "gradeBand": "g1-2",
+  "topic": "logic",
+  "title": "Thinking in Order",
+  "tagline": "Use every clue exactly once.",
+  "readingMinutes": 6,
+  "overview": "Logic problems ask you to combine clues. Draw a picture, order the possibilities, and eliminate what cannot be true. Parity and working backwards are two dependable shortcuts.",
+  "sections": [
+    {
+      "heading": "Ordering clues",
+      "body": [
+        "If “Mia is taller than Leo” and “Leo is taller than Ava,” then the order is Mia > Leo > Ava. The tallest is Mia and the shortest is Ava.",
+        "Chain comparisons into a single line. A clue that does not attach to the chain yet should be kept aside until another clue connects it."
+      ]
+    },
+    {
+      "heading": "Parity and leftovers",
+      "body": [
+        "Pairing objects is a powerful test. If an odd number of objects must be paired, at least one is left over. If a total is odd, an odd number of odd contributions must be present.",
+        "Parity questions rarely need the exact value; track only “even” or “odd.”"
+      ]
+    },
+    {
+      "heading": "Work backwards",
+      "body": [
+        "If a sequence of actions leads to a known result, undo the actions in reverse order. “Add 4, then double” is undone by “halve, then subtract 4.”",
+        "Check your answer by running the original process forward again."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Parity of a sum",
+      "latex": "\\text{even}+\\text{even}=\\text{even},\\quad \\text{odd}+\\text{odd}=\\text{even}"
+    },
+    {
+      "label": "Odd plus even",
+      "latex": "\\text{odd}+\\text{even}=\\text{odd}"
+    },
+    {
+      "label": "Undoing operations",
+      "latex": "\\text{reverse order, opposite operation}"
+    },
+    {
+      "label": "Balance",
+      "latex": "3\\text{ apples}=12\\text{ stars}\\Rightarrow 1\\text{ apple}=4\\text{ stars}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Ana is taller than Bo. Bo is taller than Cy. Who is the tallest?",
+      "hints": [
+        "Write the names in order from tallest to shortest.",
+        "Ana > Bo > Cy."
+      ],
+      "solutionLatex": "The clues give Ana > Bo > Cy, so Ana is the tallest."
+    },
+    {
+      "promptLatex": "I think of a number, add $5$, then double the result. The answer is $18$. What was my number?",
+      "hints": [
+        "Undo the doubling first.",
+        "$18\\div 2=9$, then subtract $5$."
+      ],
+      "solutionLatex": "Work backwards: $18\\div 2=9$, then $9-5=4$. Check: $(4+5)\\times 2=18$.",
+      "trick": "Reverse the operations in the opposite order."
+    },
+    {
+      "promptLatex": "Three identical apples balance $12$ identical stars. How many stars balance one apple?",
+      "hints": [
+        "Divide the stars equally among the three apples.",
+        "$12\\div 3=4$."
+      ],
+      "solutionLatex": "One apple balances $12\\div 3=4$ stars."
+    }
+  ],
+  "pitfalls": [
+    "Do not stop at the first clue; use all of them before deciding.",
+    "“Taller than” is transitive, but “next to” is not — keep the meaning of each relation straight.",
+    "When working backwards, reverse the order of the operations as well as the operations themselves."
+  ]
+}

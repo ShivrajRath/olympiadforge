@@ -1,0 +1,325 @@
+{
+  "id": "noetic-grade-5-paper-08",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 8,
+  "title": "Mock Paper 08",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-08",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-08-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $9$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=9$: $(3,6), (4,5), (5,4), (6,3)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Kenji, Amara, and Mateo each have a different pet: a dog, a cat, or a rabbit. Kenji has the dog. Amara does not have the cat. Mateo does not have the dog. What pet does Mateo have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Kenji has the dog. The cat and rabbit remain for Amara and Mateo. Since Amara does not have the cat, Amara has the rabbit and Mateo has the cat."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $6^3 = 216$ cm³."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Leo, Tessa, and Elif each have a different pet: a dog, a cat, or a rabbit. Leo has the dog. Tessa does not have the cat. Elif does not have the dog. What pet does Elif have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Leo has the dog. The cat and rabbit remain for Tessa and Elif. Since Tessa does not have the cat, Tessa has the rabbit and Elif has the cat."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 7 = 11$.",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Subtract $7$ from both sides: $2x = 4$. Divide by $2$: $x = 2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $6$ red marbles and $6$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "fraction",
+      "correctAnswer": "1/2",
+      "unitLabel": "marbles",
+      "solutionLatex": "There are $6$ favorable outcomes out of $12$ equally likely marbles, so the probability is $\\frac{6}{12} = 1/2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $139$ is divided by $9$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "remainder",
+      "solutionLatex": "$9\\times 15 = 135$, and $139 - 135 = 4$. So the quotient is $15$ with remainder $4$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Omar says: “Both Lina and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Lina",
+      "solutionLatex": "If Omar were truthful, then Omar would be a liar, a contradiction. So Omar is a liar. The statement “both Lina and I are liars” is therefore false. Since Omar is a liar, Lina must not be a liar, so Lina is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Age and ratio",
+      "stemLatex": "A brother is $4$ times as old as his sister. Their ages add to $60$. How old is the brother?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "Let the sister be $s$. Then the brother is $4s$, so $s + 4s = 5s = 60$. Thus $s = 12$ and the brother is $48$.",
+      "olympiadTrick": "Write the smaller age as $s$; the total is a multiple of $1+$ the multiplier."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Handshakes",
+      "stemLatex": "At a meeting, each of $13$ people shakes hands exactly once with every other person. How many handshakes occur in total?",
+      "answerType": "integer",
+      "correctAnswer": "78",
+      "unitLabel": "students",
+      "solutionLatex": "Each of the $13$ people shakes $12$ hands, but every handshake is counted twice. The total is $\\frac{13\\cdot 12}{2} = 78$.",
+      "olympiadTrick": "Count ordered pairs, then divide by 2 for double-counting."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $74^\\circ$ and $66^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              124.01821089340518,
+              -162.8804666537419
+            ]
+          ],
+          "angleLabels": [
+            "74°",
+            "66°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 74 - 66 = 40^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Division with remainders",
+      "stemLatex": "When $41$ is divided by $3$, what is the remainder?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "remainder",
+      "solutionLatex": "$3\\times 13 = 39$, and $41 - 39 = 2$. So the quotient is $13$ with remainder $2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $3$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "54",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $3^2 = 9$. The cube’s surface area is $6\\cdot 9 = 54$ cm²."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Wednesday. What day of the week will it be $54$ days from today?",
+      "answerType": "text",
+      "correctAnswer": "Monday",
+      "solutionLatex": "Reduce the offset modulo $7$: $54\\equiv 5 \\pmod 7$. Moving $5$ days forward from Wednesday lands on Monday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $5$ and $13$?",
+      "answerType": "integer",
+      "correctAnswer": "65",
+      "solutionLatex": "List multiples of the larger number, $13$, and stop at the first one divisible by $5$. That value is $65$. Equivalently, $\\operatorname{lcm}(5,13) = \\frac{5\\cdot 13}{\\gcd(5,13)} = 65$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $66$. What is the smallest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $66\\div 3 = 22$. The three integers are $21, 22, 23$, so the smallest is $21$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Decimal arithmetic",
+      "stemLatex": "Compute $4 + 8.9$.",
+      "answerType": "decimal",
+      "correctAnswer": "12.9",
+      "solutionLatex": "Line up the decimal points and add: $4 + 8.9 = 12.9$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle perimeter",
+      "stemLatex": "A rectangle is $18$ cm long and $4$ cm wide. What is its perimeter, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "44",
+      "unitLabel": "cm",
+      "solutionLatex": "Perimeter is twice the sum of length and width: $2(18+4) = 44$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $5$ times. In how many sequences does exactly $3$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $3$ of the $5$ positions show heads: $\\binom{5}{3} = 10$."
+    },
+    {
+      "id": "noetic-grade-5-paper-08-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Rate, distance, time",
+      "stemLatex": "A train travels $320$ km at an average speed of $64$ km/h. How many hours does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "hours",
+      "solutionLatex": "Use $t=d/r$: $320\\div 64 = 5$ hours."
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "id": "math-kangaroo-grade-3-4-paper-06",
+  "olympiadId": "math-kangaroo",
+  "gradeId": "grade-3-4",
+  "paperNumber": 6,
+  "title": "Mock Paper 06",
+  "divisionLabel": "Grades 3–4",
+  "gradeLabel": "Grades 3–4",
+  "timeLimitMinutes": 75,
+  "totalPoints": 96,
+  "difficulty": 2,
+  "seed": "KANGAROO-G34-06",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "kangaroo",
+    "wrong": -0.25,
+    "blank": 0,
+    "startingBonus": 24
+  },
+  "instructions": [
+    "You have 75 minutes to complete this paper. Calculators are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Every student begins with a bonus equal to the number of problems on the paper.",
+    "A correct answer earns 3, 4, or 5 points depending on the section; a wrong answer loses 1/4 point; a blank answer scores 0."
+  ],
+  "questions": [
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q01",
+      "number": 1,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Calendar arithmetic",
+      "stemLatex": "Today is Saturday. What day of the week will it be $53$ days from today?",
+      "answerType": "mcq5",
+      "choices": [
+        "Saturday",
+        "Wednesday",
+        "Tuesday",
+        "Thursday",
+        "None of these"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Reduce the offset modulo $7$: $53\\equiv 4 \\pmod 7$. Moving $4$ days forward from Saturday lands on Wednesday.",
+      "olympiadTrick": "Only the remainder mod 7 matters for days of the week."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q02",
+      "number": 2,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Zara has $15$ stickers. Zara gives $\\frac{2}{5}$ of them to a friend. How many stickers does the friend receive?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "4",
+        "16",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $15\\div 5 = 3$. Take $2$ of those groups: $2\\times 3 = 6$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q03",
+      "number": 3,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "algebra",
+      "subtopic": "Patterns",
+      "stemLatex": "What number comes next in the pattern $7,\\ 9,\\ 11,\\ 13,\\ 15, \\ldots$?",
+      "answerType": "mcq5",
+      "choices": [
+        "17",
+        "19",
+        "30",
+        "27",
+        "18"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The pattern grows by $2$ each time. The next term is $15 + 2 = 17$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q04",
+      "number": 4,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "logic",
+      "subtopic": "Parity",
+      "stemLatex": "The sum of $7$ odd numbers is added to the even number $6$. Is the final result even or odd?",
+      "answerType": "mcq5",
+      "choices": [
+        "even",
+        "odd",
+        "Both",
+        "None of these",
+        "Neither"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "The sum of an odd number of odd integers is odd. Adding an even number does not change parity, so the result is odd.",
+      "olympiadTrick": "An odd count of odd numbers is odd; an even count is even. Adding evens never changes parity."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q05",
+      "number": 5,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $35$ and $63$?",
+      "answerType": "mcq5",
+      "choices": [
+        "7",
+        "1",
+        "5",
+        "98",
+        "315"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Factor both numbers and take the shared factors: $35 = 5^{1} \\cdot 7^{1}$ and $63 = 3^{2} \\cdot 7^{1}$. Their greatest common divisor is $7$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q06",
+      "number": 6,
+      "points": 3,
+      "difficulty": 1,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $9:00$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 9,
+          "minute": 0
+        },
+        "caption": "The clock reads 9:00."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "90",
+        "180",
+        "91",
+        "100",
+        "88"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The minute hand points at $0^\\circ$ from 12. The hour hand is at $9\\cdot 30 + 0\\cdot 0.5 = 270^\\circ$. The smaller difference is $90^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q07",
+      "number": 7,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $13$ cm and width $9$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "234",
+        "117",
+        "119",
+        "116",
+        "44"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a rectangle is length times width: $13\\times 9 = 117$ cm²."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q08",
+      "number": 8,
+      "points": 3,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting with several stages",
+      "stemLatex": "A café offers $4$ sandwiches, $5$ drinks, and $2$ side dishes. A lunch order has one sandwich, one drink, and one side. How many different orders are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "80",
+        "11",
+        "39",
+        "50",
+        "40"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Multiply the choices for each part of the order: $4\\times 5\\times 2 = 40$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q09",
+      "number": 9,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Digit sums",
+      "stemLatex": "What is the sum of the digits of $294$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "7.5",
+        "24",
+        "15",
+        "13"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Add the digits: $2 + 9 + 4 = 15$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q10",
+      "number": 10,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Counting pairs",
+      "stemLatex": "A sticker machine offers $2$ colors and $2$ shapes. Each sticker uses one color and one shape. How many different stickers can the machine make?",
+      "answerType": "mcq5",
+      "choices": [
+        "5",
+        "2",
+        "14",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "For each of the $2$ colors there are $2$ shapes: $2\\times 2 = 4$ stickers.",
+      "olympiadTrick": "Pair each choice from the first group with every choice from the second."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q11",
+      "number": 11,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions and decimals",
+      "stemLatex": "Write $\\frac{12}{5}$ as a decimal.",
+      "answerType": "mcq5",
+      "choices": [
+        "2.4",
+        "4.8",
+        "4.4",
+        "0.4",
+        "12"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Divide the numerator by the denominator: $12\\div 5 = 2.4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q12",
+      "number": 12,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "One-step equations",
+      "stemLatex": "Solve for $x$: $5x = 25$.",
+      "answerType": "mcq5",
+      "choices": [
+        "10",
+        "5",
+        "7",
+        "2.5",
+        "4"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Divide both sides by $5$: $x = 25\\div 5 = 5$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q13",
+      "number": 13,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Reading tables",
+      "stemLatex": "What is the sum of the numbers in row $4$? $$\\begin{array}{cccc}2 & 6 & 7 & 7 \\\\ 1 & 5 & 8 & 4 \\\\ 8 & 7 & 5 & 3 \\\\ 3 & 4 & 4 & 1\\end{array}$$",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "6",
+        "24",
+        "13",
+        "12"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Add the entries of row $4$: $3 + 4 + 4 + 1 = 12$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q14",
+      "number": 14,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Area on a grid",
+      "stemLatex": "A grid with $6$ rows and $4$ columns has some unit squares shaded. Each small square has area $1$ square unit. What is the area of the shaded region, in square units?",
+      "diagram": {
+        "type": "grid_shaded",
+        "params": {
+          "rows": 6,
+          "cols": 4,
+          "shaded": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "showLabels": false
+        },
+        "caption": "A grid of unit squares with part of the region shaded."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "20",
+        "24",
+        "19",
+        "29",
+        "17"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Count the shaded unit squares. There are $19$ of them, so the area is $19$ square units."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q15",
+      "number": 15,
+      "points": 4,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $24\\square0$ is divisible by $4$?",
+      "answerType": "mcq5",
+      "choices": [
+        "1",
+        "0",
+        "2",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $2400$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q16",
+      "number": 16,
+      "points": 4,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Subsets",
+      "stemLatex": "A pizza shop offers $6$ different toppings. How many different subsets of toppings can a customer choose? (The empty subset is allowed.)",
+      "answerType": "mcq5",
+      "choices": [
+        "64",
+        "74",
+        "66",
+        "65",
+        "128"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "For each topping there are two choices: include it or leave it out. With $6$ independent choices, there are $2^{6} = 64$ subsets.",
+      "olympiadTrick": "A set with $n$ elements has $2^n$ subsets, including the empty set."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $32$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "128",
+        "256",
+        "32",
+        "64",
+        "66"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Each side is $32\\div 4 = 8$ cm. The area is $8^2 = 64$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Even and odd numbers",
+      "stemLatex": "How many odd numbers are there from $10$ to $18$, inclusive?",
+      "answerType": "mcq5",
+      "choices": [
+        "8",
+        "14",
+        "6",
+        "5",
+        "4"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "List the odd numbers from $10$ to $18$: they form an equally spaced list. Counting them gives $4$."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Missing addends",
+      "stemLatex": "Kenji has some stickers. After adding $7$ more, Kenji has $16$. How many did Kenji start with?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "9",
+        "23",
+        "4.5",
+        "11"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Work backwards: $16 - 7 = 9$. Kenji started with $9$ stickers."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $36$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "81",
+        "83",
+        "324",
+        "9",
+        "79"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "Each side is $36\\div 4 = 9$ cm. The area is $9^2 = 81$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q21",
+      "number": 21,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $5$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "2",
+        "8",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=5$: $(1,4), (2,3), (3,2), (4,1)$. There are $4$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q22",
+      "number": 22,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $9$ and $24$?",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "72",
+        "13",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $9 = 3^{2}$ and $24 = 2^{3} \\cdot 3^{1}$. Their greatest common divisor is $3$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q23",
+      "number": 23,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Fundamental counting principle",
+      "stemLatex": "Mia has $2$ shirts and $5$ pairs of trousers. How many different shirt-and-trouser outfits can Mia make?",
+      "answerType": "mcq5",
+      "choices": [
+        "9",
+        "12",
+        "7",
+        "11",
+        "10"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "For each of the $2$ shirts there are $5$ choices of trousers: $2\\times 5 = 10$ outfits.",
+      "olympiadTrick": "Multiply the number of choices at each independent stage."
+    },
+    {
+      "id": "math-kangaroo-grade-3-4-paper-06-q24",
+      "number": 24,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rectangle area",
+      "stemLatex": "A rectangle has length $13$ cm and width $12$ cm. What is its area, in square centimetres?",
+      "answerType": "mcq5",
+      "choices": [
+        "50",
+        "156",
+        "154",
+        "25",
+        "166"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Area of a rectangle is length times width: $13\\times 12 = 156$ cm²."
+    }
+  ]
+}

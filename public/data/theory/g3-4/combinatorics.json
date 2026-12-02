@@ -1,0 +1,86 @@
+{
+  "id": "g3-4-combinatorics",
+  "gradeBand": "g3-4",
+  "topic": "combinatorics",
+  "title": "Systematic Counting & Chance",
+  "tagline": "Every possibility, exactly once.",
+  "readingMinutes": 7,
+  "overview": "Counting becomes reliable when it is organized. Use the multiplication principle for independent choices, casework for restrictions, and a sample space for probability.",
+  "sections": [
+    {
+      "heading": "The multiplication principle",
+      "body": [
+        "If a task has stages with $a$ and $b$ choices, the number of complete outcomes is $ab$. A meal with 4 sandwiches and 3 drinks gives $4\times3=12$ orders.",
+        "This principle assumes the number of choices at each later stage does not depend on which earlier choice was made. If choices are removed, multiply the shrinking counts instead."
+      ]
+    },
+    {
+      "heading": "Casework and restrictions",
+      "body": [
+        "When a restriction breaks symmetry, split into cases. To count two-digit numbers using 1, 2, 3, 4 with no repeats, fix the tens digit: 4 choices, then 3 choices for the ones digit, giving 12 numbers.",
+        "If a digit cannot be zero in the leading position, count the leading position separately."
+      ]
+    },
+    {
+      "heading": "Probability as a fraction",
+      "body": [
+        "When outcomes are equally likely, the probability of an event is the number of favorable outcomes divided by the total number of outcomes.",
+        "A bag with 3 red and 5 blue marbles has 8 equally likely draws. The probability of red is $\\frac{3}{8}$; of blue is $\\frac{5}{8}$. The two probabilities add to 1."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Multiplication principle",
+      "latex": "\\#\\text{outcomes}=a\\cdot b\\cdot c"
+    },
+    {
+      "label": "Probability",
+      "latex": "P(E)=\\frac{\\#\\text{favorable}}{\\#\\text{total}}"
+    },
+    {
+      "label": "Complement",
+      "latex": "P(\\text{not }E)=1-P(E)"
+    },
+    {
+      "label": "Two-set union",
+      "latex": "|A\\cup B|=|A|+|B|-|A\\cap B|"
+    },
+    {
+      "label": "Handshakes among n people",
+      "latex": "\\frac{n(n-1)}{2}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "A lock uses a letter from A, B, C, D followed by a digit from 1, 2, 3. How many different codes are possible?",
+      "hints": [
+        "How many letter choices?",
+        "How many digit choices?"
+      ],
+      "solutionLatex": "There are $4$ letters and $3$ digits, so $4\\times3=12$ codes."
+    },
+    {
+      "promptLatex": "A bag has $4$ red and $6$ green marbles. One marble is drawn. What is the probability it is green?",
+      "hints": [
+        "How many marbles are in the bag altogether?",
+        "Favorable outcomes over total outcomes."
+      ],
+      "solutionLatex": "There are $10$ marbles total and $6$ are green, so $P(\\text{green})=\\frac{6}{10}=\\frac{3}{5}$.",
+      "trick": "Reduce the probability fraction just as you reduce any fraction."
+    },
+    {
+      "promptLatex": "In a class of $6$ students, every pair shakes hands once. How many handshakes occur?",
+      "hints": [
+        "Each student shakes 5 hands.",
+        "Each handshake is counted twice."
+      ],
+      "solutionLatex": "There are $6\\times5=30$ ordered handshakes, but each pair is counted twice, so there are $30\\div2=15$ handshakes."
+    }
+  ],
+  "pitfalls": [
+    "Adding choices is only valid when the cases cannot happen together; independent stages multiply.",
+    "When order does not matter, divide by the number of orderings you have overcounted.",
+    "Probabilities must lie between 0 and 1; an answer like $\\frac{6}{5}$ signals an error."
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "imc-grade-9-paper-07",
+  "olympiadId": "imc",
+  "gradeId": "grade-9",
+  "paperNumber": 7,
+  "title": "Mock Paper 07",
+  "divisionLabel": "Grade 9",
+  "gradeLabel": "Grade 9",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G9-07",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-9-paper-07-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Rhombus area",
+      "stemLatex": "A rhombus has diagonals of length $10$ cm and $8$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "40",
+      "unitLabel": "cm²",
+      "solutionLatex": "The diagonals of a rhombus are perpendicular, so the area is $\\frac12 d_1d_2 = \\frac12\\cdot 10\\cdot 8 = 40$ cm².",
+      "olympiadTrick": "A rhombus is four right triangles, giving area $\\frac12 d_1 d_2$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{11} + 7^{14}$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{11}$ ends in $3$ and $7^{14}$ ends in $9$. Their sum ends in $(3 + 9) \\bmod 10 = 2$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $5$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "48",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $3$ people give $4$ objects, arranged in $(4)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 4! = 48$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Simple interest",
+      "stemLatex": "$\\$500$ is invested at a simple annual interest rate of $2\\%$ for $2$ years. How much interest is earned?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Simple interest is $I=Prt$: $500\\cdot 2\\%\\cdot 2 = 500\\cdot 0.02\\cdot 2 = 20$.",
+      "olympiadTrick": "Simple interest uses the original principal each year; compound interest does not."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $3$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+3) = 7$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-10, 2)$ and $(-8, 12)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            13
+          ],
+          "points": [
+            {
+              "x": -10,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": -8,
+              "y": 12,
+              "label": "B"
+            },
+            {
+              "x": -9,
+              "y": 7,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-9,7)",
+      "acceptedAliases": [
+        "-9, 7",
+        "-9,7"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-10+-8}{2}, \\frac{2+12}{2}\\right) = (-9, 7)$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{3^{3}\\cdot 3^{2}}{3^{3}}$ in the form $3^{n}$. What is $n$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $3 + 2 - 3 = 2$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Work problems",
+      "stemLatex": "One painter can finish a wall in $4$ hours; a second painter can finish the same wall in $4$ hours. Working together at these rates, how many hours will they take?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "Their combined rate is $\\frac{1}{4} + \\frac{1}{4} = \\frac{8}{16}$ of the wall per hour. The time is the reciprocal, $\\frac{16}{8} = 2$ hours.",
+      "olympiadTrick": "Add rates, not times: $\\frac{1}{t}=\\frac{1}{a}+\\frac{1}{b}$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular arithmetic",
+      "stemLatex": "What is the remainder when $45\\cdot 41$ is divided by $13$?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "solutionLatex": "Reduce each factor first: $45\\equiv 6 \\pmod{13}$ and $41\\equiv 2 \\pmod{13}$. Then $45\\cdot 41 \\equiv 6\\cdot 2 = 12 \\equiv 12 \\pmod{13}$.",
+      "olympiadTrick": "Reduce before you multiply; congruence is preserved by products."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Modular inverses",
+      "stemLatex": "Find the integer $x$ with $0 < x < 11$ such that $7x \\equiv 1 \\pmod{11}$.",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "Test residues, or use the extended Euclidean algorithm. Since $7\\cdot 8 = 56 = 5\\cdot 11 + 1$, the inverse is $x=8$.",
+      "olympiadTrick": "A modular inverse exists exactly when the two numbers are coprime."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Prism volume",
+      "stemLatex": "A rectangular prism has length $7$ cm, width $5$ cm, and height $6$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "210",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a rectangular prism is $lwh$: $7\\cdot 5\\cdot 6 = 210$ cm³."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Extremal reasoning",
+      "stemLatex": "What is the maximum number of regions into which $7$ lines can divide a plane, if no two lines are parallel and no three meet at a point?",
+      "answerType": "integer",
+      "correctAnswer": "29",
+      "solutionLatex": "The $n$th line meets the previous $n-1$ lines in $n-1$ points, so it is cut into $n$ pieces and adds $n$ new regions. Starting with $1$ region, the total is $1 + (1+2+\\cdots+7) = 29$.",
+      "olympiadTrick": "Count the new regions added by each line, not the regions directly."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Adjacent arrangements",
+      "stemLatex": "In how many ways can $7$ people be arranged in a row if two particular people must sit next to each other?",
+      "answerType": "integer",
+      "correctAnswer": "1440",
+      "solutionLatex": "Treat the two required people as one block. The block and the other $5$ people give $6$ objects, arranged in $(6)!$ ways. The two people can swap inside the block in $2$ ways, so the total is $2\\cdot 6! = 1440$.",
+      "olympiadTrick": "Glue the adjacent pair into one block, then multiply by the internal arrangements."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $4$-tuples of nonnegative integers $(x_1, \\ldots, x_{4})$ satisfy $x_1+\\cdots+x_{4} = 8$?",
+      "answerType": "integer",
+      "correctAnswer": "165",
+      "solutionLatex": "Use stars and bars: distribute $8$ identical stars into $4$ boxes separated by $3$ bars. The number of arrangements is $\\binom{8+3}{3} = 165$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $3$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "solutionLatex": "Each of the $3$ positions has $6$ independent choices, so the number of codes is $6^{3} = 216$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $6$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "42",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=6$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=4$, $b=2$, and the number is $42$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $15$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 15$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Distance in the plane",
+      "stemLatex": "What is the distance between the points $(3, -1)$ and $(9, 7)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -2,
+            10
+          ],
+          "points": [
+            {
+              "x": 3,
+              "y": -1,
+              "label": "A"
+            },
+            {
+              "x": 9,
+              "y": 7,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                -1
+              ],
+              "to": [
+                9,
+                7
+              ]
+            }
+          ]
+        },
+        "caption": "The segment between the two plotted points."
+      },
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "solutionLatex": "The horizontal change is $6$ and the vertical change is $8$. By the distance formula, $\\sqrt{6^2+8^2} = \\sqrt{36+64} = 10$."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Telescoping sums",
+      "stemLatex": "Compute the sum $\\displaystyle\\sum_{k=1}^{6} \\frac{1}{k(k+1)}$.",
+      "answerType": "fraction",
+      "correctAnswer": "6/7",
+      "solutionLatex": "Use partial fractions: $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. The sum telescopes to $1 - \\frac{1}{7} = \\frac{6}{7}$.",
+      "olympiadTrick": "Write each term as a difference; all middle terms cancel."
+    },
+    {
+      "id": "imc-grade-9-paper-07-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $5$ and least common multiple $100$. If one of the integers is $25$, what is the other?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{5\\cdot 100}{25} = 20$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    }
+  ]
+}

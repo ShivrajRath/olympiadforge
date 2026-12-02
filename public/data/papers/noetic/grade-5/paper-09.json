@@ -1,0 +1,326 @@
+{
+  "id": "noetic-grade-5-paper-09",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 2$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "ways",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $2$ up moves, for $7$ moves total. Choose the positions of the right moves: $\\binom{7}{5} = 21$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Zara says: “Both Amara and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Amara",
+      "solutionLatex": "If Zara were truthful, then Zara would be a liar, a contradiction. So Zara is a liar. The statement “both Amara and I are liars” is therefore false. Since Zara is a liar, Amara must not be a liar, so Amara is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $2x + 15 = 21$.",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "Subtract $15$ from both sides: $2x = 6$. Divide by $2$: $x = 3$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Mia has $40$ shells. Mia gives $\\frac{4}{5}$ of them to a friend. How many shells does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "32",
+      "unitLabel": "shells",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $40\\div 5 = 8$. Take $4$ of those groups: $4\\times 8 = 32$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{23}$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "solutionLatex": "The units digits of powers of $7$ repeat in a cycle. Since $23 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $3$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Squares",
+      "stemLatex": "A square has perimeter $28$ cm. What is its area, in square centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "unitLabel": "cm²",
+      "solutionLatex": "Each side is $28\\div 4 = 7$ cm. The area is $7^2 = 49$ cm².",
+      "olympiadTrick": "Perimeter gives the side; square the side for the area."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $41^\\circ$ and $56^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              181.2915277148,
+              33.48428141356828
+            ]
+          ],
+          "angleLabels": [
+            "41°",
+            "56°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "83",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 41 - 56 = 83^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Ordering clues",
+      "stemLatex": "Four runners finished a race. Jonas finished before Ravi; Nina finished before Jonas; Mateo finished before Nina. Who finished first?",
+      "answerType": "text",
+      "correctAnswer": "Mateo",
+      "solutionLatex": "Chain the clues: Mateo finished before Nina, who finished before Jonas, who finished before Ravi. The order is Mateo, Nina, Jonas, Ravi. Mateo finished first."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $7^{7} + 7^{12}$?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Find each units digit using the cycle of powers of $7$: $7^{7}$ ends in $3$ and $7^{12}$ ends in $1$. Their sum ends in $(3 + 1) \\bmod 10 = 4$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $163\\square$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $2$, giving $1632$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Elapsed time",
+      "stemLatex": "A train leaves at $9:20$ and arrives at $9:40$. How many minutes does the journey take?",
+      "answerType": "integer",
+      "correctAnswer": "20",
+      "unitLabel": "minutes",
+      "solutionLatex": "From $9:20$ to $9:40$ is $20$ minutes."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $36$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $36\\div 9 = 4$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Mia has $8$ buttons. Mia gives $\\frac{1}{4}$ of them to a friend. How many buttons does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "unitLabel": "buttons",
+      "solutionLatex": "Divide the collection into $4$ equal groups: $8\\div 4 = 2$. Take $1$ of those groups: $1\\times 2 = 2$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Lina has $30$ buttons. Lina gives $\\frac{2}{5}$ of them to a friend. How many buttons does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "buttons",
+      "solutionLatex": "Divide the collection into $5$ equal groups: $30\\div 5 = 6$. Take $2$ of those groups: $2\\times 6 = 12$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Nets and surface area",
+      "stemLatex": "The diagram shows a net of a cube. Each small square has side length $6$ cm. What is the surface area of the cube, in square centimetres?",
+      "diagram": {
+        "type": "cube_net",
+        "params": {
+          "labels": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "caption": "A six-square net folds into a cube."
+      },
+      "answerType": "integer",
+      "correctAnswer": "216",
+      "unitLabel": "cm²",
+      "solutionLatex": "The net has $6$ squares, each of area $6^2 = 36$. The cube’s surface area is $6\\cdot 36 = 216$ cm²."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $4$ and $16$?",
+      "answerType": "integer",
+      "correctAnswer": "16",
+      "solutionLatex": "List multiples of the larger number, $16$, and stop at the first one divisible by $4$. That value is $16$. Equivalently, $\\operatorname{lcm}(4,16) = \\frac{4\\cdot 16}{\\gcd(4,16)} = 16$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $7$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "21",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{7}{2} = 21$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Counting with repetition",
+      "stemLatex": "A lock code consists of $4$ digits, each chosen from $1$ to $6$. Digits may repeat. How many different codes are possible?",
+      "answerType": "integer",
+      "correctAnswer": "1296",
+      "unitLabel": "units",
+      "solutionLatex": "Each of the $4$ positions has $6$ independent choices, so the number of codes is $6^{4} = 1296$.",
+      "olympiadTrick": "With repetition allowed, multiply the number of choices once per position."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Round-robin tournaments",
+      "stemLatex": "A round-robin tournament has $11$ teams. Every pair of teams plays exactly one game. How many games are played?",
+      "answerType": "integer",
+      "correctAnswer": "55",
+      "unitLabel": "units",
+      "solutionLatex": "Each game corresponds to a pair of teams. The number of pairs is $\\binom{11}{2} = 55$."
+    },
+    {
+      "id": "noetic-grade-5-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Deduction grids",
+      "stemLatex": "Amara, Omar, and Priya each have a different pet: a dog, a cat, or a rabbit. Amara has the dog. Omar does not have the cat. Priya does not have the dog. What pet does Priya have?",
+      "answerType": "text",
+      "correctAnswer": "cat",
+      "solutionLatex": "Amara has the dog. The cat and rabbit remain for Omar and Priya. Since Omar does not have the cat, Omar has the rabbit and Priya has the cat."
+    }
+  ]
+}

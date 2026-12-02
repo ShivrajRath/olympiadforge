@@ -1,0 +1,319 @@
+{
+  "id": "imc-grade-9-paper-09",
+  "olympiadId": "imc",
+  "gradeId": "grade-9",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "Grade 9",
+  "gradeLabel": "Grade 9",
+  "timeLimitMinutes": 30,
+  "totalPoints": 100,
+  "difficulty": 4,
+  "seed": "IMC-G9-09",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 30 minutes. Calculators are not permitted.",
+    "Problems are arranged in increasing order of difficulty.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Answers must be exact. Fractions should be reduced and radicals simplified."
+  ],
+  "questions": [
+    {
+      "id": "imc-grade-9-paper-09-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Combinations",
+      "stemLatex": "A coach must choose $4$ players from a squad of $7$ to form a committee. How many different committees are possible?",
+      "answerType": "integer",
+      "correctAnswer": "35",
+      "solutionLatex": "The order of selection does not matter, so use a combination: $\\binom{7}{4} = 35$.",
+      "olympiadTrick": "If swapping the chosen people does not make a new committee, divide by the factorial of the group size."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-4, -12)$ and $(0, -4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -13,
+            1
+          ],
+          "points": [
+            {
+              "x": -4,
+              "y": -12,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": -4,
+              "label": "B"
+            },
+            {
+              "x": -2,
+              "y": -8,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "text",
+      "correctAnswer": "(-2,-8)",
+      "acceptedAliases": [
+        "-2, -8",
+        "-2,-8"
+      ],
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-4+0}{2}, \\frac{-12+-4}{2}\\right) = (-2, -8)$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $6$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "integer",
+      "correctAnswer": "120",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $5$ people can be arranged in $(5)! = 120$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{2^{5}\\cdot 2^{5}}{2^{2}}$ in the form $2^{n}$. What is $n$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $5 + 5 - 2 = 8$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Coordinate slope",
+      "stemLatex": "What is the slope of the line through $(-4, -1)$ and $(-2, 2)$?",
+      "answerType": "fraction",
+      "correctAnswer": "3/2",
+      "solutionLatex": "Slope is rise over run: $\\frac{2 - (-1)}{-2 - (-4)} = \\frac{3}{2} = 3/2$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $14$. Reversing its digits decreases the number by $18$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "86",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=14$ and $9(a-b)=18$, so $a-b=2$. Solving gives $a=8$, $b=6$, and the number is $86$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $2$ cm and height $6$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "24π",
+      "acceptedAliases": [
+        "24 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 2^2\\cdot 6 = 24\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Stars and bars",
+      "stemLatex": "How many ordered $2$-tuples of nonnegative integers $(x_1, \\ldots, x_{2})$ satisfy $x_1+\\cdots+x_{2} = 5$?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Use stars and bars: distribute $5$ identical stars into $2$ boxes separated by $1$ bars. The number of arrangements is $\\binom{5+1}{1} = 6$.",
+      "olympiadTrick": "Nonnegative solutions to a sum of $n$ over $k$ variables: $\\binom{n+k-1}{k-1}$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $2^{13}$?",
+      "answerType": "integer",
+      "correctAnswer": "2",
+      "solutionLatex": "The units digits of powers of $2$ repeat in a cycle. Since $13 \\bmod 4 = 1$, the relevant position in the cycle gives units digit $2$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Seating deduction",
+      "stemLatex": "Three students — Ivan, Priya, and Jonas — sit in a row of three seats. Ivan sits at an end. Priya does not sit next to Ivan. Who sits in the middle seat?",
+      "answerType": "text",
+      "correctAnswer": "Jonas",
+      "solutionLatex": "Ivan occupies one end. Priya cannot be next to Ivan, so Priya must occupy the other end. The middle seat therefore belongs to Jonas."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Semicircles",
+      "stemLatex": "A semicircle has radius $10$ cm. What is its area, in square centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "50π",
+      "acceptedAliases": [
+        "50 pi"
+      ],
+      "solutionLatex": "A full circle has area $\\pi r^2 = 100\\pi$. A semicircle is half of that: $\\frac{100\\pi}{2} = 50\\pi$ cm²."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Exponential equations",
+      "stemLatex": "Solve $5^x = 3125$ for $x$.",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "solutionLatex": "Write $3125$ as a power of $5$: $3125 = 5^{5}$. Therefore $x = 5$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $4$ cm and height $3$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "text",
+      "correctAnswer": "48π",
+      "acceptedAliases": [
+        "48 pi"
+      ],
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 4^2\\cdot 3 = 48\\pi$ cm³."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $3^{23}$?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The units digits of powers of $3$ repeat in a cycle. Since $23 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $7$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Ava says: “Both Leo and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "text",
+      "correctAnswer": "Leo",
+      "solutionLatex": "If Ava were truthful, then Ava would be a liar, a contradiction. So Ava is a liar. The statement “both Leo and I are liars” is therefore false. Since Ava is a liar, Leo must not be a liar, so Leo is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $17$ and $8$?",
+      "answerType": "integer",
+      "correctAnswer": "136",
+      "solutionLatex": "List multiples of the larger number, $17$, and stop at the first one divisible by $8$. That value is $136$. Equivalently, $\\operatorname{lcm}(17,8) = \\frac{17\\cdot 8}{\\gcd(17,8)} = 136$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Arithmetic series",
+      "stemLatex": "What is the sum of the first $9$ terms of the arithmetic sequence with first term $9$ and common difference $3$?",
+      "answerType": "integer",
+      "correctAnswer": "189",
+      "solutionLatex": "The $9th$ term is $9 + 8\\cdot 3 = 33$. The sum is $\\frac{n}{2}(a_1+a_n) = \\frac{9}{2}(9+33) = 189$.",
+      "olympiadTrick": "Pair the first and last terms; every pair has the same sum."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $12^{15}$?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "solutionLatex": "The units digits of powers of $12$ repeat in a cycle. Since $15 \\bmod 4 = 3$, the relevant position in the cycle gives units digit $8$.",
+      "olympiadTrick": "Only the units digit of the base matters, and power cycles have length at most 4."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $9$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "integer",
+      "correctAnswer": "63",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=9$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=6$, $b=3$, and the number is $63$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "imc-grade-9-paper-09-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Inclusion–exclusion",
+      "stemLatex": "How many integers from $1$ to $50$, inclusive, are divisible by $4$ or $7$?",
+      "answerType": "integer",
+      "correctAnswer": "18",
+      "solutionLatex": "By inclusion–exclusion: $\\left\\lfloor\\frac{50}{4}\\right\\rfloor + \\left\\lfloor\\frac{50}{7}\\right\\rfloor - \\left\\lfloor\\frac{50}{28}\\right\\rfloor = 12 + 7 - 1 = 18$.",
+      "olympiadTrick": "Subtract the multiples of the least common multiple; they were counted twice."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "g1-2-combinatorics",
+  "gradeBand": "g1-2",
+  "topic": "combinatorics",
+  "title": "Counting by Listing",
+  "tagline": "A short list beats a long guess.",
+  "readingMinutes": 6,
+  "overview": "Combinatorics at this age is organized counting. A tree diagram, a table, or a list in alphabetical order makes every possibility visible and proves that none was missed.",
+  "sections": [
+    {
+      "heading": "One choice at a time",
+      "body": [
+        "If a choice has two independent parts, count the options for each part and multiply. Three shirts and two pairs of trousers give $3\times 2=6$ outfits: for each shirt there are two trouser choices.",
+        "A tree diagram draws this: first branches for shirts, then branches for trousers. The number of endpoints is the number of outfits."
+      ]
+    },
+    {
+      "heading": "Lists need an order",
+      "body": [
+        "To list all two-digit numbers using $1$, $2$, and $3$ without repeating a digit, fix the tens digit first: $12,13,21,23,31,32$. Fixing one position prevents omissions and repeats.",
+        "If order does not matter — choosing two toppings for a pizza — then $12$ and $21$ describe the same pair and should be counted once."
+      ]
+    },
+    {
+      "heading": "Always, sometimes, never",
+      "body": [
+        "A single example proves “sometimes true.” It cannot prove “always true.” To show a statement is always true, the reasoning must cover every case; to show it is never true, one counterexample is enough."
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "label": "Product rule",
+      "latex": "\\text{choices} = a\\times b",
+      "note": "Use when the two choices are independent."
+    },
+    {
+      "label": "Pairs from two lists",
+      "latex": "m\\cdot n"
+    },
+    {
+      "label": "Three independent stages",
+      "latex": "a\\cdot b\\cdot c"
+    },
+    {
+      "label": "Ordered two-digit numbers",
+      "latex": "\\text{tens choices}\\times\\text{ones choices}"
+    }
+  ],
+  "examples": [
+    {
+      "promptLatex": "Mia has $3$ shirts and $4$ hats. How many shirt-and-hat combinations can she wear?",
+      "hints": [
+        "For each shirt, how many hats are possible?",
+        "Multiply $3$ by $4$."
+      ],
+      "solutionLatex": "Each of the $3$ shirts can be paired with any of the $4$ hats, so there are $3\\times 4=12$ combinations.",
+      "trick": "Independent choices multiply."
+    },
+    {
+      "promptLatex": "How many two-digit numbers can be made from the digits $1,2,3$ if no digit is repeated?",
+      "hints": [
+        "Fix the tens digit first.",
+        "For each tens digit, how many ones digits remain?"
+      ],
+      "solutionLatex": "There are $3$ choices for the tens digit and then $2$ remaining choices for the ones digit: $3\\times 2=6$. They are $12,13,21,23,31,32$."
+    },
+    {
+      "promptLatex": "Three friends each shake hands with each other exactly once. How many handshakes happen?",
+      "hints": [
+        "Name the friends A, B, and C.",
+        "List the pairs: AB, AC, BC."
+      ],
+      "solutionLatex": "The pairs are AB, AC, and BC, so there are $3$ handshakes. Counting $3$ people times $2$ partners would count each handshake twice.",
+      "trick": "For a small group, list the pairs rather than multiplying blindly."
+    }
+  ],
+  "pitfalls": [
+    "Do not count AB and BA as different handshakes; a handshake is a pair, not an ordered choice.",
+    "A list without a system can miss cases. Fix one position or sort alphabetically.",
+    "One example does not prove an “always” statement."
+  ]
+}

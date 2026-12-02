@@ -1,0 +1,329 @@
+{
+  "id": "noetic-grade-5-paper-01",
+  "olympiadId": "noetic",
+  "gradeId": "grade-5",
+  "paperNumber": 1,
+  "title": "Mock Paper 01",
+  "divisionLabel": "Grade 5",
+  "gradeLabel": "Grade 5",
+  "timeLimitMinutes": 45,
+  "totalPoints": 100,
+  "difficulty": 3,
+  "seed": "NOETIC-G5-01",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 5
+  },
+  "instructions": [
+    "You have 45 minutes. Calculators are not permitted.",
+    "Each problem is worth 5 points; there is no penalty for an incorrect answer.",
+    "Give an exact answer. Where a unit is printed after the blank, include the numerical value only.",
+    "Show organized work in the space beside each problem; only the answer is graded."
+  ],
+  "questions": [
+    {
+      "id": "noetic-grade-5-paper-01-q01",
+      "number": 1,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $360\\square$ is divisible by $4$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 4 exactly when its last two digits form a multiple of 4. Testing digits in order, the smallest replacement that works is $0$, giving $3600$.",
+      "olympiadTrick": "For 4, look only at the final two digits instead of dividing the whole number."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q02",
+      "number": 2,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "number-theory",
+      "subtopic": "Perfect squares",
+      "stemLatex": "How many perfect squares are there from $3$ to $88$, inclusive?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "units",
+      "solutionLatex": "The smallest square at least $3$ is $2^2 = 4$, and the largest at most $88$ is $9^2 = 81$. The square roots run from $2$ to $9$, giving $8$ squares.",
+      "olympiadTrick": "Count square roots, not squares: the perfect squares between $a$ and $b$ correspond to integers between $\\sqrt a$ and $\\sqrt b$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q03",
+      "number": 3,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $10$?",
+      "answerType": "integer",
+      "correctAnswer": "3",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=10$: $(4,6), (5,5), (6,4)$. There are $3$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q04",
+      "number": 4,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $22$ heads and $68$ legs. How many rabbits are there?",
+      "answerType": "integer",
+      "correctAnswer": "12",
+      "unitLabel": "units",
+      "solutionLatex": "If all $22$ animals were chickens, there would be $2\\cdot 22 = 44$ legs. The extra $24$ legs come in pairs from rabbits, so there are $12$ rabbits and $10$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q05",
+      "number": 5,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle angle sum",
+      "stemLatex": "Two angles of a triangle measure $62^\\circ$ and $69^\\circ$. What is the measure of the third angle, in degrees?",
+      "diagram": {
+        "type": "polygon_angles",
+        "params": {
+          "sides": 3,
+          "vertices": [
+            [
+              30,
+              165
+            ],
+            [
+              270,
+              165
+            ],
+            [
+              169.37741562032502,
+              -97.1307942287205
+            ]
+          ],
+          "angleLabels": [
+            "62°",
+            "69°",
+            "?"
+          ]
+        },
+        "caption": "The angle sum of a triangle is 180°."
+      },
+      "answerType": "integer",
+      "correctAnswer": "49",
+      "unitLabel": "°",
+      "solutionLatex": "The angles of a triangle sum to $180^\\circ$, so the third angle is $180 - 62 - 69 = 49^\\circ$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q06",
+      "number": 6,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Permutations",
+      "stemLatex": "In how many different orders can $6$ distinct books be arranged on a shelf?",
+      "answerType": "integer",
+      "correctAnswer": "720",
+      "unitLabel": "ways",
+      "solutionLatex": "There are $6$ choices for the first position, $5$ for the second, and so on: $6! = 720$.",
+      "olympiadTrick": "For distinct objects in a row, the answer is $n!$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q07",
+      "number": 7,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "combinatorics",
+      "subtopic": "Dice outcomes",
+      "stemLatex": "A red die and a blue die are rolled. In how many ways can the sum of the two numbers be $8$?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "ways",
+      "solutionLatex": "List ordered pairs $(r,b)$ with $r+b=8$: $(2,6), (3,5), (4,4), (5,3), (6,2)$. There are $5$ ways.",
+      "olympiadTrick": "The dice are distinguishable, so $(3,5)$ and $(5,3)$ count as different outcomes."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q08",
+      "number": 8,
+      "points": 5,
+      "difficulty": 2,
+      "topic": "logic",
+      "subtopic": "Legs and heads",
+      "stemLatex": "A farm has chickens and rabbits. Altogether there are $19$ heads and $62$ legs. How many chickens are there?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "unitLabel": "units",
+      "solutionLatex": "If all $19$ animals were chickens, there would be $2\\cdot 19 = 38$ legs. The extra $24$ legs come in pairs from rabbits, so there are $12$ rabbits and $7$ chickens.",
+      "olympiadTrick": "Start with all chickens, then exchange two legs for each rabbit."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q09",
+      "number": 9,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Linear equations",
+      "stemLatex": "Solve for $x$: $9x + 15 = 51$.",
+      "answerType": "integer",
+      "correctAnswer": "4",
+      "solutionLatex": "Subtract $15$ from both sides: $9x = 36$. Divide by $9$: $x = 4$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q10",
+      "number": 10,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Inverse operations",
+      "stemLatex": "A machine multiplies its input by $3$, then adds $3$. If the output is $21$, what was the input?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "solutionLatex": "Reverse the operations. Subtract first: $21 - 3 = 18$. Then divide by $3$: $18\\div 3 = 6$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q11",
+      "number": 11,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Fractions of a quantity",
+      "stemLatex": "Priya has $15$ erasers. Priya gives $\\frac{2}{3}$ of them to a friend. How many erasers does the friend receive?",
+      "answerType": "integer",
+      "correctAnswer": "10",
+      "unitLabel": "erasers",
+      "solutionLatex": "Divide the collection into $3$ equal groups: $15\\div 3 = 5$. Take $2$ of those groups: $2\\times 5 = 10$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q12",
+      "number": 12,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "logic",
+      "subtopic": "Coin puzzles",
+      "stemLatex": "A jar contains $12$ coins, all either $5$-cent or $10$-cent coins. The coins are worth $85$ cents in total. How many $10$-cent coins are in the jar?",
+      "answerType": "integer",
+      "correctAnswer": "5",
+      "unitLabel": "cents",
+      "solutionLatex": "If all $12$ coins were $5$-cent coins, the value would be $60$ cents. The extra $25$ cents comes from the $10$-cent coins, each contributing $5$ extra cents. Thus there are $5$ $10$-cent coins.",
+      "olympiadTrick": "Start with the smallest coin value, then count the extra value."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q13",
+      "number": 13,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Area and missing sides",
+      "stemLatex": "A rectangle has area $81$ cm² and width $9$ cm. What is its length, in centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "cm",
+      "solutionLatex": "Since area is length times width, the length is $81\\div 9 = 9$ cm."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q14",
+      "number": 14,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Cube volume",
+      "stemLatex": "A cube has edge length $2$ cm. What is its volume, in cubic centimetres?",
+      "answerType": "integer",
+      "correctAnswer": "8",
+      "unitLabel": "cm³",
+      "solutionLatex": "Volume of a cube is $s^3$: $2^3 = 8$ cm³."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q15",
+      "number": 15,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Binomial counting",
+      "stemLatex": "A fair coin is flipped $6$ times. In how many sequences does exactly $5$ heads appear?",
+      "answerType": "integer",
+      "correctAnswer": "6",
+      "unitLabel": "coins",
+      "solutionLatex": "Choose which $5$ of the $6$ positions show heads: $\\binom{6}{5} = 6$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q16",
+      "number": 16,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Least common multiple",
+      "stemLatex": "What is the least common multiple of $13$ and $16$?",
+      "answerType": "integer",
+      "correctAnswer": "208",
+      "solutionLatex": "List multiples of the larger number, $16$, and stop at the first one divisible by $13$. That value is $208$. Equivalently, $\\operatorname{lcm}(13,16) = \\frac{13\\cdot 16}{\\gcd(13,16)} = 208$.",
+      "olympiadTrick": "For two numbers, $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q17",
+      "number": 17,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Clock angles",
+      "stemLatex": "What is the smaller angle between the hour and minute hands of a clock at $6:30$?",
+      "diagram": {
+        "type": "clock_face",
+        "params": {
+          "hour": 6,
+          "minute": 30
+        },
+        "caption": "The clock reads 6:30."
+      },
+      "answerType": "integer",
+      "correctAnswer": "15",
+      "unitLabel": "°",
+      "solutionLatex": "The minute hand points at $180^\\circ$ from 12. The hour hand is at $6\\cdot 30 + 30\\cdot 0.5 = 195^\\circ$. The smaller difference is $15^\\circ$.",
+      "olympiadTrick": "The hour hand moves $0.5^\\circ$ per minute, not just $30^\\circ$ per hour."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q18",
+      "number": 18,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Sequential fractions",
+      "stemLatex": "A shelf holds $400$ books. $\\frac{1}{4}$ of the books are removed, and then $\\frac{1}{5}$ of the remaining books are removed. How many books remain?",
+      "answerType": "integer",
+      "correctAnswer": "240",
+      "unitLabel": "books",
+      "solutionLatex": "After the first removal, $400 - \\frac{400}{4} = 300$ remain. After the second, $300 - \\frac{300}{5} = 240$ remain. Equivalently, $400\\cdot\\frac{3}{4}\\cdot\\frac{4}{5} = 240$.",
+      "olympiadTrick": "Apply each fraction to the new remainder, not to the original total."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q19",
+      "number": 19,
+      "points": 5,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Consecutive integers",
+      "stemLatex": "Three consecutive integers have a sum of $24$. What is the largest of the three integers?",
+      "answerType": "integer",
+      "correctAnswer": "9",
+      "unitLabel": "integers",
+      "solutionLatex": "The middle integer is the average: $24\\div 3 = 8$. The three integers are $7, 8, 9$, so the largest is $9$.",
+      "olympiadTrick": "For three consecutive integers, the average is the middle one."
+    },
+    {
+      "id": "noetic-grade-5-paper-01-q20",
+      "number": 20,
+      "points": 5,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Age puzzles",
+      "stemLatex": "A father is $38$ years old and his son is $12$ years old. In how many years will the father be exactly twice as old as his son?",
+      "answerType": "integer",
+      "correctAnswer": "14",
+      "unitLabel": "units",
+      "solutionLatex": "Let $x$ be the number of years. Then $38+x = 2(12+x)$. Solving gives $x = 38 - 2\\cdot 12 = 14$. Check: $52$ and $26$, and $26\\cdot 2 = 52$.",
+      "olympiadTrick": "Both ages increase by the same amount; write the future ages in terms of one variable."
+    }
+  ]
+}

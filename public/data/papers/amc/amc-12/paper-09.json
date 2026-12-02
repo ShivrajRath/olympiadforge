@@ -1,0 +1,545 @@
+{
+  "id": "amc-amc-12-paper-09",
+  "olympiadId": "amc",
+  "gradeId": "amc-12",
+  "paperNumber": 9,
+  "title": "Mock Paper 09",
+  "divisionLabel": "AMC 12",
+  "gradeLabel": "Grades 11–12",
+  "timeLimitMinutes": 75,
+  "totalPoints": 150,
+  "difficulty": 4,
+  "seed": "AMC-12-09",
+  "answerFormat": "mcq5",
+  "scoring": {
+    "kind": "amc",
+    "correct": 6,
+    "blank": 1.5,
+    "wrong": 0
+  },
+  "instructions": [
+    "Calculators, phones, and reference materials are not permitted.",
+    "Each problem has exactly one correct choice among (A)–(E).",
+    "Mark your answers on the answer sheet. Do not leave stray marks on the bubble grid.",
+    "For AMC 10/12 scoring, unanswered questions earn 1.5 points; wrong answers earn 0. AMC 8 scoring gives 1 point for a correct answer."
+  ],
+  "questions": [
+    {
+      "id": "amc-amc-12-paper-09-q01",
+      "number": 1,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "geometry",
+      "subtopic": "Midpoints",
+      "stemLatex": "What is the midpoint of the segment joining $(-10, -8)$ and $(0, -4)$?",
+      "diagram": {
+        "type": "coordinate_plane",
+        "params": {
+          "range": [
+            -11,
+            1
+          ],
+          "points": [
+            {
+              "x": -10,
+              "y": -8,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": -4,
+              "label": "B"
+            },
+            {
+              "x": -5,
+              "y": -6,
+              "label": "M"
+            }
+          ]
+        },
+        "caption": "M is the midpoint of AB."
+      },
+      "answerType": "mcq5",
+      "choices": [
+        "(-10,-12)",
+        "(10,4)",
+        "(5,6)",
+        "(-4,-7)",
+        "(-5,-6)"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Average each coordinate: $\\left(\\frac{-10+0}{2}, \\frac{-8+-4}{2}\\right) = (-5, -6)$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q02",
+      "number": 2,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Exponent rules",
+      "stemLatex": "Write $\\dfrac{2^{8}\\cdot 2^{2}}{2^{4}}$ in the form $2^{n}$. What is $n$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3",
+        "8",
+        "6",
+        "2",
+        "12"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "When multiplying powers of the same base, add exponents; when dividing, subtract: $8 + 2 - 4 = 6$.",
+      "olympiadTrick": "$a^m a^n=a^{m+n}$ and $\\frac{a^m}{a^n}=a^{m-n}$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q03",
+      "number": 3,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Ordered selections",
+      "stemLatex": "A club has $7$ members. In how many ways can a president, a vice-president, and a treasurer be chosen, with no person holding more than one office?",
+      "answerType": "mcq5",
+      "choices": [
+        "220",
+        "208",
+        "35",
+        "212",
+        "210"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Choose the offices in order: $7$ choices for president, $6$ for vice-president, and $5$ for treasurer. The total is $7\\cdot 6\\cdot 5 = 210$.",
+      "olympiadTrick": "When the roles are distinct, order matters: use a falling product, not a combination."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q04",
+      "number": 4,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 - 6x - 16 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "-2",
+        "10",
+        "9",
+        "-8",
+        "8"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $(x + 2)(x - 8) = 0$. The roots are $-2$ and $8$; the larger is $8$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q05",
+      "number": 5,
+      "points": 6,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $9$ red marbles and $7$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "7/16",
+        "9/7",
+        "9/17",
+        "9/16",
+        "1/2"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $9$ favorable outcomes out of $16$ equally likely marbles, so the probability is $\\frac{9}{16} = 9/16$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q06",
+      "number": 6,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Pythagorean theorem",
+      "stemLatex": "A right triangle has legs of length $24$ and $45$. What is the length of the hypotenuse?",
+      "answerType": "mcq5",
+      "choices": [
+        "50",
+        "21",
+        "1080",
+        "102",
+        "51"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "By the Pythagorean theorem, $c^2 = 24^2 + 45^2 = 576 + 2025 = 2601$, so $c = 51$.",
+      "olympiadTrick": "Recognize the scaled $3$–$4$–$5$ (or $5$–$12$–$13$) triple to skip the square roots."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q07",
+      "number": 7,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Trailing zeros",
+      "stemLatex": "How many zeros are at the end of $120!$?",
+      "answerType": "mcq5",
+      "choices": [
+        "26",
+        "27",
+        "56",
+        "24",
+        "28"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "A trailing zero comes from a factor of $10=2\\cdot 5$. There are many more factors of 2 than 5, so count factors of 5: $\\left\\lfloor 120/5\\right\\rfloor + \\left\\lfloor 120/25\\right\\rfloor + \\left\\lfloor 120/125\\right\\rfloor = 24 + 4 + 0 = 28$.",
+      "olympiadTrick": "Count factors of 5, including the extra 5 hidden in 25, 125, and so on."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q08",
+      "number": 8,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $15$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "22",
+        "48",
+        "26",
+        "23",
+        "24"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $15$-gon, each is $360\\div 15 = 24^\\circ$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q09",
+      "number": 9,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Digit puzzles",
+      "stemLatex": "A two-digit number has digit sum $11$. Reversing its digits decreases the number by $27$. What is the number?",
+      "answerType": "mcq5",
+      "choices": [
+        "37",
+        "72",
+        "47",
+        "84",
+        "74"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Let the digits be $a$ and $b$, with $a$ the tens digit. Then $a+b=11$ and $9(a-b)=27$, so $a-b=3$. Solving gives $a=7$, $b=4$, and the number is $74$.",
+      "olympiadTrick": "Reversing two digits changes the number by $9$ times the digit difference."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q10",
+      "number": 10,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Balance-scale search",
+      "stemLatex": "Among $12$ identical-looking coins, exactly one is lighter. Using a balance scale, what is the minimum number of weighings guaranteed to identify the lighter coin?",
+      "answerType": "mcq5",
+      "choices": [
+        "13",
+        "3",
+        "1.5",
+        "6",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Each weighing has three outcomes: left lighter, right lighter, or balanced. With $w$ weighings there are at most $3^w$ outcomes, so we need $3^w\\ge 12$. The smallest such $w$ is $3$.",
+      "olympiadTrick": "A balance weighing has three outcomes, so each weighing can distinguish three groups."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q11",
+      "number": 11,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "combinatorics",
+      "subtopic": "Probability",
+      "stemLatex": "A bag contains $2$ red marbles and $4$ blue marbles. One marble is drawn at random. What is the probability that it is red? Give your answer as a fraction in lowest terms.",
+      "answerType": "mcq5",
+      "choices": [
+        "2/3",
+        "1/2",
+        "0/3",
+        "1/3",
+        "1/4"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "There are $2$ favorable outcomes out of $6$ equally likely marbles, so the probability is $\\frac{2}{6} = 1/3$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q12",
+      "number": 12,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Circumference",
+      "stemLatex": "A circle has radius $5$ cm. What is its circumference, in centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "25π",
+        "10",
+        "12π",
+        "10π",
+        "11π"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Circumference is $2\\pi r$: $2\\pi\\cdot 5 = 10π$ cm."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q13",
+      "number": 13,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Truth-tellers and liars",
+      "stemLatex": "Kenji says: “Both Priya and I are liars.” Each person is either a truth-teller (always tells the truth) or a liar (always lies). Who is a truth-teller?",
+      "answerType": "mcq5",
+      "choices": [
+        "Kenji",
+        "Priya",
+        "Both are liars",
+        "Both are truth-tellers",
+        "Neither is a truth-teller"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "If Kenji were truthful, then Kenji would be a liar, a contradiction. So Kenji is a liar. The statement “both Priya and I are liars” is therefore false. Since Kenji is a liar, Priya must not be a liar, so Priya is the truth-teller.",
+      "olympiadTrick": "Test the statement that would make the speaker both truthful and a liar."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q14",
+      "number": 14,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Factorials and remainders",
+      "stemLatex": "What is the remainder when $8!$ is divided by $13$?",
+      "answerType": "mcq5",
+      "choices": [
+        "3.5",
+        "5",
+        "9",
+        "17",
+        "7"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Compute the product modulo $13$ at each step: $1\\cdot 2\\cdot 3\\cdot 4\\cdot 5\\cdot 6\\cdot 7\\cdot 8 \\bmod 13 = 7$.",
+      "olympiadTrick": "Reduce modulo $m$ after every multiplication; the running value never needs to exceed $m^2$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q15",
+      "number": 15,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Greatest common divisor",
+      "stemLatex": "What is the greatest common divisor of $24$ and $21$?",
+      "answerType": "mcq5",
+      "choices": [
+        "6",
+        "1",
+        "45",
+        "3",
+        "168"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Factor both numbers and take the shared factors: $24 = 2^{3} \\cdot 3^{1}$ and $21 = 3^{1} \\cdot 7^{1}$. Their greatest common divisor is $3$.",
+      "olympiadTrick": "Euclid’s algorithm is faster for large numbers: replace the larger number by its remainder when divided by the smaller."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q16",
+      "number": 16,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Area scaling",
+      "stemLatex": "Every side of a rectangle is multiplied by $4$. By what factor does the area increase?",
+      "answerType": "mcq5",
+      "choices": [
+        "18",
+        "64",
+        "16",
+        "32",
+        "14"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Area is a product of two lengths. Multiplying each length by $4$ multiplies the area by $4\\cdot 4 = 16$.",
+      "olympiadTrick": "Linear scale factor $k$ multiplies area by $k^2$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q17",
+      "number": 17,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "geometry",
+      "subtopic": "Exterior angles",
+      "stemLatex": "What is the measure of one exterior angle of a regular $8$-gon, in degrees?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "44",
+        "90",
+        "22.5",
+        "45"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "The exterior angles of any convex polygon sum to $360^\\circ$. For a regular $8$-gon, each is $360\\div 8 = 45^\\circ$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q18",
+      "number": 18,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "algebra",
+      "subtopic": "Exponential equations",
+      "stemLatex": "Solve $5^x = 125$ for $x$.",
+      "answerType": "mcq5",
+      "choices": [
+        "4",
+        "3",
+        "6",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Write $125$ as a power of $5$: $125 = 5^{3}$. Therefore $x = 3$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q19",
+      "number": 19,
+      "points": 6,
+      "difficulty": 4,
+      "topic": "number-theory",
+      "subtopic": "Units digits",
+      "stemLatex": "What is the units digit of $9^{9} + 9^{14}$?",
+      "answerType": "mcq5",
+      "choices": [
+        "2",
+        "0",
+        "10",
+        "-1",
+        "6"
+      ],
+      "correctAnswer": "B",
+      "solutionLatex": "Find each units digit using the cycle of powers of $9$: $9^{9}$ ends in $9$ and $9^{14}$ ends in $1$. Their sum ends in $(9 + 1) \\bmod 10 = 0$.",
+      "olympiadTrick": "Add the units digits first, then reduce modulo 10."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q20",
+      "number": 20,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Quadratic roots",
+      "stemLatex": "The equation $x^2 - 3x - 18 = 0$ has two roots. What is their sum?",
+      "answerType": "mcq5",
+      "choices": [
+        "-9",
+        "4",
+        "3",
+        "1.5",
+        "-3"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "By Vieta’s formulas, the sum of the roots is $-b/a = 3$ and the product is $c/a = -18$. The requested value is $3$.",
+      "olympiadTrick": "For $ax^2+bx+c=0$, the sum of roots is $-b/a$ and the product is $c/a$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q21",
+      "number": 21,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $5\\times 3$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "mcq5",
+      "choices": [
+        "55",
+        "54",
+        "57",
+        "56",
+        "58"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Every shortest path has exactly $5$ right moves and $3$ up moves, for $8$ moves total. Choose the positions of the right moves: $\\binom{8}{5} = 56$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q22",
+      "number": 22,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "algebra",
+      "subtopic": "Factoring quadratics",
+      "stemLatex": "Solve $x^2 + 6x - 16 = 0$. What is the larger root?",
+      "answerType": "mcq5",
+      "choices": [
+        "-8",
+        "-2",
+        "12",
+        "-6",
+        "2"
+      ],
+      "correctAnswer": "E",
+      "solutionLatex": "Factor: $(x + 8)(x - 2) = 0$. The roots are $-8$ and $2$; the larger is $2$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q23",
+      "number": 23,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "geometry",
+      "subtopic": "Cylinder volume",
+      "stemLatex": "A cylinder has radius $2$ cm and height $2$ cm. What is its volume, in cubic centimetres? Give your answer in terms of $\\pi$.",
+      "answerType": "mcq5",
+      "choices": [
+        "8π",
+        "7π",
+        "10π",
+        "4π",
+        "8"
+      ],
+      "correctAnswer": "A",
+      "solutionLatex": "The volume of a cylinder is $\\pi r^2h$: $\\pi\\cdot 2^2\\cdot 2 = 8\\pi$ cm³."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q24",
+      "number": 24,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "combinatorics",
+      "subtopic": "Circular arrangements",
+      "stemLatex": "In how many distinguishable ways can $6$ people be seated around a circular table? Rotations of the same seating are considered identical.",
+      "answerType": "mcq5",
+      "choices": [
+        "60",
+        "121",
+        "120",
+        "15",
+        "118"
+      ],
+      "correctAnswer": "C",
+      "solutionLatex": "Fix one person to break the rotational symmetry. The remaining $5$ people can be arranged in $(5)! = 120$ ways.",
+      "olympiadTrick": "Circular arrangements of $n$ distinct people: $(n-1)!$."
+    },
+    {
+      "id": "amc-amc-12-paper-09-q25",
+      "number": 25,
+      "points": 6,
+      "difficulty": 5,
+      "topic": "number-theory",
+      "subtopic": "GCD and LCM",
+      "stemLatex": "Two positive integers have greatest common divisor $3$ and least common multiple $63$. If one of the integers is $21$, what is the other?",
+      "answerType": "mcq5",
+      "choices": [
+        "19",
+        "18",
+        "3",
+        "9",
+        "7"
+      ],
+      "correctAnswer": "D",
+      "solutionLatex": "Use $\\gcd(a,b)\\cdot\\operatorname{lcm}(a,b)=ab$. Thus the missing integer is $\\frac{3\\cdot 63}{21} = 9$.",
+      "olympiadTrick": "The product of two numbers equals the product of their gcd and lcm."
+    }
+  ]
+}

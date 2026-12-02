@@ -1,0 +1,91 @@
+{
+  "id": "moems-div-m-paper-10",
+  "olympiadId": "moems",
+  "gradeId": "div-m",
+  "paperNumber": 10,
+  "title": "Mock Paper 10",
+  "divisionLabel": "Division M",
+  "gradeLabel": "Grades 6–8",
+  "timeLimitMinutes": 30,
+  "totalPoints": 5,
+  "difficulty": 3,
+  "seed": "MOEMS-M-10",
+  "answerFormat": "short",
+  "scoring": {
+    "kind": "points",
+    "perQuestion": 1
+  },
+  "instructions": [
+    "Calculators and reference materials are not permitted.",
+    "Each problem is worth 1 point. There is no penalty for an incorrect answer.",
+    "Answers may be integers, reduced fractions, or terminating decimals unless a problem states otherwise.",
+    "Write only the final answer in the answer box. Work in the space provided beneath each problem."
+  ],
+  "questions": [
+    {
+      "id": "moems-div-m-paper-10-q01",
+      "number": 1,
+      "points": 1,
+      "difficulty": 2,
+      "topic": "geometry",
+      "subtopic": "Triangle inequality",
+      "stemLatex": "Two sides of a triangle have lengths $6$ cm and $4$ cm. How many different integer lengths are possible for the third side?",
+      "answerType": "integer",
+      "correctAnswer": "7",
+      "solutionLatex": "The third side $c$ must satisfy $|6-4| < c < 6+4$, so $2 < c < 10$. The integer values are $3$ through $9$, giving $7$ possibilities.",
+      "olympiadTrick": "The third side is strictly between the difference and the sum of the other two sides."
+    },
+    {
+      "id": "moems-div-m-paper-10-q02",
+      "number": 2,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "algebra",
+      "subtopic": "Percent of a number",
+      "stemLatex": "What is $50\\%$ of $700$?",
+      "answerType": "integer",
+      "correctAnswer": "350",
+      "solutionLatex": "Translate to a product: $50\\%$ of $700$ is $\\frac{50}{100}\\cdot 700 = 350$.",
+      "olympiadTrick": "10% is one tenth, 25% is one quarter, and 50% is one half — use the friendly fraction first."
+    },
+    {
+      "id": "moems-div-m-paper-10-q03",
+      "number": 3,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "combinatorics",
+      "subtopic": "Lattice paths",
+      "stemLatex": "A robot moves on a grid from the bottom-left corner to the top-right corner of a $4\\times 5$ rectangle. Each move is one unit right or one unit up. How many shortest paths are possible?",
+      "answerType": "integer",
+      "correctAnswer": "126",
+      "solutionLatex": "Every shortest path has exactly $4$ right moves and $5$ up moves, for $9$ moves total. Choose the positions of the right moves: $\\binom{9}{4} = 126$.",
+      "olympiadTrick": "A shortest path is just an arrangement of identical R and U moves."
+    },
+    {
+      "id": "moems-div-m-paper-10-q04",
+      "number": 4,
+      "points": 1,
+      "difficulty": 3,
+      "topic": "number-theory",
+      "subtopic": "Divisibility rules",
+      "stemLatex": "What is the smallest digit that can replace $\\square$ so that $65\\square4$ is divisible by $3$?",
+      "answerType": "integer",
+      "correctAnswer": "0",
+      "solutionLatex": "A number is divisible by 3 exactly when the sum of its digits is divisible by 3. Testing digits in order, the smallest replacement that works is $0$, giving $6504$.",
+      "olympiadTrick": "For 3, use the digit-sum test instead of dividing the whole number."
+    },
+    {
+      "id": "moems-div-m-paper-10-q05",
+      "number": 5,
+      "points": 1,
+      "difficulty": 4,
+      "topic": "logic",
+      "subtopic": "Cryptarithms",
+      "stemLatex": "Each different letter stands for a different digit, and the same letter stands for the same digit. Leading letters are not zero. $$\\begin{array}{r} \\text{MONEY} \\\\ + \\text{POP} \\\\ + \\text{SOME} \\\\ + \\text{MONEY} \\\\ \\hline \\text{PLEASE}\\end{array}$$ What is the value of $\\text{MONEY}$?",
+      "answerType": "integer",
+      "correctAnswer": "96314",
+      "solutionLatex": "The consistent assignment is $\\text{A}=5,\\ \\text{E}=1,\\ \\text{L}=0,\\ \\text{M}=9,\\ \\text{N}=3,\\ \\text{O}=6,\\ \\text{P}=2,\\ \\text{S}=8,\\ \\text{Y}=4$. The addition is $96314 + 262 + 8691 + 96314=201581$, so the value of MONEY is $96314$.",
+      "olympiadTrick": "Work from the units column to the left, carrying exactly as in ordinary addition."
+    }
+  ]
+}
